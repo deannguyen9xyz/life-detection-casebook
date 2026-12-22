@@ -7,7 +7,7 @@ project:
 website:
   title: "Life Detection Casebook"
   site-url: "https://deannguyen9xyz.github.io/life-detection-casebook/"
-  description: "Checked worked cases on how measurements and their limits shape claims about life beyond Earth."
+  description: "Worked cases on how measurements and their limits shape claims about life beyond Earth."
   navbar:
     left:
       - href: index.qmd
