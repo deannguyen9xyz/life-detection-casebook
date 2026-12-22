@@ -5,6 +5,7 @@ toc: false
 
 Every case uses the same few ideas to judge how far a measurement can go. These short pages explain them, with examples from the cases.
 
+::: {.stack-table}
 | Concept | What it explains | Used in |
 |---|---|---|
 | [Signal, identity, source, biology](signal-identity-source-biology.qmd) | The four steps from a measurement to a claim about life, and how far each case reaches | [Bennu](../cases/bennu-amino-acids/index.qmd), [Methane on Mars](../cases/mars-methane/index.qmd), [Molecular diversity](../cases/molecular-diversity/index.qmd), [Isua](../cases/isua-stromatolites/index.qmd), [Enceladus](../cases/enceladus-phosphate/index.qmd), [Ozone on Earth](../cases/earth-as-an-exoplanet/index.qmd), [K2-18 b](../cases/k2-18b-dms/index.qmd), [Venus](../cases/venus-phosphine/index.qmd) |
@@ -15,3 +16,4 @@ Every case uses the same few ideas to judge how far a measurement can go. These 
 | [Free or total? Why preparation matters](free-or-total.qmd) | Why one rock can give two amounts of the same molecule, and how to compare samples fairly | [Bennu](../cases/bennu-amino-acids/index.qmd), [Molecular diversity](../cases/molecular-diversity/index.qmd) |
 | [How sure? Sigma and significance](how-sure-sigma-and-significance.qmd) | What a number like 3σ tells us, why searching many places matters, and why two σ values cannot always be compared | [K2-18 b](../cases/k2-18b-dms/index.qmd), [Methane on Mars](../cases/mars-methane/index.qmd), [Venus](../cases/venus-phosphine/index.qmd) |
 | [Look-alikes and misses](look-alikes-and-misses.qmd) | Two ways a test can be wrong: a "yes" when nothing is there, and a "no" when something is | [Bennu](../cases/bennu-amino-acids/index.qmd), [Methane on Mars](../cases/mars-methane/index.qmd), [K2-18 b](../cases/k2-18b-dms/index.qmd), [Enceladus](../cases/enceladus-phosphate/index.qmd), [Isua](../cases/isua-stromatolites/index.qmd), [Molecular diversity](../cases/molecular-diversity/index.qmd), [Ozone on Earth](../cases/earth-as-an-exoplanet/index.qmd), [Venus](../cases/venus-phosphine/index.qmd) |
+:::

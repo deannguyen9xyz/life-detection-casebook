@@ -5,6 +5,7 @@ toc: false
 
 Every case in the Casebook depends on a measurement. These pages explain, in plain language and with drawings, how the main measuring techniques work, what their results look like, and what each technique can and cannot tell us.
 
+::: {.stack-table}
 | Technique | What it does | Used in |
 |---|---|---|
 | [Liquid chromatography](chromatography.qmd) | Separates the molecules in a mixture, so that each kind comes out at its own time | [Bennu](../cases/bennu-amino-acids/index.qmd), [Molecular diversity](../cases/molecular-diversity/index.qmd) |
@@ -15,5 +16,6 @@ Every case in the Casebook depends on a measurement. These pages explain, in pla
 | [Rock dating](rock-dating.qmd) | Finds the order and the age in years of rocks, from simple rules and radioactive clocks | [Isua stromatolites](../cases/isua-stromatolites/index.qmd) |
 | [Radio spectroscopy](radio-spectroscopy.qmd) | Finds gases from the exact radio frequencies they take out, with one dish or many dishes working together | [Venus phosphine](../cases/venus-phosphine/index.qmd) |
 | [Isotope analysis](isotope-analysis.qmd) | Compares the mix of light and heavy atoms in a sample, as a clue to where it came from | [Bennu](../cases/bennu-amino-acids/index.qmd), [Methane on Mars](../cases/mars-methane/index.qmd) |
+:::
 
 More technique pages will be added as the cases need them.
