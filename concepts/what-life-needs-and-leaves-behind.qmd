@@ -1,0 +1,87 @@
+---
+title: "What life needs and what life leaves behind"
+subtitle: "How do a nutrient, a gas and a mixture tell us different things about life?"
+---
+
+```{=html}
+<style>
+  .life-comparison table { width: 100%; overflow-wrap: anywhere; }
+  @media (max-width: 520px) {
+    .life-comparison table, .life-comparison tbody,
+    .life-comparison tbody tr, .life-comparison td { display: block; }
+    .life-comparison colgroup { display: none; }
+    .life-comparison thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+    .life-comparison tbody tr { padding: .55rem 0; border-top: 1px solid #dee2e6; }
+    .life-comparison tbody td { border: 0; padding: .3rem 0; }
+    .life-comparison tbody td::before { display: block; font-size: .88rem; font-weight: 600; }
+    .life-comparison tbody td:nth-child(1)::before { content: "What was measured"; }
+    .life-comparison tbody td:nth-child(2)::before { content: "What it tells us about life"; }
+    .life-comparison tbody td:nth-child(3)::before { content: "What to check next"; }
+  }
+</style>
+```
+
+## The question
+
+Cassini recorded signals from ice grains shed by Enceladus, an icy moon of Saturn. Some grains gave a pattern that fit phosphate [@postberg2023phosphate, Abstract and Results]. Another spacecraft looked back at Earth and found a dip in reflected light that fit ozone [@robinson2014lcross, Abstract and Conclusions]. What can each measurement tell us about life?
+
+The [four steps from a signal to a claim about life](signal-identity-source-biology.qmd#steps) help us ask what was measured and what produced it. The cases below give three examples. One tells us about a nutrient. One follows a gas back through atmospheric chemistry. One asks whether the proportions of molecules in a mixture carry a sign of biology.
+
+## What does finding a nutrient tell us? {#nutrient}
+
+When ice grains hit the target in Cassini’s instrument, the impacts produced charged particles. Some salt-rich grains gave a pattern of signals that matched a laboratory mixture of sodium phosphates. The team used those grains to estimate how much dissolved phosphate was in the water feeding the plume, the spray of water vapour and ice from the moon. The estimate assumes that the salt-rich grains represent that water [@postberg2023phosphate, Results and Figs. 1–2].
+
+Phosphate is one chemical form of phosphorus. Cells use phosphate groups in ATP, a molecule that helps transfer energy between reactions [@randolphflagg2023phosphate, Introduction]. In experiments and calculations, the Enceladus team showed how water reacting with rock could supply dissolved phosphate [@postberg2023phosphate, Results and Fig. 4].
+
+**Our reading.** The finding helps answer whether one nutrient needed by known life is available. Whether anything in the ocean uses that nutrient remains open. See the [Enceladus phosphate case](../cases/enceladus-phosphate/index.qmd#so-is-this-a-sign-of-life) for the grain measurements and the evidence for their source.
+
+## How can life leave a trace in light? {#ozone}
+
+NASA’s LCROSS spacecraft measured the light reflected from Earth at different wavelengths. The team identified a dip in the ultraviolet as absorption by ozone, a gas whose molecules each contain three oxygen atoms [@robinson2014lcross, Abstract and Conclusions].
+
+On Earth, photosynthesis supplies oxygen to the atmosphere. Ultraviolet light from the Sun can split an oxygen molecule into two atoms. An oxygen atom can join another oxygen molecule to make ozone [@kozakis2022ozone, Section 2.1; @calder2025ozone, Section 3].
+
+In one model of a rocky planet without life, light from the star drove reactions that made ozone. In the simulated spectrum, this ozone also left a dip in the light [@barth2024lightning, Sections 4.1, 4.4 and 5.1].
+
+**Our reading.** The Earth example shows how an ozone feature can be linked to biology when the source of the oxygen is known. On another planet, the source would need its own evidence. See [Earth as an exoplanet](../cases/earth-as-an-exoplanet/index.qmd#biology) for the observations that could help test it.
+
+## When can a mixture point to life? {#mixtures}
+
+In a laboratory study on Earth, researchers followed several amino acids in two mixtures, each containing a different microbial community. One amino acid, glycine, decreased sharply in both. It stayed broadly steady in the comparison without added microbes. The researchers took this as evidence that the communities used glycine more readily than some of the other amino acids under those conditions [@schwendner2022glycine, Results and Fig. 1].
+
+A reported mixture can change for a different reason. If a laboratory leaves one amino acid off its list, the remaining acids can make up a larger share of the reported total even if their measured amounts stay the same. Yoffe and colleagues found differences between groups of samples assigned different origins. In the [Casebook reanalysis](../cases/molecular-diversity/index.qmd#what-if-every-sample-had-the-same-list-of-amino-acids), the separation was weaker when the comparison used six amino acids commonly reported in both groups [@yoffe2026arxiv, Amino acids and Fig. 2; @yoffe2026data].
+
+**Our reading.** Measuring both groups with the same compound list and similar reporting limits would test how much of the difference persists under comparable measurements. The [molecular-diversity case](../cases/molecular-diversity/index.qmd#what-could-change-the-answer) explains what that comparison would need.
+
+## What this teaches {#teaches}
+
+The next check depends on which question the measurement answers.
+
+::: {.life-comparison}
+| What was measured | What it tells us about life | What to check next |
+|---|---|---|
+| **Enceladus.** Signals from phosphate salts in ice grains. | Phosphate is a resource known life could use. | Measure freshly ejected grains to test whether the original estimate represents the water feeding the plume. |
+| **Earth.** An ozone absorption feature in reflected light. | On Earth, ozone is an indirect trace of photosynthetic oxygen. | For an unfamiliar planet, check another absorption band and look at the other gases and the star’s ultraviolet light to test possible sources. |
+| **Molecular diversity.** Relative amounts of amino acids compiled from many samples. | The mixture could record which molecules living things make or use. | Compare samples from both groups using the same compound list and similar reporting limits. |
+:::
+
+See [Was life here, or is it active now?](was-life-here-or-is-it-active-now.qmd#teaches) for how the timing of a trace affects what it can tell us about life.
+
+## Check the evidence
+
+- **Enceladus.** The grain result and the explanation of why cells need phosphorus come from papers published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [@postberg2023phosphate; @randolphflagg2023phosphate].
+- **Ozone.** The LCROSS observation is summarised in our own words from the published abstract and conclusions [@robinson2014lcross]. The papers on oxygen, ozone and the simulated spectrum are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [@calder2025ozone; @kozakis2022ozone; @barth2024lightning].
+- **Molecular diversity.** The controlled study, version 2 of the preprint and version 3 of the released data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The comparison with a common compound list is the Casebook’s reanalysis [@schwendner2022glycine; @yoffe2026arxiv; @yoffe2026data].
+- **Comparison table.** The text and table are our own. The links above point to the evidence used for each example.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::
+

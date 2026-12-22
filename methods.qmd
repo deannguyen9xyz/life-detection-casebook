@@ -1,0 +1,60 @@
+---
+title: "Methods"
+---
+
+This page explains how the cases are built and checked, and what the labels on each case mean.
+
+## How a claim gets onto the site
+
+Every scientific statement on a case page goes through the same steps. One of them, the reader test, is still to come.
+
+1. **Primary source.** The claim comes from a peer-reviewed paper, its supplementary information, a published dataset or mission documentation. News articles and reviews can point to a source, but they do not support a claim on their own.
+2. **Exact location.** The claim records where in the source it comes from: a figure panel, a table or a section.
+3. **Source check.** The cited passage is read in context, and the wording, numbers, units and conditions are checked against it. A claim that the source does not fully support is either rewritten so that its limits are explicit, or left out.
+4. **Reader test.** A reader test by a scientist from outside the field is planned. It has not yet been done. The reader will answer three questions: what was measured, what the strongest conclusion is and what would go beyond it, and where in the paper the conclusion can be checked. Each case states the review it actually received.
+5. **Claim ledger.** Each case has a downloadable table (CSV file) of its claims. Each row gives a claim identifier, the wording, the type of evidence, its scope, the source and location, and the date of the last check. The identifiers match those in the evidence table on the case page.
+
+## Evidence labels
+
+| Label | Meaning |
+|---|---|
+| Reported | The source states this result. The case gives the value, method, units and location. |
+| Derived | The Casebook calculated this from reported values, or from its own re-analysis of a published dataset with the authors' released code. The case gives the inputs and the calculation, or the analysis and the data version. |
+| Read from figure | An approximate value read by eye from a published figure, such as the height of a peak. It is not a calibrated amount. |
+| Interpretation | A reading of the evidence, either by the source's authors or by the Casebook. The case says whose reading it is and what remains open. |
+| Proposed test | A measurement that could separate competing explanations. |
+| Not reported | The source does not state this. It is not treated as zero or as absent. |
+
+## Limits and non-detections
+
+Results close to what an instrument can detect need particular care. The Casebook keeps the type of limit the source uses (detection limit, quantification limit, reporting limit or statistical upper limit), together with its definition and the stated uncertainty or reporting rule. One type is never replaced by another. A non-detection is always described with what the measurement could detect, and where and when it looked.
+
+See [Detection limits, upper limits and blanks](concepts/detection-limits-upper-limits-and-blanks.qmd) for worked examples from Bennu, Mars, the molecular-diversity case, Enceladus and Venus.
+
+## Source versions
+
+Papers can change after publication through corrections, and later studies may reanalyse their data. Each case records which version of a source it uses and lists any correction it has applied. When a source changes, the affected claims, and the claims that depend on them, are checked again.
+
+## Teaching models
+
+Some cases include a small interactive model, such as a slider, to show one idea, for example why a blank matters. These models use made-up round numbers. Each one is labelled as a teaching model, and it never replaces or recalculates the data in the paper.
+
+## What the Casebook does not do
+
+- It does not give a probability that life is present.
+- It does not review a whole field. Each case covers one measurement and the sources needed to judge it.
+- It does not report new measurements. The cases explain and check published work.
+
+## Corrections
+
+Substantive changes are logged here with the date, the case and claim identifiers, what changed, why, and the source. Corrections to the Casebook are kept separate from later changes in the published literature, such as an author correction or a reanalysis. Spelling and formatting fixes are not logged.
+
+No corrections have been made yet.
+
+## Licences
+
+Original text and drawings on this site are shared under the Creative Commons Attribution 4.0 International licence (CC BY 4.0), and code under the MIT licence. Material from other sources, such as the data behind some plots, keeps its own licence, which is stated on the page that uses it. See [Sources and licences](about.qmd#sources).
+
+## Contact
+
+To report an error or ask a question, see the contact details on the [About](about.qmd) page.

@@ -1,0 +1,17 @@
+---
+title: "Concepts"
+toc: false
+---
+
+Every case uses the same few ideas to judge how far a measurement can go. These short pages explain them, with examples from the cases.
+
+| Concept | What it explains | Used in |
+|---|---|---|
+| [Signal, identity, source, biology](signal-identity-source-biology.qmd) | The four steps from a measurement to a claim about life, and how far each case reaches | [Bennu](../cases/bennu-amino-acids/index.qmd), [Methane on Mars](../cases/mars-methane/index.qmd), [Molecular diversity](../cases/molecular-diversity/index.qmd), [Isua](../cases/isua-stromatolites/index.qmd), [Enceladus](../cases/enceladus-phosphate/index.qmd), [Ozone on Earth](../cases/earth-as-an-exoplanet/index.qmd), [K2-18 b](../cases/k2-18b-dms/index.qmd), [Venus](../cases/venus-phosphine/index.qmd) |
+| [What life needs and what life leaves behind](what-life-needs-and-leaves-behind.qmd) | What a nutrient, a gas and a mixture can tell us about life | [Enceladus](../cases/enceladus-phosphate/index.qmd#so-is-this-a-sign-of-life), [Ozone on Earth](../cases/earth-as-an-exoplanet/index.qmd#biology), [Molecular diversity](../cases/molecular-diversity/index.qmd#so-is-this-a-sign-of-life) |
+| [Was life here, or is it active now?](was-life-here-or-is-it-active-now.qmd) | What a shape or gas can tell us about when a process happened | [Isua](../cases/isua-stromatolites/index.qmd#so-did-microbes-build-them), [Methane on Mars](../cases/mars-methane/index.qmd#what-could-change-the-answer) |
+| [Detection limits, upper limits and blanks](detection-limits-upper-limits-and-blanks.qmd) | What we can conclude when a signal is weak or missing | [Bennu](../cases/bennu-amino-acids/index.qmd), [Methane on Mars](../cases/mars-methane/index.qmd), [Molecular diversity](../cases/molecular-diversity/index.qmd), [Enceladus](../cases/enceladus-phosphate/index.qmd), [Venus](../cases/venus-phosphine/index.qmd) |
+| [Matrix effects](matrix-effects.qmd) | How the rest of a sample can change what we measure | [Bennu](../cases/bennu-amino-acids/index.qmd), [Methane on Mars](../cases/mars-methane/index.qmd), [Enceladus](../cases/enceladus-phosphate/index.qmd) |
+| [Free or total? Why preparation matters](free-or-total.qmd) | Why one rock can give two amounts of the same molecule, and how to compare samples fairly | [Bennu](../cases/bennu-amino-acids/index.qmd), [Molecular diversity](../cases/molecular-diversity/index.qmd) |
+| [How sure? Sigma and significance](how-sure-sigma-and-significance.qmd) | What a number like 3σ tells us, why searching many places matters, and why two σ values cannot always be compared | [K2-18 b](../cases/k2-18b-dms/index.qmd), [Methane on Mars](../cases/mars-methane/index.qmd), [Venus](../cases/venus-phosphine/index.qmd) |
+| [Look-alikes and misses](look-alikes-and-misses.qmd) | Two ways a test can be wrong: a "yes" when nothing is there, and a "no" when something is | [Bennu](../cases/bennu-amino-acids/index.qmd), [Methane on Mars](../cases/mars-methane/index.qmd), [K2-18 b](../cases/k2-18b-dms/index.qmd), [Enceladus](../cases/enceladus-phosphate/index.qmd), [Isua](../cases/isua-stromatolites/index.qmd), [Molecular diversity](../cases/molecular-diversity/index.qmd), [Ozone on Earth](../cases/earth-as-an-exoplanet/index.qmd), [Venus](../cases/venus-phosphine/index.qmd) |

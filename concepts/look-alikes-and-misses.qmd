@@ -1,0 +1,202 @@
+---
+title: "Look-alikes and misses"
+subtitle: "Two ways a test can be wrong, and how the cases guard against them"
+---
+
+## The question
+
+Every test that looks for a sign of life can go wrong in two ways. It can say "yes" when the true answer is "no". It can also say "no" when the true answer is "yes". The cases in the Casebook show both kinds:
+
+- A sample from the asteroid Bennu contained more L-valine than D-valine. But L-valine also appeared in the procedural blank, so the extra L-valine may have come from the laboratory [@glavin2025, Results and fig. 3d].
+- On Mars, one team concludes that the methane reported by the rover may come from the rover itself [@viscardy2025, Sections 3.4 and 7].
+- Also on Mars, the orbiter found no methane, but it could rarely look close to the ground [@montmessin2021, Section 3.2].
+
+This page calls the first kind of error a **look-alike** and the second a **miss**. It sorts the look-alikes in the cases by the step of the [chain from a signal to life](signal-identity-source-biology.qmd#steps) where they act. It then explains why "not found" is not the same as "not there".
+
+## Two ways to be wrong {#two-ways}
+
+![The four possible results of a test. Two are correct; the two orange boxes are the two ways to be wrong. Own drawing.](figures/lam_two_ways.svg){fig-alt="A two-by-two grid. Columns: really there, not really there. Rows: test says yes, test says no. Top left, blue: correct find. Top right, orange: look-alike, or false positive, for example a peak from the blank, not from the sample. Bottom left, orange: miss, or false negative, for example a gas present only where the instrument did not look. Bottom right, blue: correct no." width="100%"}
+
+A **look-alike**, also called a false positive, is a "yes" when nothing is really there. A **miss**, also called a false negative, is a "no" when something is there.
+
+Statisticians describe the same two errors with the idea that nothing is there. An error of the first kind rejects that idea when it is true. The test is built so that the chance of this error is no more than a small level chosen in advance. An error of the second kind keeps the idea when something is in fact there. The chance that a test catches a real signal is called its **power** [@pdg2024, Ch. 40, Sec. 40.3.1].
+
+The page [How sure? Sigma and significance](how-sure-sigma-and-significance.qmd#chance) shows how often noise alone produces a look-alike of a given size.
+
+## Look-alikes at the signal step {#signal}
+
+The first question in the chain is: is something really there? A look-alike at this step is a "signal" made by noise or by the instrument.
+
+- **K2-18 b.** In the mid-infrared data, neighbouring wavelength channels differ on average by about 3.1 times their mean error bar [@stevenson2025, Sec. 2.1.1 and Fig. 3]. When the data were grouped into bins starting at 8 different positions, the result changed between no gas, chloroethane, and DMS or DMDS. None of the 8 gave a detection above 3σ [@stevenson2025, Sec. 3.2 and Fig. 5]. These authors attribute the features to red noise: noise in which neighbouring points do not vary independently [@stevenson2025, Abstract and Sec. 5]. The team that reported DMS argues that similar features in several planets make pure noise unlikely. It still calls the evidence for the molecules hints that need more observations [@binet2026, Abstract, Sec. 2.2.4 and 5].
+- **Methane on Mars, rover.** The rover measures three absorption lines of methane. Viscardy and colleagues report that, in five experiments, the three lines gave amounts that do not agree, although they come from the same gas. They argue that the reported uncertainties are probably too small, and that the results suggest errors that were not taken into account [@viscardy2025, Sections 4 and 5].
+- **Enceladus.** In the Cassini spectra of ice grains, the team attributed the first two small peaks to contamination on the instrument's target, not to the grains. It used observations from early in the mission, when salt deposits on the target were negligible [@postberg2023phosphate, Fig. 1 and Methods].
+
+- **Venus.** Whether a faint radio line stands out can depend on how the smooth level under it is drawn. Two teams re-analysed the radio data and found no statistically significant line [@snellen2020; @thompson2021venus]. The team that reported phosphine replies by modelling the ripples in another way, as a sum of regular waves. It finds that a line of the size it reported would stand out clearly from them [@greaves2020addendum, Abstract and Fourier section]. After the ALMA data were processed again, the same team writes that the phosphine seen by ALMA is much fainter than first reported [@greaves2020reply, Sec. 2].
+
+See the [K2-18 b case](../cases/k2-18b-dms/index.qmd#binning), the [Mars methane case](../cases/mars-methane/index.qmd) and the [Venus phosphine case](../cases/venus-phosphine/index.qmd#baseline).
+
+## Look-alikes at the identity step {#identity}
+
+The second question is: what is it? Here the signal is real, but something else could make the same signal.
+
+- **Same mass, different molecule.** Carbon monoxide (CO) and nitrogen (N₂) both have a mass of about 28. Only their exact masses, 27.9949 and 28.0061, tell them apart (our calculation from standard atomic masses). See [exact mass](../techniques/mass-spectrometry.qmd#exact-mass).
+- **Same time, different molecule.** In chromatography, a peak at the same time as a standard is a clue, not a proof. See [standards and blanks](../techniques/chromatography.qmd#standards).
+- **Nearby line, different molecule.** In radio spectroscopy, the lines of two different molecules can lie so close together that they are hard to tell apart. See [frequency as speed](../techniques/radio-spectroscopy.qmd#velocity).
+- **K2-18 b.** One team added one molecule at a time to a model of the planet's air. Of 90 molecules, 59 were favoured at 2σ or more in one of the two ways the mid-infrared data were processed [@welbanks2025, K2-18 b case study and Methods]. In the claiming team's own search of the same data, several molecules passed their test, and chloroethane scored higher than DMS [@picaciamarra2026, Sec. 4.1.1 and Table 1].
+- **Isua.** The shapes are real. One team describes cones, with the layers above lapping onto their sides in all directions [@vankranendonk2025]. The other describes long, straight ridges that run with the folds of the rock, and interprets their insides as boudins, lumps of rock stretched during deformation [@zawaski2020]. Our reading is that calling the shapes stromatolites already says that microbes helped to build them, so the debate turns on the shape itself.
+
+- **Venus.** The nearest line of sulfur dioxide (SO₂) lies only 1.3 km/s from the phosphine line on the speed scale [@greaves2020arxiv, Results]. Lincowski and colleagues find that SO₂ alone can explain the JCMT line [@lincowski2021, Sec. 3.1]. The team that reported phosphine finds that SO₂ could make only about 10% of it [@greaves2022, Abstract]. A probe fell through the clouds of Venus in 1978. In its data, phosphine and hydrogen sulfide have almost the same mass, and its instrument could not tell them apart [@mogul2021, Sec. 2.2]. See the [Venus phosphine case](../cases/venus-phosphine/index.qmd#identity).
+
+**A check at this step: Enceladus.** Nine spectra showed three extra peaks. The team searched libraries of known spectra, and then reproduced the main features in the laboratory, with a laser experiment on a mixture of sodium phosphates [@postberg2023phosphate, Results and Methods]. Our reading is that a laboratory copy of the signal, made from a known substance, is a direct test of what the signal is.
+
+## Look-alikes at the source step {#source}
+
+The third question is: where did it come from? Here the substance is real, but it may not come from the sample, or not from life.
+
+- **From the laboratory.** In the Bennu blank, the L-valine peak is about two-thirds of the height of the Bennu L-valine peak (read from the figure) [@glavin2025, fig. 3d]. The authors state that laboratory contamination is a possible source [@glavin2025, Results].
+- **From the instrument.** The rover's laser sits in a chamber that contains methane from Earth. Viscardy and colleagues estimate that a leak of generally less than 0.1% of that chamber's air would be enough to give the rover's values. They state that their estimates do not prove that this is what happened [@viscardy2025, Sections 2, 3.1, 3.3, 3.4 and 6]. The rover team reports that its checks show no evidence of an important leak [@webster2021, Section 2.3].
+- **From Earth, inside the sample.** In a study that sorts samples by their mix of amino acids, some meteorites that may contain material from Earth fall among the samples made by life [@yoffe2026arxiv, Results and Fig. 2a].
+- **From the star.** For K2-18 b, one team corrected for a spot on the star that the planet crossed. The correction mainly shifted the spectrum, by less than its typical error bar. The authors report that this small shift is what points to a lighter atmosphere in their results [@fernandezrodriguez2026, Sec. 4.1–4.2 and 7.1].
+- **From chemistry without life.** Models show that ozone could reach detectable levels on some lifeless planets [@domagalgoldman2014ozone, Abstract]. The team that reported DMS on K2-18 b notes that laboratory experiments have made DMS and DMDS without life. It argues, however, that such sources are unlikely to explain the amounts it infers [@madhusudhan2025, Sec. 4.2–4.3]. The authors of the Earth ozone study warn that a detection of the ozone band could be a false positive [@robinson2014lcross, Abstract].
+
+## Misses: not found is not the same as not there {#misses}
+
+A "no" covers only what the test could see, where it looked and when.
+
+- **Mars orbiter.** The best limits came from heights of about 10–30 km. Fewer than 10 of the 640 observations reached below 5 km, and dust made the limits weaker near the equator and in some seasons [@montmessin2021, Abstract and Section 3.2]. So the orbiter's "no" rests on very few observations of the air near the ground. See [what the Mars upper limit covers](detection-limits-upper-limits-and-blanks.qmd#mars-upper-limits).
+- **Enceladus.** Of 345 salt-rich spectra in the comparison group, 9 were rich in phosphate. The other 336 showed no detectable phosphate: less than 5 micromoles per litre [@postberg2023phosphate, Results]. The team suspected that some phosphate-rich grains could be harder to recognise when the instrument was triggered in a different way, so they could be missing from the group [@postberg2023phosphate, Methods]. A related salt, phosphite, did not show its marker peak. For the phosphate-rich grains, under the conditions of the laboratory copy, this gives an upper limit of about 5 millimoles per litre, not zero [@postberg2023phosphate, Results and Methods]. See [what the Enceladus phosphite limit covers](detection-limits-upper-limits-and-blanks.qmd#enceladus-phosphite).
+- **Molecular diversity.** In the combined table used by the molecular-diversity study, a zero is not always a measured zero. In the original papers, it can mean "not detected", "below a limit", "overlapping signal", "not determined" or "never looked for". See [the molecular-diversity case](../cases/molecular-diversity/index.qmd) and [what changes when we count fewer compounds](detection-limits-upper-limits-and-blanks.qmd#diversity-cutoffs).
+- **Bennu.** A 2026 study measured the isotopes of several Bennu amino acids. Valine was detected, but the study gives no isotope value for it, because values are reported only for amino acids present in sufficient amounts [@baczynski2026, Results and Table 1].
+- **Broad, smooth signals.** A group of radio dishes working together can miss a signal that is spread smoothly over a large area, such as a whole planet. See [what an interferometer misses](../techniques/radio-spectroscopy.qmd#missing).
+
+- **Venus.** Instruments that looked at other heights, at other times, found no phosphine. The infrared study could see only the few kilometres above the cloud top [@encrenaz2020, Sect. 4]. The authors of the Venus Express study note that they measured at other times and places than the claim [@trompet2021, Sec. 5]. Lincowski and colleagues argue that SO₂ can explain the radio line. Even so, they write that phosphine in the clouds is not ruled out, because the radio observations cannot reach the heights of the cloud decks [@lincowski2021, Sec. 4]. See [other instruments, other heights](../cases/venus-phosphine/index.qmd#heights).
+- **Winchcombe meteorite.** One amino acid, β-alanine, was found in the part of the extract that was treated with acid, but not in the part measured without acid [@chan2024, Table 3]. See [found in one, not found in the other](free-or-total.qmd#not-found).
+
+**Our reading.** Earth shows the same problem from the other side. We know that Earth has life. Yet the authors of the Earth ozone study conclude that this one ozone band, seen alone, would not show life on another planet [@robinson2014lcross, Conclusions]. So a rule that asks for more than one band would answer "life not shown" even for a planet that has life. That answer is not a "no": it means that the data are not enough.
+
+## Removing evidence is not proving absence {#absence}
+
+When a possible sign of life turns out to be a look-alike, that removes one piece of evidence. Our reading is that it does not show that there was no life. At Isua, for example, even if the shapes are not stromatolites, other signs from the same rocks, such as carbon, are studied separately [@westall2025, Section 2(c)].
+
+## The trade-off {#trade-off}
+
+**Our reading.** Every rule for saying "yes" sets a bar. Raise the bar, and noise passes it less often, so there are fewer look-alikes. But weak real signals now fall short, so there are more misses. Lower the bar, and the opposite happens. Statisticians handle this by fixing the chance of a look-alike first, and then choosing the test that catches real signals most often [@pdg2024, Ch. 40, Sec. 40.3.1].
+
+### Try it yourself: where to set the bar
+
+::: {.whatif}
+*Teaching model with made-up numbers. It does not use data from any case.*
+
+The grey curve shows test results when **nothing is there**: noise only, centred on zero, with a spread of 1σ. The blue curve shows test results when a **real signal** is there. Its centre sits 2σ, 3σ or 5σ above zero, depending on how strong the signal is. Move the bar, and choose how strong the real signal is.
+
+```{=html}
+<div class="whatif-widget" id="bar-model">
+  <label for="barT" class="whatif-label">Bar for saying "yes": <strong><span id="barTOut">2.0</span>σ</strong></label>
+  <input type="range" id="barT" min="0" max="5" step="0.1" value="2" aria-describedby="barResult">
+  <div style="margin:0.4rem 0 0.2rem">Real signal:
+    <label style="margin-left:0.6rem"><input type="radio" name="barS" value="2"> weak (2σ)</label>
+    <label style="margin-left:0.6rem"><input type="radio" name="barS" value="3" checked> medium (3σ)</label>
+    <label style="margin-left:0.6rem"><input type="radio" name="barS" value="5"> strong (5σ)</label>
+  </div>
+  <div class="whatif-result" id="barResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-caption"><strong>Look-alikes:</strong> <span id="barFPOut"></span> of results with nothing there pass the bar.<br><strong>Misses:</strong> <span id="barFNOut"></span> of results with a real signal fall below it.<br><span id="barMsgOut"></span></div>
+  </div>
+  <svg id="barChart" viewBox="0 0 320 208" width="100%" style="max-width:480px" role="img" aria-label="Two bell curves and a bar"></svg>
+</div>
+<script>
+(function () {
+  /* Normal distribution; error function by Abramowitz and Stegun 7.1.26 (error below 1.5e-7). */
+  function erf(x) { var s = x < 0 ? -1 : 1; x = Math.abs(x); var t = 1 / (1 + 0.3275911 * x);
+    var y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x); return s * y; }
+  function Phi(z) { return 0.5 * (1 + erf(z / Math.SQRT2)); }
+  function pdf(z) { return Math.exp(-z * z / 2) / Math.sqrt(2 * Math.PI); }
+  var L = 20, R = 312, T = 24, B = 142, XMIN = -3.5, XMAX = 8.5;
+  var BLUE = "#257de0", ORANGE = "#e8601c", INK2 = "#5e5e5e", GREY = "#9a9a9a";
+  function xp(z) { return L + (z - XMIN) / (XMAX - XMIN) * (R - L); }
+  function yp(p) { return B - p / 0.40 * (B - T); }
+  function pct(p) { var v = 100 * p; return v >= 1 ? v.toFixed(1) + "%" : v >= 0.01 ? v.toFixed(2) + "%" : "less than 0.01%"; }
+  function area(mu, from, to) { var pts = [xp(from).toFixed(1) + "," + B]; for (var z = from; z <= to + 1e-9; z += 0.05) pts.push(xp(z).toFixed(1) + "," + yp(pdf(z - mu)).toFixed(1)); pts.push(xp(to).toFixed(1) + "," + B); return pts.join(" "); }
+  function curve(mu) { var pts = []; for (var z = XMIN; z <= XMAX + 1e-9; z += 0.05) pts.push(xp(z).toFixed(1) + "," + yp(pdf(z - mu)).toFixed(1)); return pts.join(" "); }
+  function render() {
+    var t = parseFloat(document.getElementById("barT").value);
+    var s = parseFloat(document.querySelector('input[name="barS"]:checked').value);
+    var fp = 1 - Phi(t), fn = Phi(t - s);
+    document.getElementById("barTOut").textContent = t.toFixed(1);
+    document.getElementById("barT").setAttribute("aria-valuetext", t.toFixed(1) + " sigma");
+    document.getElementById("barFPOut").textContent = pct(fp);
+    document.getElementById("barFNOut").textContent = pct(fn);
+    document.getElementById("barMsgOut").textContent = (fp > 0.05 && fn > 0.05) ? "Both errors are common: the curves overlap at this bar."
+      : fp > 0.05 ? "Many look-alikes: noise often passes this bar."
+      : fn > 0.05 ? "Few look-alikes, but many real signals are missed."
+      : "Both errors are rare at this bar.";
+    var g = "";
+    g += '<polygon points="' + area(0, t, XMAX) + '" fill="' + ORANGE + '" fill-opacity="0.55"/>';
+    g += '<polygon points="' + area(s, XMIN, t) + '" fill="' + BLUE + '" fill-opacity="0.30"/>';
+    g += '<polyline points="' + curve(0) + '" fill="none" stroke="' + GREY + '" stroke-width="2"/>';
+    g += '<polyline points="' + curve(s) + '" fill="none" stroke="' + BLUE + '" stroke-width="2"/>';
+    g += '<line x1="' + L + '" y1="' + B + '" x2="' + R + '" y2="' + B + '" stroke="' + INK2 + '"/>';
+    g += '<line x1="' + xp(t).toFixed(1) + '" y1="' + (T - 3) + '" x2="' + xp(t).toFixed(1) + '" y2="' + B + '" stroke="#191919" stroke-width="2"/>';
+    g += '<text x="' + xp(t).toFixed(1) + '" y="' + (T - 7) + '" font-size="12" text-anchor="middle" fill="#191919">bar</text>';
+    for (var z = -2; z <= 8; z += 2) g += '<text x="' + xp(z).toFixed(1) + '" y="' + (B + 14) + '" font-size="12" text-anchor="middle" fill="' + INK2 + '">' + (z < 0 ? "−" + (-z) : z) + 'σ</text>';
+    g += '<text x="' + L + '" y="' + (B + 31) + '" font-size="12" fill="' + INK2 + '">Grey: nothing there. Blue: real signal.</text>';
+    g += '<text x="' + L + '" y="' + (B + 46) + '" font-size="12" fill="' + INK2 + '">Orange area: look-alikes.</text>';
+    g += '<text x="' + L + '" y="' + (B + 61) + '" font-size="12" fill="' + INK2 + '">Shaded blue area: misses.</text>';
+    var chart = document.getElementById("barChart"); chart.innerHTML = g;
+    chart.setAttribute("aria-label", "Bar at " + t.toFixed(1) + " sigma, real signal at " + s + " sigma: look-alikes " + pct(fp) + ", misses " + pct(fn) + ".");
+  }
+  document.getElementById("barT").addEventListener("input", render);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="barS"]'), function (el) { el.addEventListener("change", render); });
+  render();
+})();
+</script>
+```
+
+**What to notice:** when the two curves overlap, no bar removes both errors. A high bar, such as 5σ, almost removes look-alikes, but it misses most weak signals. Only a stronger signal, or less noise, moves the curves apart and makes both errors rare.
+:::
+
+## How the cases guard against look-alikes and misses {#checks}
+
+| Case | Possible look-alike | Possible miss | Check used |
+|---|---|---|---|
+| Bennu | Amino acids from the laboratory | — | A procedural blank, processed in parallel with the sample |
+| Mars, orbiter | — | Methane where the orbiter cannot see | A small made-up signal added to real spectra, and found again |
+| Mars, rover | Methane from inside the instrument | — | Runs with the sample cell full and empty, compared |
+| K2-18 b | Detector noise; other molecules | — | Bins moved to 8 positions; hundreds of molecules tested one by one |
+| Enceladus | Contamination peaks; other salts | Phosphate-rich grains left out of the group | A laboratory copy of the signal; a comparison group matched by trigger |
+| Isua | Shapes made by deformation | — | The shapes followed into the rock in three dimensions |
+| Molecular diversity | A sorting score that looks better than it would on new samples | — | Each sample sorted only by the other samples |
+| Venus | A line made by the baseline or the calibration; a line of SO₂ | Phosphine at heights or times not observed | The same processing run at 95 other frequencies; the baseline drawn in a second way; the ALMA data processed again |
+
+: Checks used in the cases. Sources: Glavin et al. 2025 (Methods); Montmessin et al. 2021 (Section 2.3); Webster et al. 2021 (Section 2); Stevenson et al. 2025 (Sec. 3.2); Pica-Ciamarra et al. 2026 (Sec. 3.2.1–3.2.2); Postberg et al. 2023 (Methods); Zawaski et al. 2020 (abstract); the Casebook's re-analysis on the molecular-diversity page; Greaves et al., Addendum, arXiv 2012.05844 (Testing for fake lines; Fourier section); Greaves et al., arXiv 2011.08176 (Sec. 2).
+
+**Our reading.** Most checks in the table guard against look-alikes. Fewer guard against misses: the injected signal on Mars shows that the orbiter could see methane where it looked, but not where it did not look. A "no" is easier to report than to check.
+
+## What this teaches
+
+Before trusting a "yes" or a "no", ask:
+
+1. What else could give the same signal: noise, the instrument, the laboratory, another molecule, or chemistry without life?
+2. Was a blank, a standard, a known added signal or a laboratory copy of the signal run?
+3. What could the test not see: which places, heights, times, amounts or compounds?
+4. Would a stricter or a looser rule change the answer?
+
+## Check the evidence
+
+The claims on this page were checked against the sources on 14 December 2026; the Venus points were added on 21 December 2026. Each case fact repeats a claim from its case page, with the same citation.
+
+- **Definitions.** The *Review of Particle Physics* by the Particle Data Group (Navas et al. 2024) is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The words "false positive" and "false negative" are our everyday names for the two errors it defines [@pdg2024].
+- **Bennu, Mars and Enceladus.** Glavin et al. (2025), Baczynski et al. (2026), Montmessin et al. (2021), Webster et al. (2021) and Postberg et al. (2023) are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Viscardy et al. (2025) uses [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), which allows reuse for non-commercial purposes only [@glavin2025; @baczynski2026; @montmessin2021; @webster2021; @postberg2023phosphate; @viscardy2025].
+- **K2-18 b.** The papers are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the study by Welbanks et al. is used in its arXiv version 3, under the same licence [@stevenson2025; @binet2026; @welbanks2025; @picaciamarra2026; @fernandezrodriguez2026; @madhusudhan2025].
+- **Isua.** Westall (2025) is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Zawaski et al. (2020) and Van Kranendonk et al. (2025) are subscription papers. We use only their public abstracts, in our own words and without their numbers [@westall2025; @zawaski2020; @vankranendonk2025].
+- **Molecular diversity.** The study's result comes from version 2 of its arXiv preprint, which is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and is reported in our own words, as on the case page. The other points come from the Casebook's own re-analysis of the study's released data, which also carry CC BY 4.0 [@yoffe2026arxiv; @yoffe2026data].
+- **Ozone on Earth.** The two journal papers are all rights reserved. We use only their abstracts and conclusions, in our own words and without their numbers [@robinson2014lcross; @domagalgoldman2014ozone].
+- **Venus.** The papers by Greaves and colleagues are used in their arXiv versions, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Lincowski et al. (2021), Encrenaz et al. (2020) and Trompet et al. (2021) are published under CC BY 4.0, and Mogul et al. (2021) under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Snellen et al. (2020) and Thompson (2021) have no open licence, so we give only their conclusions, in our own words and without numbers. The facts repeat claims from the [Venus phosphine case](../cases/venus-phosphine/index.qmd), with the same citations [@greaves2020arxiv; @greaves2020addendum; @greaves2020reply; @greaves2022; @lincowski2021; @encrenaz2020; @trompet2021; @mogul2021; @snellen2020; @thompson2021venus].
+- **Winchcombe.** Chan et al. (2024) is published under a [Creative Commons Attribution licence](https://creativecommons.org/licenses/by/4.0/). The point repeats a claim from the [Free or total?](free-or-total.qmd#not-found) page, with the same citation; it was added on 22 December 2026 [@chan2024].
+- **Masses.** The exact masses of CO and N₂ are our calculation from standard atomic masses, as on the mass spectrometry page.
+- **Radio telescopes.** The two points about radio telescopes are general background. They are explained, with their sources, on the [radio spectroscopy](../techniques/radio-spectroscopy.qmd) page.
+- **Drawing and teaching model.** Both are our own and show no figure or data from any paper. The model uses made-up numbers. Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

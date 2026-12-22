@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-labelledby="ttl dsc" font-family="Helvetica, Arial, sans-serif">
+<title id="ttl">A cone and a ridge cut in two directions</title>
+<desc id="dsc">Teaching drawing. Top row: a cone. Bottom row: a long ridge. Cut 1, along the rock surface, shows the same pointed outline for both. Cut 2, at a right angle, shows a point for the cone but a long flat-topped band for the ridge.</desc>
+<rect x="0" y="0" width="760" height="520" fill="#ffffff"/>
+<text x="130" y="34" font-size="16" text-anchor="middle" font-weight="bold" fill="#1f2d2b">The shape in the rock</text>
+<text x="390" y="34" font-size="16" text-anchor="middle" font-weight="bold" fill="#2b6cb0">Cut 1: along the surface</text>
+<text x="630" y="34" font-size="16" text-anchor="middle" font-weight="bold" fill="#c05621">Cut 2: at a right angle</text>
+<text x="18" y="80" font-size="17" text-anchor="start" font-weight="bold" fill="#1f2d2b">Cone</text>
+<path d="M68,205 A62,20 0 0 1 192,205" fill="none" stroke="#5b6b66" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M68,205 L130,100 L192,205 A62,20 0 0 1 68,205 Z" fill="#7fa79b" stroke="#1f2d2b" stroke-width="2"/>
+<path d="M130,100 L192,205 A62,20 0 0 1 148,224 Z" fill="#5d8a7d" opacity="0.55"/>
+<line x1="46" y1="205" x2="214" y2="205" stroke="#2b6cb0" stroke-width="3" stroke-dasharray="7 5"/>
+<line x1="146" y1="171" x2="114" y2="239" stroke="#c05621" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="224" y="210" font-size="15" text-anchor="middle" font-weight="bold" fill="#2b6cb0">1</text>
+<text x="106" y="255" font-size="15" text-anchor="middle" font-weight="bold" fill="#c05621">2</text>
+<rect x="285" y="80" width="210" height="140" rx="6" fill="#efebe2" stroke="#d6cfbf"/>
+<polygon points="330,205 390,105 450,205" fill="#7fa79b" stroke="#1f2d2b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="285" y1="205" x2="495" y2="205" stroke="#d6cfbf" stroke-width="2"/>
+<text x="390" y="239" font-size="14" text-anchor="middle" font-weight="bold" fill="#2b6cb0">a point</text>
+<rect x="525" y="80" width="210" height="140" rx="6" fill="#efebe2" stroke="#d6cfbf"/>
+<polygon points="570,205 630,105 690,205" fill="#7fa79b" stroke="#1f2d2b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="525" y1="205" x2="735" y2="205" stroke="#d6cfbf" stroke-width="2"/>
+<text x="630" y="239" font-size="14" text-anchor="middle" font-weight="bold" fill="#c05621">a point again</text>
+<text x="18" y="280" font-size="17" text-anchor="start" font-weight="bold" fill="#1f2d2b">Ridge</text>
+<line x1="94.0" y1="390.0" x2="210.0" y2="390.0" stroke="#5b6b66" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polygon points="108.0,315.0 152.0,285.0 210.0,390.0 166.0,420.0" fill="#5d8a7d" stroke="#1f2d2b" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="50.0,420.0 108.0,315.0 166.0,420.0" fill="#7fa79b" stroke="#1f2d2b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="108.0" y1="315.0" x2="152.0" y2="285.0" stroke="#1f2d2b" stroke-width="2"/>
+<line x1="158.0" y1="281.0" x2="178.0" y2="267.0" stroke="#5b6b66" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="182.0" y="261.0" font-size="12" text-anchor="start" font-weight="normal" fill="#5b6b66" font-style="italic">continues</text>
+<line x1="46.0" y1="405.0" x2="214.0" y2="405.0" stroke="#2b6cb0" stroke-width="3" stroke-dasharray="7 5"/>
+<line x1="90.4" y1="432.0" x2="169.6" y2="378.0" stroke="#c05621" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="224.0" y="410.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#2b6cb0">1</text>
+<text x="80.4" y="454.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#c05621">2</text>
+<rect x="285" y="280" width="210" height="140" rx="6" fill="#efebe2" stroke="#d6cfbf"/>
+<polygon points="330,405 390,305 450,405" fill="#7fa79b" stroke="#1f2d2b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="285" y1="405" x2="495" y2="405" stroke="#d6cfbf" stroke-width="2"/>
+<text x="390" y="439" font-size="14" text-anchor="middle" font-weight="bold" fill="#2b6cb0">a point</text>
+<rect x="525" y="280" width="210" height="140" rx="6" fill="#efebe2" stroke="#d6cfbf"/>
+<rect x="530" y="305" width="200" height="100" fill="#7fa79b" stroke="none"/>
+<line x1="530" y1="305" x2="730" y2="305" stroke="#1f2d2b" stroke-width="2"/>
+<line x1="525" y1="405" x2="735" y2="405" stroke="#d6cfbf" stroke-width="2"/>
+<text x="630" y="439" font-size="14" text-anchor="middle" font-weight="bold" fill="#c05621">a long band, no point</text>
+<line x1="20" y1="252" x2="740" y2="252" stroke="#e2e2e2" stroke-width="1"/>
+<text x="380.0" y="482" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2d2b">Cut 1 cannot tell a cone from a ridge. Cut 2 can.</text>
+<text x="380.0" y="506" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6b66" font-style="italic">Drawing for teaching, not real data. Not to scale.</text>
+</svg>

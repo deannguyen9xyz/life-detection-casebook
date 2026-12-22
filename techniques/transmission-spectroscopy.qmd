@@ -1,0 +1,212 @@
+---
+title: "Transmission spectroscopy"
+subtitle: "How scientists read a planet's air in the light of its star"
+---
+
+## In one sentence {#summary}
+
+In **transmission spectroscopy**, a telescope measures starlight while a planet passes in front of its star; a little of that light shines through the planet's air, and the gases in the air take out certain wavelengths.
+
+Used in the Casebook: [K2-18 b and DMS](../cases/k2-18b-dms/index.qmd). It uses the same idea as [solar occultation](solar-occultation.qmd), where an orbiter watches the Sun through the edge of the air of Mars. Radio telescopes read the gases in a planet's air in another way, from the planet's own radio glow: see [Radio spectroscopy](radio-spectroscopy.qmd).
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## The idea: a ring of air in front of a star {#idea}
+
+Some planets pass in front of their star once in every orbit, as seen from Earth. This is called a **transit**. During a transit, the planet blocks a small part of the star's light, so the star looks a little fainter.
+
+The planet's air forms a thin ring around the planet. Some starlight passes through this ring on its way to the telescope. Gases in the air absorb light at their own wavelengths, so at those wavelengths the ring blocks a little more light, and the planet looks a little larger (see [every gas has its own barcode](laser-absorption-spectroscopy.qmd#idea)).
+
+![A planet passing in front of its star. The planet blocks a small part of the starlight. A little light passes through the thin ring of air around the planet, and the gases in it take out certain colours. Own drawing; not to scale: the ring of air is drawn far too thick.](figures/tr_geometry.svg){fig-alt="Drawing of a large yellow star with a small dark planet in front of it. A pale ring around the planet is labelled ring of air: some starlight passes through it and gases take out certain colours. The planet is labelled: blocks a small, fixed part of the light. An arrow points towards the telescope." width="100%"}
+
+## How small is the signal? {#size}
+
+The part of the starlight that a planet blocks is called the **transit depth**. It is usually given in **parts per million (ppm)**. A planet with one tenth of the width of its star blocks one hundredth of the star's disk, which is 10,000 ppm (our arithmetic).
+
+The ring of air is much thinner than the planet. So the extra light that the air takes out is only a small part of the transit depth. This is why the measurement needs a large telescope, many minutes of steady observation, and careful work on the data. Try it in the model below.
+
+### Try it yourself: how big is the signal?
+
+::: {.whatif}
+*Teaching model with made-up numbers. The geometry is simplified.*
+
+Choose the size of the planet, the thickness of the layer of air that absorbs, and how strongly one gas absorbs. The model shows the transit depth and the extra depth at the wavelength of the gas. Each point in the spectrum has the same made-up uncertainty of 30 ppm.
+
+```{=html}
+<div class="whatif-widget" id="transit-model">
+  <label for="rpIn" class="whatif-label">Planet width compared with the star: <strong><span id="rpOut">5</span>%</strong></label>
+  <input type="range" id="rpIn" min="2" max="12" step="1" value="5">
+  <label for="hIn" class="whatif-label">Thickness of the absorbing air, compared with the planet's radius: <strong><span id="hOut">2</span>%</strong></label>
+  <input type="range" id="hIn" min="0.5" max="5" step="0.5" value="2">
+  <label for="gIn" class="whatif-label">How strongly the gas absorbs: <strong><span id="gOut">strong</span></strong></label>
+  <input type="range" id="gIn" min="0" max="2" step="1" value="2">
+  <div class="whatif-result" id="transitResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="extraOut">100 ppm</div>
+    <div class="whatif-caption">extra depth from the gas (transit depth: <span id="depthOut">2500</span> ppm)<br><span id="transitMsg"></span></div>
+  </div>
+  <svg id="transitChart" viewBox="0 0 460 240" width="100%" style="max-width:460px" role="img" aria-label="Made-up transmission spectrum"></svg>
+</div>
+<script>
+(function () {
+  // Teaching model, made-up numbers. Simplified geometry:
+  // transit depth = k^2 (k = planet radius / star radius);
+  // extra depth = 2 * k^2 * (h / 100) * strength, where h is the absorbing height in % of the planet radius.
+  var ERR = 30, N = 21, CENTRE = 10, WIDTH = 2.0;
+  var NOISE = [0.4, -0.7, 0.2, 0.9, -0.3, -1.0, 0.5, 0.1, -0.6, 0.8, -0.2, 0.6, -0.9, 0.3, 0.0, -0.4, 1.0, -0.8, 0.2, 0.7, -0.5];
+  var LEFT = 56, RIGHT = 450, TOP = 14, BASE = 190;
+  var BLUE = "#257de0", ORANGE = "#e8601c", INK = "#191919", INK2 = "#666666", GRID = "#e5e5e5";
+  var NAMES = ["none", "weak", "strong"], STRENGTH = [0, 0.5, 1];
+  function render() {
+    var k = parseFloat(document.getElementById("rpIn").value) / 100;
+    var h = parseFloat(document.getElementById("hIn").value);
+    var g = parseInt(document.getElementById("gIn").value, 10);
+    var depth = k * k * 1e6;
+    var extra = 2 * k * k * (h / 100) * STRENGTH[g] * 1e6;
+    var ratio = extra / ERR;
+    document.getElementById("rpOut").textContent = Math.round(k * 100);
+    document.getElementById("rpIn").setAttribute("aria-valuetext", Math.round(k * 100) + " percent");
+    document.getElementById("hOut").textContent = h;
+    document.getElementById("hIn").setAttribute("aria-valuetext", h + " percent");
+    document.getElementById("gOut").textContent = NAMES[g];
+    document.getElementById("gIn").setAttribute("aria-valuetext", NAMES[g]);
+    document.getElementById("extraOut").textContent = Math.round(extra) + " ppm";
+    document.getElementById("depthOut").textContent = Math.round(depth);
+    var msg = extra === 0 ? "No gas absorbs: the spectrum is flat, apart from the scatter of the points."
+      : ratio < 1 ? "The feature is smaller than the error bars: it is hidden."
+      : ratio < 3 ? "The feature is one to three error bars high: hard to tell from scatter."
+      : "The feature stands well above the error bars.";
+    document.getElementById("transitMsg").textContent = msg;
+    var lo = depth - 80, hi = depth + Math.max(extra, 60) + 80;
+    function y(v) { return BASE - (v - lo) / (hi - lo) * (BASE - TOP); }
+    var svg = "";
+    svg += '<line x1="' + LEFT + '" x2="' + RIGHT + '" y1="' + BASE + '" y2="' + BASE + '" stroke="' + INK2 + '"/>';
+    svg += '<line x1="' + LEFT + '" x2="' + LEFT + '" y1="' + TOP + '" y2="' + BASE + '" stroke="' + INK2 + '"/>';
+    svg += '<line x1="' + LEFT + '" x2="' + RIGHT + '" y1="' + y(depth) + '" y2="' + y(depth) + '" stroke="' + GRID + '" stroke-dasharray="4 4"/>';
+    svg += '<text x="' + (LEFT - 6) + '" y="' + (y(depth) + 4) + '" font-size="11" text-anchor="end" fill="' + INK2 + '">' + Math.round(depth) + '</text>';
+    var ideal = "";
+    for (var i = 0; i < N; i++) {
+      var x = LEFT + 14 + (RIGHT - LEFT - 28) * i / (N - 1);
+      var feat = extra * Math.exp(-0.5 * Math.pow((i - CENTRE) / WIDTH, 2));
+      var v = depth + feat + NOISE[i] * ERR;
+      ideal += (i ? " L" : "M") + x.toFixed(1) + "," + y(depth + feat).toFixed(1);
+      svg += '<line x1="' + x.toFixed(1) + '" x2="' + x.toFixed(1) + '" y1="' + y(v - ERR).toFixed(1) + '" y2="' + y(v + ERR).toFixed(1) + '" stroke="' + INK2 + '" stroke-width="1.2"/>';
+      svg += '<circle cx="' + x.toFixed(1) + '" cy="' + y(v).toFixed(1) + '" r="3.2" fill="' + BLUE + '"/>';
+    }
+    svg += '<path d="' + ideal + '" fill="none" stroke="' + ORANGE + '" stroke-width="2" stroke-dasharray="5 4"/>';
+    svg += '<text x="' + ((LEFT + RIGHT) / 2) + '" y="' + (BASE + 20) + '" font-size="12" text-anchor="middle" fill="' + INK2 + '">Wavelength (made-up)</text>';
+    svg += '<text x="14" y="' + ((TOP + BASE) / 2) + '" font-size="12" text-anchor="middle" fill="' + INK2 + '" transform="rotate(-90 14 ' + ((TOP + BASE) / 2) + ')">Transit depth (ppm)</text>';
+    svg += '<circle cx="' + (LEFT + 8) + '" cy="' + (BASE + 38) + '" r="3.2" fill="' + BLUE + '"/>';
+    svg += '<text x="' + (LEFT + 16) + '" y="' + (BASE + 42) + '" font-size="12" fill="' + INK + '">measured points, with error bars</text>';
+    svg += '<line x1="' + (LEFT + 220) + '" x2="' + (LEFT + 242) + '" y1="' + (BASE + 38) + '" y2="' + (BASE + 38) + '" stroke="' + ORANGE + '" stroke-width="2" stroke-dasharray="5 4"/>';
+    svg += '<text x="' + (LEFT + 248) + '" y="' + (BASE + 42) + '" font-size="12" fill="' + INK + '">without scatter</text>';
+    var chart = document.getElementById("transitChart");
+    chart.innerHTML = svg;
+    chart.setAttribute("aria-label", "Made-up spectrum. Transit depth " + Math.round(depth) + " ppm; extra depth from the gas " + Math.round(extra) + " ppm; error bars 30 ppm.");
+  }
+  ["rpIn", "hIn", "gIn"].forEach(function (id) { document.getElementById(id).addEventListener("input", render); });
+  render();
+})();
+</script>
+```
+
+**What to notice:** a small planet with thin air gives a feature of only a few tens of ppm, about the size of the error bars. Then the same scatter that moves single points up and down can look like a feature, or hide one.
+:::
+
+## From light curves to a spectrum {#spectrum}
+
+During a transit, the telescope records the brightness of the star again and again. A graph of brightness over time is called a **light curve**. It dips while the planet is in front of the star.
+
+![Light curves of the same transit at two colours. At a colour where a gas in the planet's air absorbs, the dip is a little deeper. Own drawing; made-up numbers; the difference is exaggerated.](figures/tr_lightcurve.svg){fig-alt="Graph of brightness of the star against time. A flat line dips during the transit and comes back. A blue solid line for a colour the air lets through has a dip labelled transit depth. An orange dashed line for a colour a gas absorbs dips a little deeper." width="100%"}
+
+The instrument spreads the starlight into many narrow ranges of wavelength, called **bins**, and measures a separate light curve for each bin. The depth of each light curve gives one point of the **transmission spectrum**: the transit depth at each wavelength. The first JWST study of the gas giant WASP-39 b built its spectrum in this way [@ers2023co2, Fig. 1 caption].
+
+![Each colour, or wavelength bin, has its own light curve. The depth of each light curve becomes one point of the spectrum. Where a gas absorbs, the points rise. Own drawing; made-up numbers.](figures/tr_spectrum.svg){fig-alt="Left: three small light curves labelled colour 1, colour 5 and colour 11, with dips of different depth. An arrow points right to a graph of transit depth in ppm against wavelength, with thirteen points and error bars, and a bump labelled a gas absorbs here." width="100%"}
+
+## The telescope: JWST {#jwst}
+
+The James Webb Space Telescope (JWST) collects infrared light, which has longer wavelengths than red light and cannot be seen by our eyes. Many gases absorb strongly at infrared wavelengths. Its main mirror is 6.5 metres across and is made of 18 six-sided segments [@esawebbMirrors]. The light goes from the main mirror to a smaller second mirror, and then into the instruments behind the main mirror [@nasaWebbInstruments]. A sunshield with five layers, about the size of a tennis court, shields the telescope from the Sun [@nasaWebbFactSheet].
+
+![A simplified sketch of JWST. Starlight falls on the main mirror of 18 segments, goes to the second mirror and then to the instruments. The instruments in bold were used for K2-18 b. Own drawing; simplified and not to scale; not a copy of any NASA or ESA graphic.](figures/tr_jwst.svg){fig-alt="Sketch: a honeycomb of 18 gold hexagons labelled primary mirror, a small round secondary mirror above it on a strut, an orange arrow of starlight, and a box listing the instruments NIRISS, NIRSpec and MIRI in bold and NIRCam, with a layered sunshield below." width="100%"}
+
+JWST has four science instruments [@nasaWebbFactSheet]. Three of them were used for K2-18 b:
+
+- the Near-Infrared Imager and Slitless Spectrograph (**NIRISS**) and the Near-Infrared Spectrograph (**NIRSpec**), which measure near-infrared light [@schmidt2025, Sec. 2–3];
+- the Mid-Infrared Instrument (**MIRI**), which measures mid-infrared light, from about 5 to 12 micrometres in the K2-18 b study [@madhusudhan2025, Sec. 2].
+
+Together, the three instruments cover about 0.6 to 12 micrometres [@luque2025, Sec. 2].
+
+## Reading the spectrum: retrieval {#retrieval}
+
+A transmission spectrum does not say directly which gases are present. Scientists use a computer method called a **retrieval**. The computer builds many model atmospheres, each with chosen gases, amounts, temperatures and clouds, and calculates the spectrum that each one would give. It then finds the models that fit the measured points best [@madhusudhan2025, Sec. 3].
+
+To ask whether a gas is present, the team compares how well models with and without that gas fit the data. This comparison is relative: it says which of the models tried fits better, not whether a better model exists that nobody tried [@welbanks2025, Introduction]. How strong such evidence is, and how it is turned into a number like "3σ", is explained on the page [How sure? Sigma and significance](../concepts/how-sure-sigma-and-significance.qmd#models).
+
+## A clear example: carbon dioxide on WASP-39 b {#example}
+
+WASP-39 b is a gas giant planet. In an early JWST study, part of the Early Release Science programme, NIRSpec found a large absorption feature of carbon dioxide (CO₂) at 4.3 micrometres, at 26σ [@ers2023co2, Abstract]. Sigma (σ) is a way of writing how strong the evidence is; when two values are worked out in the same way, the larger one means stronger evidence. See [How sure? Sigma and significance](../concepts/how-sure-sigma-and-significance.qmd).
+
+**Our reading.** A large planet with hot, extended air gives large features, so this one stands far above the error bars. A small, cool planet gives much smaller features, often close to the size of the error bars. Then the choices made in handling the data matter much more, as the limits below show.
+
+## What transmission spectroscopy can tell you, and what it cannot {#limits}
+
+What it can tell you:
+
+- Which gases absorb light in the part of the planet's air that the starlight passes through.
+- With a model, roughly how much of each gas there is, and something about clouds and temperature.
+
+What it cannot tell you on its own:
+
+- **Whether the change comes from the planet or from the star.** Stars are not even, steady lamps. Spots and bright patches on their surface change over time and change the starlight that the method depends on [@rackham2023, Abstract]. In one K2-18 b study, the planet passed over a star spot. The authors corrected for it and report that this correction affects what they infer about the planet's air [@fernandezrodriguez2026, Sec. 4.1–4.2 and 7.1].
+- **Which gas, when gases absorb at the same wavelengths.** In K2-18 b, the bands of two different molecules overlap at several wavelengths, so the data can favour one or the other [@stevenson2025, Sec. 3.2].
+- **A result that does not depend on how the data were handled.** Choices such as the size and position of the wavelength bins, and how measurements from different instruments are joined, can change the result when the signal is small [@stevenson2025, Sec. 2.1.1; @luque2025, Sec. 3].
+- **An amount without a model.** The amount of a gas comes from a retrieval, and depends on the gases, temperatures and clouds that the model allows.
+- **Whether life made a gas.** That needs other evidence (see the [four steps from a measurement to a claim about life](../concepts/signal-identity-source-biology.qmd)).
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Transit | The passage of a planet in front of its star, as seen from Earth. |
+| Transit depth | The part of the starlight that the planet blocks during a transit. |
+| ppm | Parts per million. 10,000 ppm is 1%. |
+| Light curve | A graph of the brightness of a star over time. |
+| Wavelength bin | A narrow range of wavelengths that is measured together. |
+| Transmission spectrum | The transit depth at each wavelength. |
+| Infrared | Light with wavelengths longer than red light. Our eyes cannot see it. |
+| Retrieval | A computer method that finds the model atmospheres that best fit a spectrum. |
+| Star spot | A darker, cooler patch on the surface of a star. |
+| σ (sigma) | A way of writing how strong the evidence is. Two σ values can be compared only when they were worked out in the same way. [More](../concepts/how-sure-sigma-and-significance.qmd) |
+
+## Check the evidence
+
+The facts about K2-18 b come from five published papers. They are the same claims as in the [K2-18 b case](../cases/k2-18b-dms/index.qmd), where they were checked against the published papers on 14 December 2026. The example of WASP-39 b comes from the JWST Early Release Science Team (2023), and the facts about JWST come from NASA and ESA/Webb web pages. The arithmetic and the teaching model are our own. The other explanations are standard background in astronomy.
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where |
+|---|---|---|---|
+| TR-001 | Transit depth = (planet width / star width)², so one tenth gives 10,000 ppm; the teaching model uses made-up numbers | Derived (our arithmetic) | — |
+| TR-002 | A transmission spectrum is built from the depths of light curves in many wavelength bins | Reported | JWST ERS Team 2023, Fig. 1 caption |
+| TR-003 | JWST's main mirror is 6.5 m across, with 18 six-sided segments | Background | ESA/Webb, Mirrors |
+| TR-004 | Light goes from the main mirror to the second mirror and into the instruments | Background | NASA, Webb's scientific instruments |
+| TR-005 | A five-layer sunshield the size of a tennis court shields the telescope from the Sun; four science instruments | Background | NASA, Webb fact sheet |
+| TR-006 | NIRISS and NIRSpec (near-infrared) and MIRI (about 5–12 µm) were used for K2-18 b; together about 0.6–12 µm | Reported | Schmidt et al. 2025, Sec. 2–3; Madhusudhan et al. 2025, Sec. 2; Luque et al. 2025, Sec. 2 |
+| TR-007 | A retrieval fits model atmospheres with chosen gases, temperatures and clouds | Reported | Madhusudhan et al. 2025, Sec. 3 |
+| TR-008 | Model comparison is a relative test | Authors' statement | Welbanks et al., arXiv v3, Introduction |
+| TR-009 | WASP-39 b: CO₂ feature at 4.3 µm, 26σ, with NIRSpec | Reported | JWST ERS Team 2023, Abstract |
+| TR-010 | Small, cool planets give features close to the error bars, so data handling matters more | Our reading | — |
+| TR-011 | Spots and bright patches on stars change over time and affect transmission spectra | Reported | Rackham et al. 2023, Abstract |
+| TR-012 | A star-spot correction affects what is inferred about K2-18 b's air | Reported | Fernández-Rodríguez et al. 2026, Sec. 4.1–4.2, 7.1 |
+| TR-013 | Overlapping bands of different molecules in K2-18 b | Reported | Stevenson et al. 2025, Sec. 3.2 |
+| TR-014 | Binning and the joining of instruments can change the result | Reported | Stevenson et al. 2025, Sec. 2.1.1; Luque et al. 2025, Sec. 3 |
+| — | Transits, light curves, infrared light, retrievals in general | Background | — |
+
+</details>
+
+**About the figures and the sources.** The four drawings on this page are not copied from any source, including NASA and ESA graphics. We drew them ourselves, and their numbers are made up. In the teaching model, all numbers are made up. The JWST ERS Team (2023), Rackham et al. (2023), Madhusudhan et al. (2025), Luque et al. (2025), Stevenson et al. (2025), Schmidt et al. (2025) and Fernández-Rodríguez et al. (2026) are published under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). For Welbanks et al., we use the version on arXiv, which carries the same licence. The ESA/Webb web text is also under CC BY 4.0. NASA facts are given in our own words; no NASA image or logo is used. This page reports facts from these sources in our own words, with a citation each time, and shows none of their figures, tables or text. Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

@@ -1,0 +1,100 @@
+---
+title: "Solar occultation"
+subtitle: "How an orbiter looks for a gas by watching the Sun rise and set"
+---
+
+## In one sentence {#summary}
+
+In **solar occultation**, a spacecraft measures sunlight that has passed sideways through a planet's atmosphere at sunrise or sunset, and looks for the absorption lines of gases in that light.
+
+Used in the Casebook: [Methane on Mars](../cases/mars-methane/index.qmd), in the instrument ACS on the Trace Gas Orbiter. It uses the same idea as [laser absorption spectroscopy](laser-absorption-spectroscopy.qmd), with the Sun as the light source. Astronomers use the same idea for planets around other stars: the star is the lamp, and the planet passes in front of it. See [transmission spectroscopy](transmission-spectroscopy.qmd).
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## The idea: the Sun as a lamp behind the air {#idea}
+
+A spacecraft that circles a planet sees the Sun rise and set many times a day. Just before the Sun disappears behind the planet, and just after it appears again, the sunlight reaches the spacecraft through the edge of the atmosphere. Gases in the atmosphere absorb some of this light, each at its own wavelengths. An instrument on the spacecraft records the spectrum of the sunlight and looks for these absorption lines [@montmessin2021, Section 2].
+
+![The geometry of a solar occultation. The orbiter looks at the Sun past the edge of Mars. At first, the line of sight passes above the atmosphere (green). As the orbiter moves, the line of sight sinks through high air (blue) and low air (purple). The lowest point of each line of sight is its tangent height. The shaded part of the blue line shows the long path through the air. Own drawing; not to scale.](figures/occultation_geometry.svg){fig-alt="Drawing. The Sun on the left, the top of Mars and its atmosphere at the bottom, and an orbiter on the right at three moments. Three horizontal lines of sight connect the Sun and the orbiter: green above the atmosphere, labelled reference; blue through high air, with its lowest point marked tangent height and a long shaded path through the air; purple through low air." width="100%"}
+
+## How the measurement works {#steps}
+
+1. **Record the Sun above the air.** While the line of sight still passes above the atmosphere, the instrument records the full spectrum of the Sun. This is the **reference**.
+2. **Record the Sun through the air.** As the line of sight sinks, the instrument records a spectrum at many heights.
+3. **Divide.** Each spectrum is divided by the reference. What is left shows only what the atmosphere absorbed, at each wavelength.
+4. **Look for the pattern of the gas.** The team searches each spectrum for the lines of the gas, here methane [@montmessin2021, Section 2].
+
+The lowest point of each line of sight above the ground is called its **tangent height**. Each spectrum belongs to one tangent height, so the method shows at which height a gas is found.
+
+## Why it is so sensitive {#sensitive}
+
+Near the tangent height, the sunlight travels a long way through the air before it reaches the instrument. A long path means that the light meets many molecules, so even a gas present in tiny amounts can leave a measurable line (see [more gas, deeper lines](laser-absorption-spectroscopy.qmd#depth)). Dividing by the reference also removes most effects of the instrument itself.
+
+## What it cannot see well {#blind-spots}
+
+![What an instrument might record at three heights. High in the atmosphere, almost all the sunlight gets through, and the lines are weak. Lower down, the light crosses more air and the lines become deeper. Close to the ground, dust can block most of the sunlight, so little light is left to measure. Own drawing; made-up shapes.](figures/occultation_heights.svg){fig-alt="Three traces. High: a nearly full signal with two tiny dips. Middle: a slightly lower signal with two deeper dips. Low: a very low signal with two small dips." width="100%"}
+
+The method has blind spots, and they matter for the Mars case:
+
+- **Near the ground.** Dust and the planet's surface block the sunlight. In the Mars study, the best limits were at heights of about 10–30 km, and fewer than 10 of the 640 observations reached below 5 km [@montmessin2021, Section 3.2].
+- **Dusty places and seasons.** Dust in the air made the limits weaker near the equator and in the southern spring and summer [@montmessin2021, Abstract].
+- **Time of day.** The method works only at sunrise and sunset, never at midday or midnight.
+- **Place.** Each line of sight crosses a long stretch of air, so a result belongs to a region, not to one spot on the ground.
+
+This is why the [Mars methane case](../cases/mars-methane/index.qmd) asks whether the rover and the orbiter measured the same air.
+
+## When no line is found: upper limits {#upper-limit}
+
+When the team finds no convincing methane signal, it reports an [**upper limit**](../concepts/detection-limits-upper-limits-and-blanks.qmd#mars-upper-limits) based on the uncertainty in the methane estimate. The [laser absorption page](laser-absorption-spectroscopy.qmd#upper-limit) has a teaching model of this.
+
+The ACS team reports two limits, at one and two times its adjusted uncertainty. To check that its method could find methane if it were there, the team added a small, made-up methane signal to real spectra and checked that the method found it again [@montmessin2021, Section 2.3]. This works like a [standard](chromatography.qmd#standards) in a chemistry laboratory: a known amount shows that the method can see it.
+
+## What solar occultation can tell you, and what it cannot {#limits}
+
+What it can tell you:
+
+- Which gases are in the atmosphere, and at which heights.
+- Very small amounts of a gas, because the light path through the air is long.
+- If no line is found, an upper limit, for that region, height and time.
+
+What it cannot tell you on its own:
+
+- What happens near the ground, at night, or in very dusty air.
+- What happens at one exact spot, such as inside one crater.
+- What process made the gas.
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Solar occultation | Measuring sunlight that passes through a planet's atmosphere at sunrise or sunset. |
+| Orbiter | A spacecraft that circles a planet. |
+| Line of sight | The straight line from the instrument to the Sun. |
+| Reference spectrum | The spectrum of the Sun measured above the atmosphere, used for comparison. |
+| Tangent height | The height above the ground of the lowest point of the line of sight. |
+| Absorption line | A narrow wavelength at which a gas absorbs light. Each gas has its own pattern of lines. |
+| Upper limit | A bound on the amount, set using the observations and a stated uncertainty rule. |
+| 1σ and 2σ (sigma) | One and two times the adjusted uncertainty in the ACS team's methane estimate. |
+
+## Check the evidence
+
+The facts about ACS come from Montmessin et al. (2021). They are the same claims as in the [Mars methane case](../cases/mars-methane/index.qmd), where they were checked against the published paper on 8 December 2026. The steps of the method and the other explanations on this page are standard background in atmospheric science.
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where |
+|---|---|---|---|
+| MET-014 | ACS made solar occultations and searched the spectra for methane | Reported | Montmessin et al. 2021, Section 2 |
+| MET-017 | Best limits at about 10–30 km; fewer than 10 of 640 observations below 5 km; dust weakens the limits | Reported | Montmessin et al. 2021, Abstract; Section 3.2 |
+| MET-016 | Two limits, at one and two times the adjusted uncertainty; a made-up methane signal added to real spectra was found again | Reported | Montmessin et al. 2021, Section 2.3 |
+| — | Reference spectrum above the air; dividing by it; tangent height; long light path; blind spots of the method | Background | — |
+
+</details>
+
+**About the figures and the sources.** The drawings on this page are not copied from a paper. We drew them ourselves, and their shapes are made up. Montmessin et al. (2021) is published under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This page reports facts from that paper in our own words, with a citation each time, but it does not show any of its figures. Our use of the paper does not mean that its authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

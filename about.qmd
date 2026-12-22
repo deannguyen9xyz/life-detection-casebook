@@ -1,0 +1,34 @@
+---
+title: "About"
+toc: false
+---
+
+I'm Vu Bao Chau Nguyen, a postdoctoral researcher in analytical chemistry. My research is on electrochemical and quartz crystal microbalance (QCM) sensors that use molecularly imprinted polymers to detect signalling molecules released by bacteria, measured in complex biological samples. Before moving into research, I worked as an application engineer for clinical blood analysers.
+
+## Why an analytical chemist
+
+Much of my work comes down to a few questions. Does the signal come from the target molecule, or from something else in the sample? Is the blank clean? What does a result below the detection limit tell us, and what does it not?
+
+The same questions decide how far a life-detection measurement can be taken. A peak in an extract from an asteroid sample, or a methane reading on Mars, is only as convincing as the controls and limits behind it. This site applies that analytical view to published work, one case at a time.
+
+## About this project
+
+The Casebook is a personal project, separate from my research position. It is not affiliated with any institution or mission team, and the views are my own.
+
+If you spot a factual error or a published correction relevant to a case, please send me the case title and, if available, a link to the source.
+
+## Sources and licences {#sources}
+
+This website is made for education and study. It is not run for profit: it is free, has no advertisements and sells nothing.
+
+- **Reused material** comes only from sources with an open licence that allows the reuse, such as the open data behind some plots. The licence is named on the page that uses it.
+- **Fonts:** the site uses Source Sans 3 and Bitter under the SIL Open Font License. They are stored with the site.
+- **Other sources**, including papers without an open licence, are cited and described in the Casebook's own words. Their text is not copied.
+- **Figures:** none is copied from a paper, whether the paper is open or not. The drawings and plots were made for this site.
+- **This site's own text and drawings** are shared under CC BY 4.0: you may reuse them for any purpose if you give credit. The code is shared under the MIT licence. Neither licence covers material from other sources.
+
+**Rights holders:** if you think that material here is used wrongly, please contact me (see below). I will check it and, where needed, correct or remove it.
+
+## Contact
+
+My CV and contact details are on my [academic website](https://deannguyen9xyz.github.io).

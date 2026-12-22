@@ -1,0 +1,98 @@
+---
+title: "Detection limits, upper limits and blanks"
+subtitle: "What can we conclude when a signal is weak or missing?"
+---
+
+## The question
+
+In an extract from Bennu dust, scientists found more L-valine than D-valine. These are two mirror-image forms of the same molecule. The team also found L-valine in a control prepared without any Bennu dust [@glavin2025, amino-acid Results and fig. 3d]. Where did the extra L-valine come from?
+
+On Mars the question takes a different form. The orbiter found no clear sign of methane. How much methane might still have been present [@montmessin2021, abstract and Section 2.3]?
+
+## What can a blank show? {#blanks}
+
+The Bennu team used heated fused silica, a glass powder, as a control. They put it through the same preparation and analysis steps as the dust. A control prepared this way is called a **procedural blank**. A signal in the blank can point to something introduced during sample preparation or measurement [@iupac2025blank, note 4; @glavin2025, Methods and fig. 3 caption].
+
+Look at panels **a** and **d** of [Figure 3 in the paper](https://doi.org/10.1038/s41550-024-02472-9). Panel a shows a much larger glycine peak in the Bennu extract than in the blank. Panel d shows a clear L-valine peak in the blank. The authors considered laboratory contamination a possible explanation for the excess L-valine in the extract [@glavin2025, fig. 3a and d and amino-acid Results].
+
+The team also measured **standards** containing known amino acids. They compared when the signals appeared and the masses they measured. These checks helped identify the compounds. The origin of the excess L-valine remains open. See [the Bennu case](../cases/bennu-amino-acids/index.qmd#valine-a-puzzle) for the full comparison [@glavin2025, Extended Data fig. 2 caption and amino-acid Results].
+
+## When does a weak signal count as detected? {#detection}
+
+Blank readings can vary. Their average shows the usual background. Their spread shows how much the next reading might vary. A laboratory can use that information to set a **decision threshold**, the signal level it uses to call a result positive [@iupac2025critical; @iupac2025lod].
+
+### Try it yourself
+
+*Teaching example with made-up numbers.* This laboratory sets its threshold at the average blank reading plus three times the standard deviation. The standard deviation tells us how spread out the blank readings are.
+
+| Signal units | Set A | Set B |
+|---|---:|---:|
+| Average | 2 | 2 |
+| Standard deviation | 1 | 3 |
+| Decision threshold | 5 | 11 |
+| Does a reading of 8 cross it? | Yes | No |
+
+The two sets have the same average. Set B has more spread, so a reading of 8 falls below its threshold. To work out the smallest amount the method could reliably detect, we would also need to know what readings it gives for small, known amounts [@iupac2025critical; @iupac2025lod].
+
+| Term | What it tells you |
+|---|---|
+| **Decision threshold** | Whether this reading meets the rule for calling a signal detected. |
+| **Limit of detection (LOD)** | How small an amount the method can detect with the stated reliability. |
+| **Limit of quantification (LOQ)** | How small an amount the method can estimate with the required quality. |
+| **Reporting limit** | The level the study uses to decide how to report a small result. |
+
+A method can detect a compound at an amount too small to measure with the required precision. A report can give an estimated amount or mark a result as below a limit. Check the reporting rule used in the study [@iupac2025loq; @childress1999reporting, abstract].
+
+A signal can also be weak or missing because the rest of the sample hid or destroyed the substance being measured. See [where matrix effects sit in the chain](matrix-effects.qmd#chain).
+
+Some studies in the Casebook write a threshold or a limit as a number of σ, such as 1σ, 2σ or 3σ. See [how a σ value turns into a chance](how-sure-sigma-and-significance.qmd#chance), and why it is [not the chance that a claim is true](how-sure-sigma-and-significance.qmd#not-truth).
+
+## What does the Mars upper limit cover? {#mars-upper-limits}
+
+The Trace Gas Orbiter team reported no methane detection in 640 observations. In clear northern-summer conditions, it reached upper limits of about **10 pptv at 1σ** and **20 pptv at 2σ**. One pptv is one part per trillion by volume [@montmessin2021, abstract and Sections 3.1–3.3].
+
+The team fitted a model to the measured light and estimated the uncertainty in the methane amount. It adjusted that uncertainty for the remaining differences between model and measurement. The two limits use one and two times the adjusted uncertainty. The team also checked how much of a small, simulated methane signal it could recover after adding it to measured data [@montmessin2021, Section 2.3 and fig. 4c].
+
+An **upper limit** like this gives a bound for the air the orbiter looked through. Dust, height, and the time and place of the observation affect that bound. Curiosity measures air near the ground at Gale crater. To compare the two, ask how much their observations tell you about the same air. See the [Mars case](../cases/mars-methane/index.qmd#on-the-orbiter) for the sampling details [@montmessin2021, Sections 2.1, 3.2 and 3.4; @webster2021, tbl. 2].
+
+## What does the Enceladus phosphite limit cover? {#enceladus-phosphite}
+
+In the laboratory, a peak from phosphite appeared when it reached 5 millimoles per litre (mM) in the tested phosphate mixture. The peak was absent from the Cassini spectra. The authors inferred a **5 mM upper limit** for phosphite in the analysed phosphate-rich grains under those comparison conditions. See the [Enceladus case](../cases/enceladus-phosphate/index.qmd#phosphite-upper-limit) for how the team used the missing peak [@postberg2023phosphate, Results and Extended Data Fig. 3].
+
+## What do the Venus upper limits cover? {#venus-upper-limits}
+
+Several instruments looked for phosphine on Venus and found none. Each upper limit holds only for its own heights, times and assumptions. The infrared study gives **5 ppbv at 3σ**, assuming that phosphine makes up the same fraction of the air at every height. This limit comes from the spectrum added up over the disc of the planet, leaving out its edge and the latitudes beyond 50°. Its measurement reaches only the few kilometres above the cloud top [@encrenaz2020, Abstract and Sect. 2–4]. A second infrared study, from July 2023, gives **3 ppbv at 3σ** under the same assumption. Most of the disc it saw was on the night side [@encrenaz2024, Abstract and Sect. 2–3].
+
+Trompet and colleagues, who searched the Venus Express data, set their detection limit at 3.2 times the uncertainty of the measurement, following a recommendation of IUPAC. It is built in the same way as the threshold [above](#detection), from a multiple of the spread of the measurements. If phosphine made up the same fraction of the air up to high altitude, their lowest limit is **0.2 ppb at 69 km**. If phosphine made up the same fraction of the air below 68 km, with none above, the lowest limit is **2 ppb at 65 km**. This second case covers only latitudes between 60° south and 60° north [@trompet2021, Sec. 3–5 and Appendix F]. The two lowest limits differ by a factor of ten (our arithmetic). They rest on different assumptions about the gas, and the second uses only part of the planet. The authors note that their measurements were made at other times and places than the reported detection [@trompet2021, Sec. 5]. See [other instruments, other heights](../cases/venus-phosphine/index.qmd#heights) on the Venus page.
+
+## What changes when we count fewer compounds? {#diversity-cutoffs}
+
+The molecular-diversity study looks at how many compounds were recorded in a sample and what share of the total each one makes up. We recalculated the profiles using a common cutoff. We left out entries smaller than **1% of the sample’s recorded amino-acid total** before recalculating the shares [@yoffe2026arxiv, Methods, equations 1–2; @yoffe2026data, AA_abundances.csv].
+
+Return to Bennu. The combined table has **27** amino-acid entries above zero for this sample. **Nine** remain after the cutoff. The same measurements can therefore give a shorter list and different shares for the compounds that remain. The cutoff applies to the entries available in the combined table. To compare laboratories, we also need to know which compounds each one looked for. See the [molecular-diversity case](../cases/molecular-diversity/index.qmd#what-if-every-laboratory-had-the-same-detection-threshold) for the comparison [@yoffe2026data, AA_abundances.csv, Bennu column].
+
+A zero in a combined table can hide the way the original result was reported. The compiled Bennu table gives a zero for threonine. In the original paper, the total extract has an entry for each mirror-image form, and both are **below 0.2 nanomoles per gram** [@glavin2025, Extended Data tbl. 3, Bennu total column; @yoffe2026data, AA_abundances.csv].
+
+## What this teaches
+
+Before using a result to make a claim about life, ask:
+
+1. What was measured, and which part of the sample or environment did that measurement cover?
+2. What did the blank or the uncertainty estimate reveal about weak signals?
+3. Who set the limit or cutoff, and what decision does it govern?
+4. Which compounds and values went into the final comparison?
+
+See how the Casebook records the answers in [Methods](../methods.qmd#limits-and-non-detections).
+
+## Check the evidence
+
+- **Bennu and Mars.** The papers and the Bennu correction are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The peak comparisons are readings of Figure 3 in the Bennu paper. The correction concerns amine values in Figure 5, Extended Data Table 2 and the Results [@glavin2025; @glavin2026corr; @montmessin2021; @webster2021].
+- **Enceladus.** The grain-specific phosphite example comes from Postberg et al. (2023), published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [@postberg2023phosphate].
+- **Venus.** Encrenaz et al. (2020) and Trompet et al. (2021) are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The facts repeat claims from the [Venus phosphine case](../cases/venus-phosphine/index.qmd), with the same citations; they were added on 21 December 2026 [@encrenaz2020; @trompet2021].
+- **Molecular diversity.** We used the open author preprint, version 2, for the method and calculated the counts from the released data, version 3. Both carry [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The journal reference points to the published abstract [@yoffe2026arxiv; @yoffe2026data; @yoffe2026, abstract].
+- **Measurement terms.** The explanatory wording and teaching example are the Casebook’s. The IUPAC Gold Book entries are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The reporting example draws on the US Geological Survey’s public abstract [@iupac2025blank; @iupac2025critical; @iupac2025lod; @iupac2025loq; @childress1999reporting, abstract].
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

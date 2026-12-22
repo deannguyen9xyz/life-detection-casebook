@@ -1,0 +1,135 @@
+---
+title: "Ozone in Earth’s reflected light"
+subtitle: "What could the same signal tell us on another planet?"
+resources:
+ - claims.csv
+---
+
+::: {.short-answer}
+**Short answer.** On an unfamiliar planet, a drop that fits ozone would tell us something about the gases in the atmosphere. Whether life helped supply the oxygen needed to make that ozone would remain open. [Read why](#biology).
+:::
+
+
+## The question
+
+A NASA spacecraft looked back at Earth during a mission to study the Moon. It measured sunlight reflected by Earth across a range of wavelengths. Gases in the atmosphere absorb some wavelengths more strongly than others. Ozone leaves one such mark in ultraviolet light, which our eyes cannot see [@robinson2014lcross, Abstract and Conclusions].
+
+Earth gives scientists a place to test how they read the light from an *exoplanet*, a planet beyond our Solar System. **How did the team recognise ozone in Earth’s light, and what could the same signal tell us about life on another planet?** [@nasaExoplanets; @robinson2014lcross, Conclusions].
+
+The [word list](#words) explains the measurement terms used below.
+
+## 1. The sample came from part of Earth’s visible disk {#sample}
+
+NASA’s Lunar Crater Observation and Sensing Satellite (LCROSS) carried cameras and an instrument called a *spectrometer*. The cameras photographed the whole disk, the round face of Earth seen by the spacecraft. The spectrometer collected light from only part of that disk in each exposure [@nasaLcross; @robinson2014lcross, Abstract].
+
+**Our reading.** A planet around another star would look like a single point of light, so a telescope would record the light from its whole lit face at once. A spectrum of part of Earth is therefore close to, but not the same as, what a distant telescope would record.
+
+::: {.techlink}
+**Another way to read a planet's air.** This case uses sunlight reflected by Earth. For many planets around other stars, telescopes instead measure starlight that passes through the edge of the planet's air while the planet crosses in front of its star. See [transmission spectroscopy](../../techniques/transmission-spectroscopy.qmd).
+:::
+
+## 2. What the scientists did
+
+**Measure how the light changes with wavelength.** The spectrometer recorded the brightness of reflected sunlight across visible and ultraviolet wavelengths. This record is called a *spectrum*. The team recalibrated the instrument readings to correct a bias that varied with wavelength [@robinson2014lcross, Abstract and Conclusions].
+
+::: {.techlink}
+**Why does a gas absorb light at particular wavelengths?** See the [principle of absorption spectroscopy](../../techniques/laser-absorption-spectroscopy.qmd#idea). The example there uses a laser. Here the light came from the Sun.
+:::
+
+**Compare the measurements with a model of Earth.** A computer model calculated how much light Earth should reflect at each wavelength. The model matched the measured brightness at all wavelengths and on each occasion, within the uncertainty of the calibration [@robinson2014lcross, Abstract and Conclusions].
+
+## 3. What they found
+
+### A drop in ultraviolet light {#ozone-feature}
+
+At the short-wavelength end of the spectrum, the reflected light dropped across a range of ultraviolet wavelengths. The team identified this feature as absorption by ozone, a gas whose molecules each contain three oxygen atoms. A range of wavelengths where a gas absorbs light is called an *absorption band* [@robinson2014lcross, Abstract and Conclusions; @nasaOzoneChemistry].
+
+The paper shows its comparison for the ozone band in Figure 10. [Published article](https://doi.org/10.1088/0004-637X/787/2/171) · [Freely readable preprint](https://arxiv.org/abs/1405.4557)
+
+### How sure is the identification? {#caveats}
+
+The authors point out that this ultraviolet band, called the Hartley band, is the strongest ozone feature in Earth’s spectrum. They also warn that a detection of this band could be a *false positive* [@robinson2014lcross, Abstract].
+
+**Our reading.** When a model matches the measurements within the uncertainty of the calibration, the model and the data agree as far as the calibration can tell. This does not yet tell us how much ozone there is. Finding a gas and measuring how much of it there is are two different steps.
+
+## 4. So, is this a sign of life? {#biology}
+
+On Earth, photosynthesis supplies oxygen to the atmosphere. Sunlight drives reactions that turn some of that oxygen into ozone. Models show that atmospheric chemistry alone could produce detectable ozone under some conditions on a lifeless planet [@nasaOzoneChemistry; @meadows2018oxygen, Sections 2–3; @domagalgoldman2014ozone, Abstract].
+
+The authors of the LCROSS study draw the same line. They conclude that finding this band on another planet would be interesting and would deserve follow-up. On its own, however, it would not show that the planet has life that makes oxygen. For that, the band would have to be measured well enough to work out how much ozone there is, or other features in the spectrum would have to support it [@robinson2014lcross, Conclusions].
+
+**Our reading.** Earth works like an answer key: we already know that it has life. Even so, one ozone band in Earth’s light would not prove life if we saw it on a planet we knew nothing about. On an unfamiliar planet, a drop that fits ozone would tell us something about the gases in the atmosphere. Whether life helped supply the oxygen needed to make that ozone would remain open [@robinson2014lcross, Conclusions; @meadows2018oxygen, Abstract].
+
+See [how life can leave a trace in light](../../concepts/what-life-needs-and-leaves-behind.qmd#ozone) for how ozone connects to photosynthesis on Earth.
+
+See [how far the evidence reaches](../../concepts/signal-identity-source-biology.qmd#earth-as-an-exoplanet). The [Mars methane case](../mars-methane/index.qmd#what-does-this-say-about-life) also asks how to trace the source of a gas in a planet’s atmosphere.
+
+::: {.techlink}
+**Could a test miss life even on a planet that has it?** See [Look-alikes and misses](../../concepts/look-alikes-and-misses.qmd#misses).
+:::
+
+### What could we check next?
+
+**Check the gas.** Measure light at other wavelengths to see whether other absorption bands fit ozone [@robinson2014lcross, Conclusions].
+
+**Measure how much.** Measure the band well enough to work out the amount of ozone [@robinson2014lcross, Conclusions].
+
+**Check its source.** Look for other gases in the atmosphere and measure the light from the star. Those observations help test whether reactions driven by starlight could explain the ozone on a lifeless planet [@domagalgoldman2014ozone, Abstract; @meadows2018oxygen, Sections 4–5].
+
+## What this case teaches
+
+- Ask which part of the planet supplied the light.
+- A model that matches the data within the calibration uncertainty agrees with them only as far as the calibration allows. Finding a gas is not the same as measuring how much of it there is.
+- Earth works like an answer key, because we know that it has life. Even here, one ozone band would not show life on its own.
+- Once you have identified a gas, ask what could produce it under those conditions.
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Exoplanet | A planet beyond our Solar System. |
+| Visible disk | The round face of a planet seen from the observer’s position. |
+| Wavelength | The distance between successive peaks of a wave. Different wavelengths of visible light appear as different colours. |
+| Ultraviolet | Light with wavelengths shorter than visible violet light. |
+| Spectrometer | An instrument that measures how much light reaches it at different wavelengths. |
+| Spectrum | A record of brightness at different wavelengths. |
+| Calibration | Checking and correcting the readings of an instrument against something known. The calibration uncertainty is how far the corrected readings could still be wrong. |
+| Model | A calculation that predicts what an instrument should measure under stated conditions. |
+| Absorption band | A range of wavelengths where a substance absorbs more light. |
+| Ozone | A gas whose molecules contain three oxygen atoms. Its formula is O₃. |
+| False positive | A result that seems to show something that is not really there, or that is not what it seems. |
+
+## Check the evidence
+
+The claims were first checked on 12 December 2026. The page was revised on 14 December 2026, when the abstract and conclusions of Robinson et al. (2014) were read again. Robinson and colleagues report the LCROSS observations of Earth. Domagal-Goldman and colleagues calculated what could happen in atmospheres on other planets. [Download the full claim table (CSV)](claims.csv).
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where |
+|---|---|---|---|
+| EO-001 | LCROSS looked back at Earth during its lunar mission. | Background | [NASA, LCROSS overview](https://science.nasa.gov/mission/lcross/) · [Robinson et al. (2014), Abstract](https://doi.org/10.1088/0004-637X/787/2/171) |
+| EO-002 | The cameras imaged the whole disk. Each spectrum covered part of it. | Reported | [Robinson et al. (2014), Abstract](https://doi.org/10.1088/0004-637X/787/2/171) |
+| EO-004, EO-005 | An exoplanet is a planet beyond our Solar System. Here the spectrum records reflected sunlight at different wavelengths. | Background | [NASA, Exoplanets](https://science.nasa.gov/exoplanets/) · [Robinson et al. (2014), Abstract](https://doi.org/10.1088/0004-637X/787/2/171) |
+| EO-006 | The team recalibrated the instrument readings to correct a bias that varied with wavelength. | Reported | [Robinson et al. (2014), Abstract and Conclusions](https://doi.org/10.1088/0004-637X/787/2/171) |
+| EO-025 | A model of Earth matched the measured brightness at all wavelengths and on each occasion, within the calibration uncertainty. | Reported | [Robinson et al. (2014), Abstract and Conclusions](https://doi.org/10.1088/0004-637X/787/2/171) |
+| EO-012 | The authors identify the ultraviolet absorption feature as ozone. | Reported | [Robinson et al. (2014), Abstract and Conclusions](https://doi.org/10.1088/0004-637X/787/2/171) |
+| EO-009 | Figure 10 of the paper shows the comparison for the ozone band. This page links to it but does not describe its curves. | Pointer | [Robinson et al. (2014), Figure 10](https://doi.org/10.1088/0004-637X/787/2/171) |
+| EO-026 | The Hartley band is the strongest ozone feature in Earth’s spectrum, but a detection of it could be a false positive. | Authors’ caveat | [Robinson et al. (2014), Abstract](https://doi.org/10.1088/0004-637X/787/2/171) |
+| EO-017, EO-018 | Photosynthesis supplies Earth’s atmospheric oxygen. Sunlight drives reactions that form ozone from oxygen. | Background | [NASA, Chemistry in the Sunlight](https://science.nasa.gov/earth/earth-observatory/chemistry-in-the-sunlight/) · [Meadows et al. (2018), Sections 2–3](https://doi.org/10.1089/ast.2017.1727) |
+| EO-020 | Models predict ozone could reach detectable levels without life under some conditions. | Model result | [Domagal-Goldman et al. (2014), Abstract](https://doi.org/10.1088/0004-637X/792/2/90) |
+| EO-027 | Finding the band on another planet would deserve follow-up, but would not on its own show life that makes oxygen. That would need the amount of ozone to be worked out, or support from other features in the spectrum. | Authors’ interpretation | [Robinson et al. (2014), Conclusions](https://doi.org/10.1088/0004-637X/787/2/171) |
+| EO-021 | Detecting ozone on an unfamiliar planet would constrain its atmospheric composition. The source of the gas would remain open. | Our reading | [Robinson et al. (2014), Conclusions](https://doi.org/10.1088/0004-637X/787/2/171) · [Meadows et al. (2018), Abstract](https://doi.org/10.1089/ast.2017.1727) |
+| EO-028 | Earth works like an answer key, yet one ozone band would not show life on its own. A spectrum of part of a planet differs from the single point a distant telescope sees. A match within the calibration uncertainty is not a measured amount. | Our reading | — |
+| EO-022 | Other wavelengths, the amount of ozone, other gases and the star’s light could help test the identity and source of the absorber. | Proposed test | [Robinson et al. (2014), Conclusions](https://doi.org/10.1088/0004-637X/787/2/171) · [Meadows et al. (2018), Sections 4–5](https://doi.org/10.1089/ast.2017.1727) |
+
+</details>
+
+**About the figure and the sources.** Robinson et al. (2014) and Domagal-Goldman et al. (2014) are both all rights reserved. This page uses only their abstracts and conclusions, in our own words and without their numbers. It links to Figure 10 of Robinson et al. (2014) but does not describe its curves, and it does not copy or redraw any figure. The oxygen background paraphrases Meadows et al. (2018), available under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
+Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

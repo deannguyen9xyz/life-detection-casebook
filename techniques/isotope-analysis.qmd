@@ -1,0 +1,264 @@
+---
+title: "Isotope analysis"
+subtitle: "How the mix of light and heavy atoms can show where a molecule came from"
+resources:
+  - isotope-analysis-claims.csv
+---
+
+## In one sentence {#summary}
+
+**Isotope analysis** measures the mix of light and heavy atoms of one element in a sample. This mix can show where a molecule came from, and sometimes how it was made.
+
+Used in the Casebook: [Bennu amino acids](../cases/bennu-amino-acids/index.qmd) and [Methane on Mars](../cases/mars-methane/index.qmd). The [Isua case](../cases/isua-stromatolites/index.qmd) is mentioned briefly [below](#isua).
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## The idea: light and heavy atoms {#idea}
+
+Atoms of one element do not all have the same mass. Most carbon atoms are carbon-12, but about 1 in 100 is carbon-13, which is slightly heavier. These versions of an element are called **isotopes**. The [mass spectrometry page](mass-spectrometry.qmd#isotopes) shows how they appear in a mass spectrum.
+
+This page is about **stable isotopes**, which do not change over time. Carbon-12 and carbon-13 are stable, and so are nitrogen-14 and nitrogen-15. Radioactive isotopes are different: they slowly change into atoms of another element, which makes them useful as clocks (see [Rock dating](rock-dating.qmd)).
+
+## The delta scale {#delta}
+
+The isotope mix differs only a little from one sample to another. So scientists do not give the mix directly. They compare it with an agreed **reference**, and give the difference as a **delta value**, written **δ**, in parts per thousand (**‰**, said "per mil").
+
+- δ¹³C is the delta value for carbon, and δ¹⁵N for nitrogen.
+- **0‰** means the same mix as the reference.
+- A **plus** value means more of the heavy isotope than the reference. Scientists call this "heavier".
+- A **minus** value means less of the heavy isotope than the reference, or "lighter".
+
+For example, +20‰ means that, for each light atom, the sample has 2% more heavy atoms than the reference has.
+
+Each element has its own reference. In the Bennu study, carbon is compared with a carbonate standard called VPDB (Vienna Pee Dee Belemnite), nitrogen with the nitrogen in air, and hydrogen with a standard water called VSMOW (Vienna Standard Mean Ocean Water) [@glavin2025, Methods]. So for nitrogen, 0‰ means "the same mix as the nitrogen in air".
+
+## Why the mix changes {#sorting}
+
+The light and heavy isotopes of an element take part in the same reactions. But molecules with light isotopes usually react a little faster. So when a molecule is made or broken down, the product often ends up with a slightly different mix from its source. This sorting is called **fractionation**.
+
+Living things sort isotopes. For example, methane made by microbes is rich in carbon-12: its δ¹³C is −60‰ or lower [@yung2018, sec. 7.1]. But many processes without life also sort isotopes, sometimes just as strongly (see [Isotopes and life](#life)).
+
+So an isotope value is a clue to **where a molecule came from**, and **what has happened to it**. On its own, it is rarely a clue to life.
+
+## How isotopes are measured {#measuring}
+
+![How an isotope-ratio mass spectrometer works, simplified. The sample is burned, so that its carbon becomes carbon dioxide gas. The gas molecules are given an electric charge, and a magnet bends them: lighter ones bend more. Three collectors count the molecules of mass 44, 45 and 46. The result is compared with a reference gas. To measure one kind of molecule, gas chromatography separates the molecules first. Own drawing; not to scale.](figures/iso_irms.svg){fig-alt="Diagram in four steps. A dashed box says that, for one molecule at a time, gas chromatography separates them first. Box 1, burn: the carbon becomes carbon dioxide gas. Box 2: the gas molecules are given a charge. Box 3: a magnet bends three streams of ions into three collectors labelled 44, 45 and 46. A key says 44 is ordinary carbon dioxide, 45 is carbon dioxide with carbon-13, 46 is carbon dioxide with heavy oxygen. Box 4: compare the sample with a reference gas to get a delta value in per mil." width="100%"}
+
+**The isotope-ratio mass spectrometer.** The main instrument is a special kind of [mass spectrometer](mass-spectrometry.qmd). It does not measure the original molecules. First, the sample is burned, so that all its carbon becomes carbon dioxide gas, or all its nitrogen becomes nitrogen gas. A magnet then separates the gas molecules by mass. For carbon dioxide, mass 44 is the ordinary molecule, and mass 45 is mostly the molecule with a carbon-13 atom. The instrument measures the ratio of these signals very precisely, and compares it with a reference gas measured in the same way. The Bennu team measured the nitrogen of a Bennu extract with an instrument of this kind [@glavin2025, Results].
+
+**One kind of molecule at a time.** Burning a whole sample mixes the carbon of all its molecules. To measure one kind of molecule, scientists first separate the molecules by [gas chromatography](chromatography.qmd#gc), and then measure each one as it comes out. This is called **compound-specific isotope analysis**. A 2026 study used methods of this kind, made sensitive enough for very small amounts, on amino acids from Bennu. The team used only 0.27 g of Bennu material, about a quarter of a gram. A chiral column separated the L and D forms (see [Telling L from D](chromatography.qmd#l-and-d)) [@baczynski2026, Methods].
+
+**With a laser.** Some instruments measure isotopes with light instead of mass. Molecules that contain different isotopes absorb light at slightly different wavelengths. The Tunable Laser Spectrometer (TLS) on the Curiosity rover measured separate absorption lines for methane with carbon-12 and methane with carbon-13. In this way, it measured the carbon isotope value of methane [@house2022, Methods]. See [Laser absorption spectroscopy](laser-absorption-spectroscopy.qmd).
+
+## Did it come from the sample? Isotopes as a source test {#source}
+
+### Bennu: nitrogen from space, not from Earth
+
+![Nitrogen isotope values (δ¹⁵N) of Bennu material compared with organic matter on Earth and with the spacecraft fuel. The Bennu water extract and the Bennu amino acids are much heavier than both. Values from Glavin et al. (2025) and Baczynski et al. (2026), both published under CC BY 4.0; the bar on the extract shows its uncertainty. Own plot.](figures/iso_nitrogen_scale.svg){fig-alt="Chart with a horizontal scale of nitrogen isotope values from minus 50 to plus 300 per mil. Organic matter on Earth is a small green band from minus 10 to plus 20. The spacecraft fuel, hydrazine, is a grey dot at plus 4.7. The Bennu water extract is an orange dot at plus 180 with a bar from about plus 133 to plus 227. Four purple dots for Bennu amino acids lie between plus 170 and plus 277." width="100%"}
+
+The team that first studied the Bennu amino acids also measured the nitrogen isotopes of a water extract of the sample. Its δ¹⁵N was +180‰, with an uncertainty of ±47‰ [@glavin2025, Results]. Organic matter on Earth lies between −10‰ and +20‰ [@glavin2025, Discussion]. The spacecraft used a fuel called hydrazine, which contains nitrogen, but its δ¹⁵N is only +4.7‰ [@glavin2025, Results].
+
+So the extract is much heavier than both possible sources of contamination. The authors conclude that the ammonia did not come from the fuel [@glavin2025, Results]. They also conclude that the ammonia and other nitrogen-containing molecules formed in a very cold place: a cold cloud of gas and dust, or the outer part of the disk from which the planets formed [@glavin2025, Abstract].
+
+A 2026 study found the same pattern in single amino acids from Bennu. The four nitrogen values it reported lay between +170‰ and +277‰ [@baczynski2026, Table 1]. Its blanks contained no amino acids [@baczynski2026, Results].
+
+This is the idea behind a source test with isotopes. If the sample and the possible contamination have clearly different values, the measured value shows where the material came from.
+
+### Try it yourself: mixing two sources
+
+::: {.whatif}
+*Teaching model. All numbers are made up. The model assumes that the two sources have known, fixed values, and that each molecule carries the same amount of nitrogen.*
+
+A sample contains molecules from space, with δ¹⁵N = +200‰, and molecules added by contamination on Earth, with δ¹⁵N = 0‰. Move the slider to change how much of the sample came from Earth. Then choose how precise the measurement is.
+
+```{=html}
+<div class="whatif-widget" id="mix-model">
+  <label for="earthIn" class="whatif-label">Share of the sample that came from Earth: <strong><span id="earthOut">20</span>%</strong></label>
+  <input type="range" id="earthIn" min="0" max="100" step="1" value="20" aria-describedby="mixResult">
+  <div role="radiogroup" aria-label="Uncertainty of the measurement" style="margin:0.5rem 0;font-size:0.95rem">
+    Uncertainty of the measurement:
+    <label style="margin-left:0.6rem"><input type="radio" name="mixUnc" value="10" checked> ±10‰</label>
+    <label style="margin-left:0.6rem"><input type="radio" name="mixUnc" value="30"> ±30‰</label>
+  </div>
+  <div class="whatif-result" id="mixResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="mixOut" style="flex-shrink:0">+160‰</div>
+    <div class="whatif-caption">measured δ¹⁵N of the mixture<br><span id="mixMsg"></span></div>
+  </div>
+  <svg id="mixChart" viewBox="0 0 460 170" width="100%" style="max-width:460px" role="img" aria-label="Measured value between the two sources"></svg>
+</div>
+<script>
+(function () {
+  var SPACE = 200, EARTH = 0, V0 = -40, V1 = 240;
+  var LEFT = 20, RIGHT = 440, AXIS = 128;
+  var ORANGE = "#e8601c", PURPLE = "#6a4ce2", GREEN = "#4c9a5f", INK = "#191919", INK2 = "#666666", GRID = "#e5e5e5";
+  function x(v) { return LEFT + (RIGHT - LEFT) * (v - V0) / (V1 - V0); }
+  function sign(v) { return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(Math.round(v)); }
+  function unc() {
+    var r = document.querySelectorAll('input[name="mixUnc"]');
+    for (var i = 0; i < r.length; i++) { if (r[i].checked) { return parseInt(r[i].value, 10); } }
+    return 10;
+  }
+  function render() {
+    var share = parseInt(document.getElementById("earthIn").value, 10), u = unc();
+    var f = share / 100, m = SPACE * (1 - f) + EARTH * f;
+    var lo = Math.max(0, (SPACE - (m + u)) / (SPACE - EARTH)), hi = Math.min(1, (SPACE - (m - u)) / (SPACE - EARTH));
+    var loP = Math.round(lo * 100), hiP = Math.round(hi * 100);
+    document.getElementById("earthOut").textContent = share;
+    document.getElementById("earthIn").setAttribute("aria-valuetext", share + " percent from Earth");
+    document.getElementById("mixOut").textContent = sign(m) + "‰";
+    document.getElementById("mixMsg").textContent = loP === 0
+      ? "From this value alone, the sample could contain anything from 0% to " + hiP + "% Earth material."
+      : "From this value alone, the sample could contain " + loP + "% to " + hiP + "% Earth material.";
+    var svg = "";
+    // composition bar
+    var bw = RIGHT - LEFT, sp = bw * (1 - f);
+    svg += '<text x="' + LEFT + '" y="14" font-size="12" fill="' + INK2 + '">The sample</text>';
+    svg += '<rect x="' + LEFT + '" y="20" width="' + sp.toFixed(1) + '" height="16" fill="' + PURPLE + '" fill-opacity="0.75"/>';
+    svg += '<rect x="' + (LEFT + sp).toFixed(1) + '" y="20" width="' + (bw - sp).toFixed(1) + '" height="16" fill="' + GREEN + '" fill-opacity="0.75"/>';
+    svg += '<text x="' + LEFT + '" y="52" font-size="12" fill="' + PURPLE + '">from space: ' + (100 - share) + '%</text>';
+    svg += '<text x="' + RIGHT + '" y="52" font-size="12" fill="#3d7b4c" text-anchor="end">from Earth: ' + share + '%</text>';
+    // scale
+    svg += '<line x1="' + LEFT + '" x2="' + RIGHT + '" y1="' + AXIS + '" y2="' + AXIS + '" stroke="' + INK2 + '"/>';
+    [0, 100, 200].forEach(function (v) {
+      svg += '<line x1="' + x(v) + '" x2="' + x(v) + '" y1="' + AXIS + '" y2="' + (AXIS + 5) + '" stroke="' + INK2 + '"/>';
+      svg += '<text x="' + x(v) + '" y="' + (AXIS + 19) + '" font-size="12" text-anchor="middle" fill="' + INK2 + '">' + sign(v) + '</text>';
+    });
+    svg += '<text x="' + RIGHT + '" y="' + (AXIS + 36) + '" font-size="12" text-anchor="end" fill="' + INK2 + '">δ¹⁵N (‰)</text>';
+    // sources
+    svg += '<rect x="' + (x(EARTH) - 6) + '" y="' + (AXIS - 30) + '" width="12" height="12" fill="' + GREEN + '"/>';
+    svg += '<text x="' + x(EARTH) + '" y="' + (AXIS - 36) + '" font-size="12" text-anchor="middle" fill="#3d7b4c">Earth</text>';
+    svg += '<rect x="' + (x(SPACE) - 6) + '" y="' + (AXIS - 30) + '" width="12" height="12" fill="' + PURPLE + '"/>';
+    svg += '<text x="' + x(SPACE) + '" y="' + (AXIS - 36) + '" font-size="12" text-anchor="middle" fill="' + PURPLE + '">space</text>';
+    // measurement with uncertainty
+    var y0 = AXIS - 12;
+    svg += '<line x1="' + x(m - u) + '" x2="' + x(m + u) + '" y1="' + y0 + '" y2="' + y0 + '" stroke="' + ORANGE + '" stroke-width="2.5"/>';
+    svg += '<line x1="' + x(m - u) + '" x2="' + x(m - u) + '" y1="' + (y0 - 6) + '" y2="' + (y0 + 6) + '" stroke="' + ORANGE + '" stroke-width="2"/>';
+    svg += '<line x1="' + x(m + u) + '" x2="' + x(m + u) + '" y1="' + (y0 - 6) + '" y2="' + (y0 + 6) + '" stroke="' + ORANGE + '" stroke-width="2"/>';
+    svg += '<circle cx="' + x(m) + '" cy="' + y0 + '" r="6" fill="' + ORANGE + '"/>';
+    svg += '<text x="' + x(m) + '" y="' + (AXIS - 50) + '" font-size="12" font-weight="600" text-anchor="middle" fill="#c1480a">measured</text>';
+    var chart = document.getElementById("mixChart");
+    chart.innerHTML = svg;
+    chart.setAttribute("aria-label", "Measured value " + sign(m) + " per mil, between Earth at 0 and space at plus 200. Uncertainty plus or minus " + u + ".");
+  }
+  document.getElementById("earthIn").addEventListener("input", render);
+  var r = document.querySelectorAll('input[name="mixUnc"]');
+  for (var i = 0; i < r.length; i++) { r[i].addEventListener("change", render); }
+  render();
+})();
+</script>
+```
+
+**What to notice:** a mixture always lies between its two sources. A small share of Earth material can hide inside the uncertainty of the measurement, more easily when the uncertainty is large. The test works only if both source values are known and clearly different.
+:::
+
+### The open question: valine {#valine}
+
+In the [Bennu case](../cases/bennu-amino-acids/index.qmd), one signal is still open: the extra L-valine. The blank also contained L-valine, so the extra L-valine could come from the laboratory. The authors state that isotope measurements of valine are needed to find out where it came from [@glavin2025, Results].
+
+Our reading of why this would help: valine made on Bennu should be heavy, like the other Bennu amino acids, while valine added in a laboratory on Earth should have an Earth-like value. The model above shows the idea, and also its limit: it works only if the value of Bennu valine is known.
+
+The 2026 study measured carbon and nitrogen isotopes in several Bennu amino acids. Valine was found in the sample, but the study gives no isotope value for it. It reports values only for amino acids that were present in large enough amounts [@baczynski2026, Results and Table 1]. So the question of the extra L-valine is still open.
+
+### A warning: mirror forms are not always the same {#mirror-forms}
+
+A common test for contamination compares the L and D forms of one amino acid. Life on Earth uses L forms, so contamination from Earth adds mostly L forms. If the L form has a lighter nitrogen value than the D form, this has usually been taken as a sign of contamination [@baczynski2026, Discussion].
+
+The 2026 Bennu study found something surprising. The two forms of glutamic acid were present in about equal amounts. Yet D-glutamic acid had a δ¹⁵N of +277 ± 7‰, and L-glutamic acid +190 ± 32‰: a difference of 87‰. Both values are far above the range of organic matter on Earth. The authors suggest three possible reasons, and call all of them speculative. They caution against assuming that the two mirror forms of an amino acid have the same isotope values. They add that, if such differences are also found in other untouched samples, the use of nitrogen isotopes to test for contamination in this way could be called into question [@baczynski2026, Discussion].
+
+So isotopes give a strong source test, but only when the value of the clean material is really known.
+
+## Isotopes and life {#life}
+
+### Methane on Mars {#mars}
+
+![Methane made by life and methane made without life can have the same carbon isotope value. Methane made by microbes has a δ¹³C of −60‰ or lower, but some processes without life can make methane that is just as light. Only the −60‰ line is a real value (Yung et al. 2018, published under CC BY 4.0); the ends of the bands are not to scale. Own drawing.](figures/iso_overlap.svg){fig-alt="Chart of carbon isotope values of methane, lighter to the left. A green band labelled made by life lies to the left of a dashed line at minus 60. A grey band labelled made without life covers the same region and continues to the right, towards 0. Below, an orange box under the green band says a value here fits both." width="100%"}
+
+In the [Methane on Mars case](../cases/mars-methane/index.qmd), even a confirmed signal would leave the source open. Isotopes are one of the tools proposed to find it. A review written by a large group of Mars and methane scientists explains why isotopes alone are not enough. Methane made by microbes is light, with δ¹³C of −60‰ or lower. But some processes without life sort carbon just as strongly, so the ranges overlap [@yung2018, sec. 7.1]. The review therefore recommends measuring methane isotopes together with other clues, such as the ratio of methane to ethane, hydrogen gas, and molecules such as acetic acid [@yung2018, Abstract].
+
+Curiosity has already measured carbon isotopes in methane of a different kind: methane released when rock and soil samples were heated inside the rover. In 24 samples from Gale crater, the values ranged from −137 ± 8‰ to +22 ± 10‰, and some were extremely light [@house2022, Results and Table 1]. The team proposed three explanations that fit the data: ultraviolet light breaking down methane made by life; ultraviolet light breaking down carbon dioxide; or dust with light carbon that fell on Mars when the Solar System passed through a giant cloud of gas and dust. They state that all three are unusual, and that it will be difficult to tell which of the three fits best [@house2022, Conclusions].
+
+A later paper questioned the measurements themselves. It argued that the values do not follow the pattern seen when rocks are heated in the laboratory, and that some of the methane could come from a chemical left inside the instrument [@schoell2022].
+
+The original team replied in the same journal. They argued that methane released at different temperatures from five portions of one drill sample, called Cumberland, does follow a trend like the one seen when rocks from western Siberia are heated in the laboratory, if the carbon it came from was very light to begin with. They also stated that they had not presented the light methane as proof of life [@house2022reply]. On the instrument chemical, their first paper had already judged that it could explain the value of one sample, but that it was unlikely to explain the most unusual values [@house2022, Discussion].
+
+::: {.techlink}
+**Can the rock itself change what is measured when it is heated?** See [a molecule made in the oven](../concepts/matrix-effects.qmd#chlorinated), about the same Cumberland sample.
+:::
+
+### Isua {#isua}
+
+The rocks of the [Isua case](../cases/isua-stromatolites/index.qmd) also contain carbon. Light carbon in these rocks has been read as a sign of early photosynthesis. A 2025 review points out that the measured values overlap with those of other kinds of microbes, and with carbon made without life [@westall2025, sec. 2(c)]. The same review describes the combined evidence from Isua as suggesting life, but not proving it [@westall2025, sec. 2(c)].
+
+## Back to the chain {#chain}
+
+The [four steps from a measurement to a claim about life](../concepts/signal-identity-source-biology.qmd) are signal, identity, source and biology. Our reading: isotope analysis works mostly at the **source** step. It can show that a molecule did not come from Earth or from the spacecraft, as for the Bennu nitrogen. It can reach the **biology** step only together with other evidence, because life and processes without life can give the same values.
+
+## What isotope analysis can tell you, and what it cannot {#limits}
+
+What it can tell you:
+
+- Whether a sample has more or less of a heavy isotope than a reference, very precisely.
+- Whether material could come from a known source, such as contamination from Earth, when the possible sources have clearly different values.
+- Clues to where and how a molecule formed.
+
+What it cannot tell you on its own:
+
+- Whether life made a molecule. Processes without life can give the same values.
+- How much contamination there is, if the value of the clean material is not known.
+- Anything about a molecule that is too scarce to be measured.
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Isotopes | Atoms of the same element with slightly different masses. [More](mass-spectrometry.qmd#isotopes) |
+| Stable isotope | An isotope that does not change over time. |
+| Reference | An agreed material with a known isotope mix, used for comparison. |
+| Delta value (δ) | How much the isotope mix of a sample differs from the reference, in parts per thousand. |
+| Per mil (‰) | Parts per thousand. |
+| Heavier, lighter | With more, or less, of the heavy isotope than the reference. |
+| Fractionation | The sorting of light and heavy isotopes during a process. |
+| Isotope-ratio mass spectrometer | An instrument that measures isotope ratios in simple gases very precisely. |
+| Compound-specific isotope analysis | Measuring the isotopes of one kind of molecule, after separating it from the others. |
+| L and D forms | The two mirror-image forms of a molecule such as an amino acid. [More](chromatography.qmd#l-and-d) |
+| Contamination | Material from somewhere else, such as the laboratory, that gets into a sample. |
+| Hydrazine | A fuel that contains nitrogen, used by spacecraft. |
+| Uncertainty (±) | How far the true value could be from the measured one. |
+
+## Check the evidence
+
+All facts on this page come from seven sources that anyone can read free of charge: papers by Glavin et al. (2025), Baczynski et al. (2026) and House et al. (2022), a critique by Schoell (2022) and the reply to it by House et al. (2022), and reviews by Yung et al. (2018) and Westall (2025). What an isotope is, the delta scale, the faster reactions of light isotopes, the mixing of two sources and how an isotope-ratio mass spectrometer works are standard background in chemistry. The table below lists each claim and where to find it. All claims were checked against these public sources on 11 December 2026, and again on 12 December 2026. [Download the full claim table (CSV)](isotope-analysis-claims.csv).
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where |
+|---|---|---|---|
+| IS-001 | Bennu water extract: δ¹⁵N +180 ± 47‰, measured with an isotope-ratio mass spectrometer | Reported | Glavin et al. 2025, Results |
+| IS-002 | Organic matter on Earth: −10‰ to +20‰ | Reported | Glavin et al. 2025, Discussion |
+| IS-003 | The ammonia did not come from the spacecraft fuel (hydrazine, +4.7‰) | Reported | Glavin et al. 2025, Results |
+| IS-004 | The nitrogen-containing molecules formed in a cold cloud or in the outer disk | Interpretation (authors) | Glavin et al. 2025, Abstract |
+| IS-005 | Isotope measurements of valine are needed to find the source of the extra L-valine | Proposed test (authors) | Glavin et al. 2025, Results |
+| IS-006 | Reference standards: VPDB for carbon, air for nitrogen, VSMOW for hydrogen | Reported | Glavin et al. 2025, Methods |
+| IS-007 | Isotopes of Bennu amino acids measured on 0.27 g; a chiral column separated L and D forms | Reported | Baczynski et al. 2026, Methods |
+| IS-008 | Bennu amino acids: δ¹⁵N +170‰ to +277‰; blanks contained no amino acids | Reported | Baczynski et al. 2026, Table 1; Results |
+| IS-009 | D- and L-glutamic acid differ by 87‰ (+277 ± 7‰ and +190 ± 32‰); caution against assuming that mirror forms have the same isotope values; if confirmed in other untouched samples, the nitrogen-isotope test for contamination could be called into question | Reported; interpretation (authors) | Baczynski et al. 2026, Discussion |
+| IS-010 | Valine was found, but no isotope value is given for it | Reported | Baczynski et al. 2026, Results and Table 1 |
+| IS-012 | The rover's laser spectrometer (TLS) measured δ¹³C of methane from 24 heated samples: −137 ± 8‰ to +22 ± 10‰ | Reported | House et al. 2022, Results; Table 1; Methods |
+| IS-013 | Three possible explanations, none accepted; the instrument chemical may explain one sample but is unlikely to explain the most unusual values | Interpretation (authors) | House et al. 2022, Discussion; Conclusions |
+| IS-014 | The measurements were questioned in a later paper | Reported (critique) | Schoell 2022 |
+| IS-019 | The original team replied: methane from five portions of the Cumberland sample follows a temperature trend like that of rocks from western Siberia, if the starting carbon was very light; they had not presented the methane as proof of life | Interpretation (authors) | House et al. 2022, reply to Schoell |
+| IS-015 | Methane made by microbes: −60‰ or lower; processes without life can be as light; the ranges overlap | Reported (review) | Yung et al. 2018, Section 7.1 |
+| IS-016 | Methane isotopes should be measured together with other clues | Proposed test (review) | Yung et al. 2018, Abstract; Section 9 |
+| IS-017 | Isua carbon values overlap with other microbes and with carbon made without life; the combined Isua evidence suggests life but does not prove it | Interpretation (review) | Westall 2025, Section 2(c) |
+| IS-018 | Isotope analysis works mostly at the source step | Our reading | — |
+| — | +20‰ means 2% more heavy atoms for each light atom; both glutamic acid values are far above the Earth range | Derived (our arithmetic) | — |
+
+</details>
+
+**About the figures and the sources.** The three drawings on this page are not copied from any source; we drew them ourselves. The nitrogen chart plots values reported by Glavin et al. (2025) and Baczynski et al. (2026). In the methane drawing, only the −60‰ line is a real value. In the teaching model, all numbers are made up. Five of the sources are published under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Schoell (2022) and the reply by House et al. (2022) use [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), which allows sharing for non-commercial purposes only, without changes; this page reports only their main points, in a few sentences of our own words. This page reports facts from all seven sources in our own words, with a citation each time, and shows none of their figures, tables or text. Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

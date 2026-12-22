@@ -1,0 +1,205 @@
+---
+title: "Free or total? Why preparation matters"
+subtitle: "Why can one rock give two different amounts of the same molecule?"
+---
+
+## The question
+
+How much glycine is in the dust from asteroid Bennu? One paper reports two amounts: 33 nanomoles in each gram of dust, and 44 [@glavin2025, Extended Data Table 3]. Glycine is the smallest amino acid, and amino acids are the building blocks of proteins. A nanomole is a fixed, very large number of molecules, so the second amount means one third more molecules than the first.
+
+Neither amount is a mistake. The team prepared two portions of the same water extract in two different ways, and measured both. What did each preparation measure? And can the choice change what we conclude about a rock? This page explains, with examples from Bennu and from two meteorites.
+
+## One extract, two measurements {#two-measurements}
+
+The Bennu team sealed 25.6 mg of dust in a glass tube with water and kept it at 100 °C for 24 hours. Amino acids and other molecules moved from the dust into the water. Chemists call the result an **extract**. Two equal portions of it were then prepared in different ways [@glavin2025, Methods]:
+
+- **Free.** One portion was measured without acid. It shows the amino acids that were already loose in the water.
+- **Total.** The other portion was dried and then treated with hot hydrochloric acid vapour, at 150 °C for 3 hours. This step is called **acid hydrolysis**: water and acid together break certain bonds inside molecules. The portion then shows the loose amino acids together with those that the acid released.
+
+![One water extract gives two amounts. Without acid, only the loose molecules are counted. After hot acid, the released molecules are counted too. The circles are not counts from a real sample. Own drawing.](figures/ft_one_extract.svg){fig-alt="Drawing. Rock powder goes into hot water and gives a water extract with six loose molecules and four molecules bound to something else. The extract is split into two halves. In the upper half no acid is added: three molecules are loose and two are bound, and the result, called free, counts three. In the lower half hot acid is added: the two bound molecules are released, and the result, called total, counts five." width="100%"}
+
+What does the acid release? Some amino acids are joined into larger molecules or held by metals [@simkus2019, Section 4.3.2]. The acid can also make amino acids from other molecules that break apart easily, called **precursors** [@chan2024, "Assessing the Free to Total Amino Acid Ratios"].
+
+**Our reading.** This sets two limits on the word "total". It means the total in the water extract, not in the whole rock, because anything that the hot water left behind is not counted. And the difference between the two amounts, often called the **bound** part, is not one substance. It can include amino acids that were tied up and amino acids that the acid made.
+
+See the [Bennu case](../cases/bennu-amino-acids/index.qmd) for how the team identified the amino acids.
+
+## Which rock has more glycine? {#two-rocks}
+
+The Bennu team treated a piece of the Murchison meteorite in the same way and lists both amounts for it. To see the full list of amino acids, open [Extended Data Table 3 in the paper](https://doi.org/10.1038/s41550-024-02472-9).
+
+| Amount | Bennu | Murchison | More in |
+|---|---:|---:|---|
+| Glycine, free | 33 ± 1 | 28 ± 1 | Bennu |
+| Glycine, total | 44 ± 1 | 80 ± 2 | Murchison |
+| β-Alanine, free | 1.6 ± 0.3 | 14.2 ± 1.6 | Murchison |
+| β-Alanine, total | 3.3 ± 0.5 | 29.2 ± 3.8 | Murchison |
+
+: Amounts in nanomoles per gram: the average of six measurements ± one standard error, which shows how uncertain the average is. Selected values from Extended Data Table 3 of the Bennu paper [@glavin2025], published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We chose the rows and added the last column.
+
+For glycine, the answer depends on the preparation. Bennu has more free glycine, but Murchison has more in total. For β-alanine, another small amino acid, Murchison has more both times.
+
+The reason lies in the shares. About 75% of the glycine in the Bennu extract was free (33 of 44), but only about 35% in the Murchison extract (28 of 80). These shares are our arithmetic. The authors also report that most of the Bennu glycine was in free form [@glavin2025, Results].
+
+**Our reading.** Neither preparation is the right one, because they answer different questions. The sentence "Bennu has more glycine than Murchison" is incomplete until it says which glycine. The ± values have a limit too. They describe repeated measurements of one extract, made from one small portion of each rock, so another piece could give other amounts.
+
+## Found in one, not found in the other {#not-found}
+
+The Winchcombe meteorite fell in England on 28 February 2021 [@chan2024, Introduction]. A team measured the amino acids in one stone, and in soil from the garden beside the driveway where it was collected. Both were measured without and with acid [@chan2024, Table 3 and "Distribution of Indigenous Amino Acids"].
+
+| Amino acid | Without acid (free) | With acid (total) |
+|---|---:|---:|
+| Glycine, stone | 131.7 ± 17.8 | 163.0 ± 17.2 |
+| β-Alanine, stone | not found | 28.3 ± 3.4 |
+| α-AIB, stone | 467.1 ± 16.7 | 331.1 ± 33.6 |
+| Glycine, garden soil | 13,875.0 ± 180.5 | 54,676.5 ± 401.9 |
+
+: Amounts in parts per billion: the average of three measurements ± one standard error. One part per billion is one gram in a thousand tonnes. "Not found" means not above the detection limit. α‑AIB is α‑aminoisobutyric acid, another amino acid. Selected values from Table 3 of the Winchcombe paper [@chan2024], published under [CC BY](https://creativecommons.org/licenses/by/4.0/). We chose the rows.
+
+Look at β-alanine. A reader who saw only the first column could conclude that the stone has none. The second column shows why that would be too quick.
+
+The two portions also had different sizes. The team used 15% of the extract without acid and 80% with acid [@chan2024, "Sample Extraction and Desalting Procedures"]. **Our reading.** A small amount is harder to find in a smaller portion. So the missing β-alanine may have been bound, or there may have been too little of it to see, or both.
+
+"Not found" covers only what the method could see. See [when a weak signal counts as detected](detection-limits-upper-limits-and-blanks.qmd#detection) and [misses](look-alikes-and-misses.qmd#misses).
+
+## When "total" is lower than "free" {#lower}
+
+If the acid only released molecules, "total" could never be lower than "free". But in the table above, the amount of α-AIB is lower with acid than without, and the gap is larger than the two standard errors together. We found no explanation for this in the paper's discussion of its amino acids [@chan2024, Table 3].
+
+A larger case comes from asteroid Ryugu. Parker and colleagues measured two samples in both ways [@parker2023]. A later review calls their result uncommon: the portions without acid held much more amino acid than the portions with acid. According to the review, the team considered two causes. Small iron-rich minerals could have broken down the amino acids. Or charged particles from dissolved minerals could have disturbed the [chemical labelling](../techniques/chromatography.qmd#label) that comes before the measurement. The team favoured the first cause. The reviewers, who had measured other Ryugu samples themselves [@potiszil2023ryugu, Methods], find the second more likely, because the step that removes salts had been left out. For these samples, they advise using the results without acid [@potiszil2023review, Section 3.1.1].
+
+**Our reading.** A step that releases a molecule can also destroy it, or make it harder to measure. "Total" is the name of a preparation, and it does not promise that everything was counted. The page on [matrix effects](matrix-effects.qmd#checks) shows how analysts can test for such losses.
+
+## Try it yourself: two rocks, two preparations {#try}
+
+::: {.whatif}
+*Teaching model. All numbers are made up. The model assumes that the acid releases all of the bound glycine and destroys none.*
+
+Two rocks contain glycine. Rock A has 30 units of free glycine and 10 units of bound glycine. Rock B has 25 units of free glycine. Move the slider to choose how much bound glycine Rock B has. Then choose how the rocks are measured.
+
+```{=html}
+<div class="whatif-widget" id="ft-model">
+  <label for="ftBound" class="whatif-label">Bound glycine in Rock B: <strong><span id="ftBoundOut">45</span></strong> units</label>
+  <input type="range" id="ftBound" min="0" max="60" step="5" value="45" aria-describedby="ftResult">
+  <fieldset style="border:0;padding:0;margin:0.5rem 0;font-size:0.95rem">
+    <legend style="font-size:0.95rem;margin-bottom:0.2rem">How are the rocks measured?</legend>
+    <label style="display:block"><input type="radio" name="ftMode" value="free" checked> Both without acid (free and free)</label>
+    <label style="display:block"><input type="radio" name="ftMode" value="total"> Both with acid (total and total)</label>
+    <label style="display:block"><input type="radio" name="ftMode" value="mixed"> Rock A without acid, Rock B with acid (mixed)</label>
+  </fieldset>
+  <div class="whatif-result" id="ftResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-caption"><strong><span id="ftAnswer"></span></strong><br><span id="ftMsg"></span></div>
+  </div>
+  <svg id="ftChart" viewBox="0 0 460 140" width="100%" style="max-width:460px" role="img" aria-label="Bars comparing the glycine counted in two rocks"></svg>
+</div>
+<script>
+(function () {
+  var A_FREE = 30, A_BOUND = 10, B_FREE = 25, VMAX = 90;
+  var LEFT = 60, RIGHT = 400;
+  var BLUE = "#257de0", ORANGE = "#e8601c", INK = "#191919", INK2 = "#5e5e5e", GRID = "#e5e5e5", GREY = "#9e9e9e";
+  function x(v) { return LEFT + (RIGHT - LEFT) * v / VMAX; }
+  function txt(px, py, s, anchor, fill) {
+    return '<text x="' + px.toFixed(1) + '" y="' + py + '" font-size="12" text-anchor="' + anchor + '" fill="' + fill + '">' + s + '</text>';
+  }
+  function row(y, name, free, bound, acid) {
+    var s = txt(LEFT - 8, y + 14, name, "end", INK);
+    s += '<rect x="' + LEFT + '" y="' + y + '" width="' + (x(free) - LEFT).toFixed(1) + '" height="20" fill="' + BLUE + '"><title>Free: ' + free + ' units, counted</title></rect>';
+    if (bound > 0) {
+      var x0 = x(free) + 2, w = x(free + bound) - x0;
+      s += acid
+        ? '<rect x="' + x0.toFixed(1) + '" y="' + y + '" width="' + w.toFixed(1) + '" height="20" fill="' + ORANGE + '"><title>Bound: ' + bound + ' units, released and counted</title></rect>'
+        : '<rect x="' + (x0 + 0.5).toFixed(1) + '" y="' + (y + 0.5) + '" width="' + (w - 1).toFixed(1) + '" height="19" fill="none" stroke="' + GREY + '" stroke-dasharray="4 3"><title>Bound: ' + bound + ' units, not counted</title></rect>';
+    }
+    s += txt(x(free + bound) + 7, y + 14, String(acid ? free + bound : free), "start", INK);
+    return s;
+  }
+  function render() {
+    var bBound = parseInt(document.getElementById("ftBound").value, 10);
+    var mode = document.querySelector('input[name="ftMode"]:checked').value;
+    var acidA = mode === "total", acidB = mode !== "free";
+    var a = A_FREE + (acidA ? A_BOUND : 0), b = B_FREE + (acidB ? bBound : 0);
+    document.getElementById("ftBoundOut").textContent = bBound;
+    document.getElementById("ftBound").setAttribute("aria-valuetext", bBound + " units");
+    var who = a > b ? "Rock A has more" : (b > a ? "Rock B has more" : "Both rocks have the same amount");
+    var answer = who + ": " + a + " units in Rock A, " + b + " in Rock B.";
+    var msg;
+    if (mode === "free") {
+      msg = "The slider does not change this answer. Bound glycine is not counted.";
+    } else if (mode === "total") {
+      msg = "Free and bound glycine are counted in both rocks.";
+    } else {
+      msg = "This comparison is not fair. Bound glycine is counted in Rock B but not in Rock A.";
+    }
+    document.getElementById("ftAnswer").textContent = answer;
+    document.getElementById("ftMsg").textContent = msg;
+    var svg = "";
+    [0, 30, 60, 90].forEach(function (v) {
+      svg += '<line x1="' + x(v) + '" x2="' + x(v) + '" y1="4" y2="72" stroke="' + GRID + '"/>';
+      svg += txt(x(v), 87, String(v), "middle", INK2);
+    });
+    svg += txt(RIGHT + 14, 87, "units", "start", INK2);
+    svg += row(10, "Rock A", A_FREE, A_BOUND, acidA);
+    svg += row(44, "Rock B", B_FREE, bBound, acidB);
+    svg += '<rect x="60" y="106" width="12" height="12" fill="' + BLUE + '"/>' + txt(77, 116, "free", "start", INK);
+    svg += '<rect x="122" y="106" width="12" height="12" fill="' + ORANGE + '"/>' + txt(139, 116, "bound, counted", "start", INK);
+    svg += '<rect x="246.5" y="106.5" width="11" height="11" fill="none" stroke="' + GREY + '" stroke-dasharray="3 2"/>' + txt(263, 116, "bound, there but not counted", "start", INK);
+    var chart = document.getElementById("ftChart");
+    chart.innerHTML = svg;
+    chart.setAttribute("aria-label", answer + " " + msg);
+  }
+  document.getElementById("ftBound").addEventListener("input", render);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="ftMode"]'), function (el) {
+    el.addEventListener("change", render);
+  });
+  render();
+})();
+</script>
+```
+
+**What to notice:** the rocks never change, only the measurement does. With 45 units of bound glycine in Rock B, the two fair comparisons give opposite answers. Now set the slider to 10. Both fair comparisons say that Rock A has more, but the mixed one says Rock B. A mixed comparison can give an answer that neither fair one supports.
+:::
+
+## A clue about contamination {#contamination}
+
+Amino acids from sources on Earth are typically bound in proteins, so contamination should bring mostly bound amino acids. In the Winchcombe stone, all amino acids together gave about the same amount without and with acid. The authors take this as evidence of amino acids that belong to the meteorite itself [@chan2024, "Assessing the Free to Total Amino Acid Ratios"].
+
+The garden soil gives a comparison. About 25% of its glycine was free, against about 80% in the stone (our arithmetic from the table above). The authors conclude that contamination from the soil and the laboratory was low, but they do not rule it out. One amino acid, called EACA, was found in the stone only after acid. It is known from nylon, a material used for sample bags, and the authors could not establish where it came from [@chan2024, "Distribution of Indigenous Amino Acids"].
+
+**Our reading.** The free share is a clue, not a proof. The authors note that acid can also release amino acids from molecules that formed in space. So a low free share does not show contamination by itself.
+
+## Where preparation sits in the chain {#chain}
+
+Our reading, using [the four steps](signal-identity-source-biology.qmd#steps):
+
+- **Signal.** The preparation can decide whether there is a signal at all, as with β-alanine in Winchcombe.
+- **Identity.** The molecule measured after acid is an amino acid. In the rock, it may have been part of another molecule.
+- **Source.** The free share can give a clue about contamination, but it cannot settle the source alone.
+- **Biology.** Neither amount shows whether life made the molecule. But claims about life often compare samples, and a difference between two samples can come from the preparation.
+
+Studies that combine many samples face the same choice. In the study behind the [molecular-diversity case](../cases/molecular-diversity/index.qmd), the authors used total amounts where several extraction methods were available. They explain that total amounts give a fuller list than free amounts alone [@yoffe2026arxiv, "Amino acids"].
+
+## What this teaches
+
+Before comparing amounts from two samples, ask:
+
+1. Were both prepared in the same way: free with free, or total with total?
+2. Does the answer stay the same with the other preparation?
+3. If a molecule was not found, how much of the extract was used, and was the other preparation tried?
+4. Could the acid have made, destroyed or hidden part of what was measured?
+
+## Check the evidence
+
+The claims on this page were checked against the sources on 22 December 2026.
+
+- **Bennu and Murchison.** Glavin et al. (2025) and its correction are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The correction, from November 2026, concerns amine values and does not list Extended Data Table 3 [@glavin2025; @glavin2026corr].
+- **Winchcombe.** Chan et al. (2024) is an open-access paper under a Creative Commons Attribution licence. The paper prints no version number; its copy in the University of Glasgow repository links to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [@chan2024].
+- **Ryugu.** The review by Potiszil et al. and the study in which its authors measured Ryugu samples are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original study by Parker et al. (2023) is under the publisher's own licence, which is not an open one. We name it as the source of the measurements, and report its results without numbers, as the review describes them [@potiszil2023review; @potiszil2023ryugu; @parker2023].
+- **Acid hydrolysis.** The review by Simkus et al. (2019) is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [@simkus2019].
+- **Molecular diversity.** We use version 2 of the arXiv preprint, published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [@yoffe2026arxiv].
+- **Tables and shares.** The two tables are our own selections of published values, not copies of the tables in the papers. The shares of free glycine are our arithmetic: the free amount divided by the total amount.
+- **Drawing and teaching model.** Both are our own and show no figure or data from any paper. The model uses made-up numbers. Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

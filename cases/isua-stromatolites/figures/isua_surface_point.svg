@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-labelledby="t2 d2" font-family="Helvetica, Arial, sans-serif">
+<title id="t2">A pointed shape on a rock surface</title>
+<desc id="d2">Teaching drawing. A flat rock surface seen from the front. In the middle is a small pointed shape. Thin lines above it seem to bend over its tip.</desc>
+<rect x="0" y="0" width="520" height="300" fill="#ffffff"/>
+<rect x="30" y="24" width="460" height="200" rx="8" fill="#efebe2" stroke="#d6cfbf" stroke-width="2"/>
+<line x1="40" y1="198" x2="480" y2="198" stroke="#d6cfbf" stroke-width="2"/>
+<line x1="40" y1="207" x2="480" y2="207" stroke="#d6cfbf" stroke-width="2"/>
+<line x1="40" y1="215" x2="480" y2="215" stroke="#d6cfbf" stroke-width="2"/>
+<path d="M188.0,188 Q232.0,144 260.0,82 Q288.0,144 332.0,188 Z" fill="#7fa79b" stroke="#1f2d2b" stroke-width="2"/>
+<path d="M90.0,182 C185.0,182 205.0,72 260.0,72 C315.0,72 335.0,182 430.0,182" fill="none" stroke="#5b6b66" stroke-width="1.6"/>
+<path d="M82.0,177 C177.0,177 205.0,60 260.0,60 C315.0,60 343.0,177 438.0,177" fill="none" stroke="#5b6b66" stroke-width="1.6"/>
+<path d="M74.0,172 C169.0,172 205.0,48 260.0,48 C315.0,48 351.0,172 446.0,172" fill="none" stroke="#5b6b66" stroke-width="1.6"/>
+<text x="260.0" y="252" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2d2b">You see this shape on the rock surface.</text>
+<text x="260.0" y="278" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6b66" font-style="italic">Drawing for teaching, not real data. Not to scale.</text>
+</svg>

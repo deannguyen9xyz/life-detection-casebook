@@ -1,0 +1,195 @@
+---
+title: "Laser absorption spectroscopy"
+subtitle: "How light shows which gas is there, and how much"
+---
+
+## In one sentence {#summary}
+
+**Absorption spectroscopy** finds a gas by the light it takes away: each gas absorbs light only at its own wavelengths, and more gas absorbs more light.
+
+Used in the Casebook: [Methane on Mars](../cases/mars-methane/index.qmd), in the laser instrument TLS on the Curiosity rover. The orbiter in the same case uses the same idea with sunlight; see [solar occultation](solar-occultation.qmd).
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## The idea: every gas has its own barcode {#idea}
+
+Light is made of many **wavelengths**. Our eyes see some of them as colours. Other wavelengths, such as **infrared** light, are invisible to us, but instruments can measure them.
+
+When light passes through a gas, the molecules of the gas take up some of the light. But a molecule can take up light only at certain wavelengths, which depend on how its atoms are joined and how they can vibrate and rotate. So each gas removes light at its own set of narrow wavelengths, called **absorption lines**. The pattern of lines works like a barcode for that gas.
+
+Radio telescopes read the same kind of barcode at much lower frequencies, from molecules that turn: see [Radio spectroscopy](radio-spectroscopy.qmd#idea).
+
+![How a gas absorbs light. Light with many wavelengths passes through a gas. The gas removes light at a few narrow wavelengths, which appear as dark lines. Below, the same result as a graph: the light that gets through, at each wavelength. Each dip is one absorption line. Own drawing; made-up lines.](figures/abs_idea.svg){fig-alt="Diagram. A rainbow-coloured bar passes through a box of gas molecules and comes out with four dark lines. Below, a graph of light against wavelength: a flat line near the top with four narrow dips, one marked absorption line." width="100%"}
+
+## More gas, deeper lines {#depth}
+
+The more molecules of the gas the light meets on its way, the more light they absorb, and the deeper the absorption line becomes. The light meets more molecules when there is more gas, or when the path of the light through the gas is longer.
+
+![The same absorption line with a little gas, more gas and much more gas in the light path. The line becomes deeper as the amount of gas grows. Own drawing; made-up numbers.](figures/abs_depth.svg){fig-alt="Graph with three curves, each with one dip at the same wavelength. Green: shallow dip, a little gas. Blue: deeper dip, more gas. Purple: deepest dip, much more gas." width="100%"}
+
+So the depth of a line tells how much of the gas is in the light path. To turn a depth into an amount, scientists use the known strength of each line, from laboratory measurements.
+
+## Why use a laser? {#laser}
+
+An ordinary lamp gives light at many wavelengths at once. A laser gives light at one very narrow wavelength, narrower than a single absorption line. A **tunable laser** can change its wavelength in very small steps. So it can sweep across one absorption line, step by step, and trace its exact shape.
+
+This makes it possible to measure very weak lines, and to choose lines where no other gas absorbs. On Mars, this matters because the air is mostly carbon dioxide, which also absorbs infrared light.
+
+## The rover's instrument: TLS {#tls}
+
+The Curiosity rover carries a small laboratory called SAM. One of its instruments, the **Tunable Laser Spectrometer (TLS)**, measures methane in samples of the air near the ground [@webster2021, Section 2].
+
+![A simplified drawing of an instrument like TLS. Mars air passes through a molecular sieve that holds back carbon dioxide, so the methane becomes about 25 times more concentrated. The air fills the sample cell. Laser light from the foreoptics chamber passes through the cell to a detector. Own drawing; simplified and not to scale.](figures/tls_instrument.svg){fig-alt="Diagram. An arrow for Mars air enters a box labelled molecular sieve. An arrow leads to a sample cell with molecules. A red laser beam starts in a box below, labelled foreoptics chamber, which holds some methane from Earth, and crosses the sample cell to a detector." width="100%"}
+
+The measurement goes in steps:
+
+1. **Take in air and concentrate the methane.** The air passes through a **molecular sieve**, a material that removes carbon dioxide. This makes the methane about 25 times more concentrated [@webster2021, Section 2].
+2. **Fill the sample cell** with the concentrated air.
+3. **Sweep the laser** across three methane absorption lines that lie close together [@webster2021, Appendix B].
+4. **Empty the cell and measure again.** The methane in the sample is the difference between the full and the empty measurements [@webster2021, Section 2].
+
+### Why measure an empty cell? {#empty-cell}
+
+![Made-up scans of a full and an empty sample cell. The full cell shows three methane lines. The empty cell shows only a very small dip, from methane in the light path outside the sample cell. Own drawing; made-up numbers.](figures/tls_scan.svg){fig-alt="Two traces. Full cell: three dips labelled line 1, line 2 and line 3. Empty cell: almost flat, with a very small dip at line 2." width="100%"}
+
+The laser light does not only cross the sample cell. It starts in a separate compartment next to the cell, called the **foreoptics chamber**, which holds the laser. This chamber contains methane from Earth, because Earth air leaked into it at the launch site [@viscardy2025, Section 2]. Methane anywhere in the light path absorbs light.
+
+The empty-cell measurement shows all the absorption that does not come from the sample. Subtracting it leaves the methane in the sample. This works like the [blank](chromatography.qmd#standards) in a chemistry laboratory. Our reading is that it works well as long as the methane outside the cell stays the same between the two measurements, and none of it enters the cell. The [Mars methane case](../cases/mars-methane/index.qmd) explains why this point is debated [@webster2021, Section 2.3; @viscardy2025, Section 3].
+
+### Three lines, one gas {#three-lines}
+
+All three lines come from the same gas. So each line should give the same amount of methane, within its uncertainty. If the three lines give clearly different amounts, something other than methane in the sample may be affecting the measurement.
+
+In 2025, a re-analysis of the published TLS data reported that, in five experiments, the three lines gave different amounts of methane. The authors argue that this points to an error that the reported uncertainties do not include [@viscardy2025, Sections 4 and 5]. The [Mars methane case](../cases/mars-methane/index.qmd) gives an example.
+
+## When the line is too small to see: upper limits {#upper-limit}
+
+Every measurement has **noise**: small random ups and downs in the signal. A very weak absorption line can hide in this noise. When the line is unclear, scientists can use the spectrum and an uncertainty rule to set an [**upper limit**](../concepts/detection-limits-upper-limits-and-blanks.qmd#mars-upper-limits) on the amount of gas.
+
+### Try it yourself: a line in the noise
+
+::: {.whatif}
+*Teaching model with made-up numbers.*
+
+The graph shows a measured spectrum with noise. Move the slider to change how much gas is in the light path. Watch when the absorption line rises out of the noise.
+
+```{=html}
+<div class="whatif-widget" id="noise-model">
+  <label for="gasIn" class="whatif-label">Amount of gas: <strong><span id="gasOut">6</span> units</strong></label>
+  <input type="range" id="gasIn" min="0" max="10" step="0.5" value="6" aria-describedby="noiseResult">
+  <div class="whatif-result" id="noiseResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="snrOut">2.4</div>
+    <div class="whatif-caption">line depth divided by the noise<br><span id="noiseMsg"></span></div>
+  </div>
+  <svg id="noiseChart" viewBox="0 0 460 200" width="100%" style="max-width:460px" role="img" aria-label="Spectrum with noise"></svg>
+</div>
+<script>
+(function () {
+  var N = 240, NOISE = 0.01, PER_UNIT = 0.004, CENTRE = 0.5, WIDTH = 0.035;
+  var LEFT = 40, RIGHT = 450, TOP = 20, BASE = 170, YLO = 0.945, YHI = 1.03;
+  var BLUE = "#257de0", ORANGE = "#e8601c", INK = "#191919", INK2 = "#666666", GRID = "#e5e5e5";
+  var seed = 12345;
+  function rnd() { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; }
+  var noise = [];
+  for (var i = 0; i < N; i++) {
+    var u1 = Math.max(rnd(), 1e-9), u2 = rnd();
+    noise.push(NOISE * Math.sqrt(-2 * Math.log(u1)) * Math.cos(2 * Math.PI * u2));
+  }
+  function y(v) { return BASE - (BASE - TOP) * (v - YLO) / (YHI - YLO); }
+  function render(amount) {
+    var depth = PER_UNIT * amount, snr = depth / NOISE;
+    var msg = snr < 2 ? "The line is too weak to meet this model's detection rule. In a real observation, an upper limit would use the estimated uncertainty."
+      : snr < 3 ? "A dip is visible, but it could still be noise. The detection is uncertain."
+      : "The line stands clearly above the noise. The gas is detected.";
+    document.getElementById("gasOut").textContent = amount;
+    document.getElementById("gasIn").setAttribute("aria-valuetext", amount + " units");
+    document.getElementById("snrOut").textContent = snr.toFixed(1);
+    document.getElementById("noiseMsg").textContent = msg;
+    var svg = "", d = "", ideal = "";
+    svg += '<line x1="' + LEFT + '" x2="' + RIGHT + '" y1="' + y(1) + '" y2="' + y(1) + '" stroke="' + GRID + '" stroke-dasharray="4 4"/>';
+    svg += '<text x="' + (LEFT - 6) + '" y="' + (y(1) + 4) + '" font-size="12" text-anchor="end" fill="' + INK2 + '">all</text>';
+    for (var i = 0; i < N; i++) {
+      var u = i / (N - 1), line = depth * Math.exp(-0.5 * Math.pow((u - CENTRE) / WIDTH, 2));
+      var x = LEFT + (RIGHT - LEFT) * u;
+      d += (i ? " L" : "M") + x.toFixed(1) + "," + y(1 - line + noise[i]).toFixed(1);
+      ideal += (i ? " L" : "M") + x.toFixed(1) + "," + y(1 - line).toFixed(1);
+    }
+    svg += '<path d="' + d + '" fill="none" stroke="' + BLUE + '" stroke-width="1.4"/>';
+    svg += '<path d="' + ideal + '" fill="none" stroke="' + ORANGE + '" stroke-width="2" stroke-dasharray="5 4"/>';
+    svg += '<line x1="' + LEFT + '" x2="' + (LEFT + 22) + '" y1="' + (BASE + 18) + '" y2="' + (BASE + 18) + '" stroke="' + BLUE + '" stroke-width="1.6"/>';
+    svg += '<text x="' + (LEFT + 28) + '" y="' + (BASE + 22) + '" font-size="12" fill="' + INK + '">measured, with noise</text>';
+    svg += '<line x1="' + (LEFT + 180) + '" x2="' + (LEFT + 202) + '" y1="' + (BASE + 18) + '" y2="' + (BASE + 18) + '" stroke="' + ORANGE + '" stroke-width="2" stroke-dasharray="5 4"/>';
+    svg += '<text x="' + (LEFT + 208) + '" y="' + (BASE + 22) + '" font-size="12" fill="' + INK + '">the line without noise</text>';
+    var chart = document.getElementById("noiseChart");
+    chart.innerHTML = svg;
+    chart.setAttribute("aria-label", "Spectrum with noise. Amount of gas " + amount + " units; line depth divided by noise " + snr.toFixed(1) + ".");
+  }
+  var s = document.getElementById("gasIn");
+  s.addEventListener("input", function () { render(parseFloat(s.value)); });
+  render(parseFloat(s.value));
+})();
+</script>
+```
+
+**What to notice:** When the modelled line is small compared with the noise, it is hard to recognise. That is why the amount a spectrum can constrain depends on the uncertainty in that spectrum.
+:::
+
+In the [Mars methane case](../cases/mars-methane/index.qmd), the orbiter team reported bounds at 1σ and 2σ. These are one and two times the adjusted uncertainty in its methane estimate [@montmessin2021, Section 2.3].
+
+## What absorption spectroscopy can tell you, and what it cannot {#limits}
+
+What it can tell you:
+
+- Which gas is present, from the pattern of its lines.
+- How much of the gas is in the light path, from the depth of its lines.
+- If no line is seen, an upper limit on the amount.
+
+What it cannot tell you on its own:
+
+- Where in the light path the gas is: in the sample, or somewhere else in the instrument. Only checks such as the empty-cell measurement can show this.
+- What process made the gas. Methane, for example, can be made by living things and by reactions between rock and water. For one kind of clue to the source, see [Isotope analysis](isotope-analysis.qmd#mars).
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Spectroscopy | Measuring how light depends on its wavelength. |
+| Wavelength | A property of light. Different wavelengths are seen as different colours, or are invisible, like infrared. |
+| Infrared | Light with wavelengths a little longer than red light. Invisible to our eyes. |
+| Spectrum | A graph of how much light there is at each wavelength. |
+| Absorption line | A narrow wavelength at which a gas absorbs light. Each gas has its own pattern of lines. |
+| Laser | A light source that gives light at one very narrow wavelength. |
+| Tunable laser | A laser whose wavelength can be changed in very small steps. |
+| Molecular sieve | A material that holds back some molecules, here carbon dioxide, and lets others through. |
+| Sample cell | The closed space in the instrument that holds the air sample during a measurement. |
+| Foreoptics chamber | The compartment next to the sample cell that holds the laser. |
+| Noise | Small random ups and downs in a measured signal. |
+| Upper limit | A bound on the amount, set using the observations and a stated uncertainty rule. |
+| 1σ and 2σ (sigma) | One and two times the adjusted uncertainty in the orbiter team's methane estimate. |
+
+## Check the evidence
+
+The facts about TLS come from Webster et al. (2021) and Viscardy, Catling and Zahnle (2025); the meaning of 1σ and 2σ comes from Montmessin et al. (2021). They are the same claims as in the [Mars methane case](../cases/mars-methane/index.qmd), where they were checked against the published papers on 8 December 2026. The other explanations on this page are standard background in physics and analytical chemistry.
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where |
+|---|---|---|---|
+| MET-001 | TLS measures near-surface air; carbon dioxide removed, about 25× enrichment; full minus empty cell | Reported | Webster et al. 2021, Section 2 |
+| MET-032 | Three absorption lines combined into one value | Reported | Webster et al. 2021, Appendix B |
+| MET-027 | Earth air leaked into the foreoptics chamber before launch | Reported | Viscardy et al. 2025, Section 2 |
+| MET-009 | The TLS team reports no evidence of an important leak | Reported | Webster et al. 2021, Section 2.3 |
+| MET-024 | The three lines disagree in five experiments; uncertainty probably underestimated | Authors' interpretation | Viscardy et al. 2025, Sections 4–5 |
+| MET-016 | The orbiter team reported bounds at 1σ and 2σ: one and two times the adjusted uncertainty | Reported | Montmessin et al. 2021, Section 2.3 |
+| — | The empty-cell subtraction works only if the methane outside the cell stays the same and none enters the cell | Our reading | — |
+| — | Absorption lines; deeper lines with more gas; tunable lasers; noise | Background | — |
+
+</details>
+
+**About the figures and the sources.** The drawings on this page are not copied from a paper. We drew them ourselves, and all the numbers in them are made up; the drawing of TLS is simplified. Webster et al. (2021) and Montmessin et al. (2021) are published under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Viscardy et al. (2025) uses [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), which allows reuse for non-commercial purposes only. This page reports facts from these papers in our own words, with a citation each time, but it does not show any of their figures. Our use of these papers does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

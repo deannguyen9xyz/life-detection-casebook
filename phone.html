@@ -1,0 +1,66 @@
+<script>
+(function () {
+  var main = document.querySelector('main');
+  if (!main) return;
+
+  // A contents list at the top of long pages on small screens.
+  var toc = document.querySelector('#TOC > ul');
+  var header = document.getElementById('title-block-header');
+  if (toc && header) {
+    var box = document.createElement('details');
+    box.className = 'phone-toc';
+    var label = document.createElement('summary');
+    label.textContent = 'On this page';
+    var list = toc.cloneNode(true);
+    list.querySelectorAll('[id]').forEach(function (el) { el.removeAttribute('id'); });
+    list.querySelectorAll('a').forEach(function (a) { a.className = ''; a.removeAttribute('data-scroll-target'); });
+    box.appendChild(label);
+    box.appendChild(list);
+    var after = main.querySelector('.short-answer') || header;
+    after.insertAdjacentElement('afterend', box);
+    box.addEventListener('click', function (e) { if (e.target.closest('a')) box.open = false; });
+  }
+
+  // Wide tables scroll inside their own box, not the whole page.
+  var boxes = [];
+  main.querySelectorAll('table').forEach(function (t) {
+    if (t.closest('.whatif-widget')) return;
+    var w = document.createElement('div');
+    w.className = 'table-scroll';
+    t.parentNode.insertBefore(w, t);
+    w.appendChild(t);
+    var row = t.rows[0];
+    var cols = row ? row.cells.length : 0;
+    if (cols >= 3) { t.classList.add('many'); t.style.setProperty('--cols', cols); }
+    boxes.push([w, 'Table. Scroll sideways to read all of it.']);
+  });
+
+  // Wide drawings keep a readable size on small screens.
+  main.querySelectorAll('figure img').forEach(function (img) {
+    var target = img.closest('a.lightbox') || img;
+    var w = document.createElement('div');
+    w.className = 'fig-scroll';
+    target.parentNode.insertBefore(w, target);
+    w.appendChild(target);
+    var hint = document.createElement('span');
+    hint.className = 'fig-hint';
+    hint.textContent = 'Swipe sideways to see all of the drawing, or tap it to enlarge it.';
+    w.parentNode.insertBefore(hint, w);
+    boxes.push([w, 'Drawing. Scroll sideways to see all of it.']);
+  });
+
+  function mark() {
+    boxes.forEach(function (b) {
+      var w = b[0];
+      if (w.scrollWidth > w.clientWidth + 1) {
+        w.tabIndex = 0; w.setAttribute('role', 'region'); w.setAttribute('aria-label', b[1]);
+      } else {
+        w.removeAttribute('tabindex'); w.removeAttribute('role'); w.removeAttribute('aria-label');
+      }
+    });
+  }
+  window.addEventListener('load', mark);
+  window.addEventListener('resize', mark);
+  mark();
+})();
+</script>

@@ -1,0 +1,220 @@
+---
+title: "Liquid chromatography"
+subtitle: "How scientists separate a mixture of molecules"
+---
+
+## In one sentence {#summary}
+
+**Liquid chromatography (LC)** separates the molecules in a liquid mixture, so that each kind of molecule comes out of the instrument at its own time.
+
+Used in the Casebook: [Bennu amino acids](../cases/bennu-amino-acids/index.qmd). The [molecular diversity](../cases/molecular-diversity/index.qmd) case also uses amino-acid measurements of this kind, including the Bennu sample.
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## The idea: a race through a crowded tube {#idea}
+
+A sample from an asteroid, a rock or a cell contains many kinds of molecule mixed together. To measure one kind, scientists first have to separate it from all the others.
+
+Imagine a race through a long corridor full of people. Some runners stop often to talk, and others hardly stop at all. The runners who stop less reach the end first. If every runner always stops in the same way, each runner reaches the end at their own typical time.
+
+Liquid chromatography works in the same way. A liquid, called the **solvent**, flows through a thin tube called the **column**. The column is packed with tiny particles. As a mixture travels through the column, each kind of molecule sticks to the particles for a short time, lets go, and moves on, again and again. Molecules that stick more travel more slowly. So the kinds of molecule spread apart and leave the column one after another.
+
+## Inside the instrument {#instrument}
+
+![The main parts of a liquid chromatography instrument. The pump pushes the solvent through the column. The sample enters at the injector. In the column, each kind of molecule (here blue, orange and purple) moves at its own speed. The detector at the end records each kind as it comes out. Own drawing.](figures/lc_instrument.svg){fig-alt="Diagram. Solvent, pump and injector in a row, connected by arrows. A long column below contains purple, orange and blue groups of dots, separated from each other. An arrow leads to a detector, and from there to a small graph with three peaks." width="100%"}
+
+1. **Solvent.** A very clean liquid, often a mixture of water and another liquid.
+2. **Pump.** It pushes the solvent through the instrument at a steady speed.
+3. **Injector.** It adds a small amount of the sample to the flowing solvent.
+4. **Column.** Here the molecules separate.
+5. **Detector.** It sees each kind of molecule as it comes out of the column. Some detectors measure light; others, like a [mass spectrometer](mass-spectrometry.qmd), measure the mass of the molecules.
+6. **Chromatogram.** The result: a graph of the detector signal against time.
+
+## Reading a chromatogram {#chromatogram}
+
+![A made-up chromatogram with three peaks. Each peak is one kind of molecule. The retention time is the time at which a peak comes out. A larger peak usually means more of that molecule. Own drawing.](figures/lc_chromatogram.svg){fig-alt="Graph of signal against time, from 0 to 12 minutes. A flat baseline with three peaks, near 3, 6.5 and 10 minutes. The second peak is marked with its retention time and its height. The third peak has its area shaded." width="100%"}
+
+- **Baseline.** The flat line where no molecule is coming out.
+- **Peak.** A rise and fall of the signal. Each peak shows one kind of molecule leaving the column.
+- **Retention time.** The time from injection to the top of the peak. Under the same conditions, the same kind of molecule always has about the same retention time.
+- **Peak height and peak area.** A larger peak usually means more of that molecule.
+
+**From peak size to an amount.** The size of a peak is not yet an amount. Different molecules can give different signals for the same amount. So the laboratory measures **standards** with known amounts of each molecule and compares the peaks. This comparison is called **calibration**.
+
+## Is the peak what we think it is? Standards and blanks {#standards}
+
+![A made-up example of a standard, a sample and a blank, measured with the same method. Dashed lines connect peaks at the same retention time. The sample has peaks at the times of A and C in the standard, and one peak that matches nothing in the standard. The blank has a small peak at the time of A. Own drawing.](figures/lc_standard_sample_blank.svg){fig-alt="Three graphs on one time axis. Standard: peaks A, B and C. Sample: peaks at the times of A and C, marked with question marks, and an unknown peak near 7.6 minutes. Blank: one small peak at the time of A." width="100%"}
+
+Scientists measure three kinds of sample with the same method:
+
+- A **standard** contains known molecules. It shows at which time each molecule comes out, like an answer key.
+- The **sample** is the material being studied.
+- A **blank** goes through every step, but contains no sample. Any peak in the blank comes from the laboratory: the water, the chemicals or the equipment.
+
+In the example above, the sample has a peak at the time of molecule A. But the blank also shows a small A peak. So part of the A in the sample may come from the laboratory, and the A peak in the sample has to be compared with the blank. This is the reasoning used for glycine and valine in the [Bennu case](../cases/bennu-amino-acids/index.qmd).
+
+**A matching time is not proof.** Two different molecules can come out at the same time. So a peak at the right time *suggests* which molecule it is, but does not prove it. For this reason, the Bennu study did not rely on the time alone. It also compared the exact mass of each molecule, measured with a [mass spectrometer](mass-spectrometry.qmd), with the standard [@glavin2025, Extended Data fig. 2].
+
+## When two peaks overlap {#overlap}
+
+If two kinds of molecule come out at almost the same time, their peaks overlap. Then it is hard to say how much of each is there, or even that there are two.
+
+### Try it yourself: two molecules, close together
+
+::: {.whatif}
+*Teaching model with made-up numbers.*
+
+Two molecules, A and B, are present in equal amounts. Move the slider to change how far apart their retention times are. The thin dashed lines show each molecule on its own. The thick line is what the detector records: the sum of both.
+
+```{=html}
+<div class="whatif-widget" id="overlap-model">
+  <label for="gapIn" class="whatif-label">Distance between the two retention times: <strong><span id="gapOut">1.5</span> minutes</strong></label>
+  <input type="range" id="gapIn" min="0" max="2.5" step="0.1" value="1.5" aria-describedby="overlapResult">
+  <div class="whatif-result" id="overlapResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="peakCount">2</div>
+    <div class="whatif-caption">number of peaks the detector sees<br><span id="overlapMsg">Two clear peaks. Each can be measured.</span></div>
+  </div>
+  <svg id="overlapChart" viewBox="0 0 460 210" width="100%" style="max-width:460px" role="img" aria-label="Chromatogram of two molecules"></svg>
+</div>
+<script>
+(function () {
+  var SIG = 0.35, T0 = 2, T1 = 10, A = 5;
+  var LEFT = 30, RIGHT = 450, TOP = 14, BASE = 170, YMAX = 2.6;
+  var BLUE = "#257de0", ORANGE = "#e8601c", INK = "#191919", INK2 = "#666666";
+  function g(t, mu) { return Math.exp(-0.5 * Math.pow((t - mu) / SIG, 2)); }
+  function x(t) { return LEFT + (RIGHT - LEFT) * (t - T0) / (T1 - T0); }
+  function y(v) { return BASE - (BASE - TOP) * v / YMAX; }
+  function path(f, dash, color, w) {
+    var d = "";
+    for (var i = 0; i <= 320; i++) {
+      var t = T0 + (T1 - T0) * i / 320;
+      d += (i ? " L" : "M") + x(t).toFixed(1) + "," + y(f(t)).toFixed(1);
+    }
+    return '<path d="' + d + '" fill="none" stroke="' + color + '" stroke-width="' + w + '"' + (dash ? ' stroke-dasharray="5 4"' : '') + '/>';
+  }
+  function render(gap) {
+    var B = A + gap;
+    var sum = function (t) { return g(t, A) + g(t, B); };
+    var maxima = 0, prev = sum(T0), cur = sum(T0 + 0.005);
+    for (var t = T0 + 0.01; t <= T1; t += 0.005) {
+      var next = sum(t);
+      if (cur > prev && cur >= next && cur > 0.05) maxima++;
+      prev = cur; cur = next;
+    }
+    var msg = gap >= 1.4 ? "Two clear peaks. Each can be measured."
+      : maxima >= 2 ? "Two peaks, but they overlap. The amount of each is hard to measure."
+      : "It looks like one peak. The detector cannot tell A and B apart.";
+    document.getElementById("gapOut").textContent = gap.toFixed(1);
+    document.getElementById("gapIn").setAttribute("aria-valuetext", gap.toFixed(1) + " minutes");
+    document.getElementById("peakCount").textContent = maxima;
+    document.getElementById("overlapMsg").textContent = msg;
+    var svg = '<line x1="' + LEFT + '" x2="' + RIGHT + '" y1="' + BASE + '" y2="' + BASE + '" stroke="' + INK2 + '"/>';
+    for (var k = 2; k <= 10; k += 2) {
+      svg += '<text x="' + x(k) + '" y="' + (BASE + 18) + '" font-size="12" text-anchor="middle" fill="' + INK2 + '">' + k + '</text>';
+    }
+    svg += '<text x="' + RIGHT + '" y="' + (BASE + 36) + '" font-size="12" text-anchor="end" fill="' + INK2 + '">Time (minutes)</text>';
+    svg += path(function (t) { return g(t, A); }, true, BLUE, 1.6);
+    svg += path(function (t) { return g(t, B); }, true, ORANGE, 1.6);
+    svg += path(sum, false, INK, 2.4);
+    var leg = [[BLUE, "A alone", true], [ORANGE, "B alone", true], [INK, "What the detector records", false]];
+    leg.forEach(function (L, i) {
+      var ly = TOP + 4 + i * 18;
+      svg += '<line x1="' + LEFT + '" x2="' + (LEFT + 24) + '" y1="' + ly + '" y2="' + ly + '" stroke="' + L[0] + '" stroke-width="' + (L[2] ? 1.6 : 2.4) + '"' + (L[2] ? ' stroke-dasharray="5 4"' : '') + '/>';
+      svg += '<text x="' + (LEFT + 30) + '" y="' + (ly + 4) + '" font-size="12" fill="' + INK + '">' + L[1] + '</text>';
+    });
+    var chart = document.getElementById("overlapChart");
+    chart.innerHTML = svg;
+    chart.setAttribute("aria-label", "Chromatogram of two molecules " + gap.toFixed(1) + " minutes apart. The detector shows " + maxima + " peak" + (maxima === 1 ? "" : "s") + ".");
+  }
+  var s = document.getElementById("gapIn");
+  s.addEventListener("input", function () { render(parseFloat(s.value)); });
+  render(parseFloat(s.value));
+})();
+</script>
+```
+
+**What to notice:** when the two times come close, the two peaks merge into one. The detector then records only one peak, although two molecules are there.
+:::
+
+Overlapping peaks are one reason why a value can be missing from a table of results. The [molecular diversity](../cases/molecular-diversity/index.qmd) case lists this among the meanings of a zero in its combined table. A [mass spectrometer](mass-spectrometry.qmd#together) can sometimes still tell such molecules apart, if their masses differ. An overlapping signal is one of several ways in which the rest of a sample can change a result (see [matrix effects](../concepts/matrix-effects.qmd#four-ways)).
+
+## Making molecules visible: a label {#label}
+
+Many amino acids give only a weak signal in common detectors. So scientists often attach a small extra molecule to them, called a **label** (chemists call this step *derivatisation*). A common kind of label glows when light shines on it. This glow is called **fluorescence**, and a fluorescence detector measures it. The label also changes the mass of the molecule, so a mass spectrometer measures the mass of the labelled molecule.
+
+In the Bennu study, the amino acids were labelled with **OPA/NAC**. They were then measured by liquid chromatography with a fluorescence detector and a high-resolution mass spectrometer [@glavin2025, fig. 3 and Extended Data fig. 2].
+
+## Telling L from D {#l-and-d}
+
+Many amino acids exist in two forms that are mirror images of each other, like a left and a right hand. They are called the **L form** and the **D form**. Life on Earth uses almost only the L form to build proteins, so the ratio of L to D can be an important clue. The [Bennu case](../cases/bennu-amino-acids/index.qmd) uses this clue.
+
+But mirror-image molecules are hard to separate. In an ordinary column, the L and D forms travel at the same speed and come out together.
+
+![How a one-handed label helps to separate L and D forms. Top: the L and D forms of a molecule are mirror images. Middle: the same label, which is itself one-handed, is attached to both. The two labelled molecules are no longer mirror images. Bottom: they now travel at different speeds and give two peaks. Own drawing; the order of the D and L peaks is made up.](figures/lc_label_LD.svg){fig-alt="Drawing. Two simple molecules, each a grey centre with orange, blue and purple balls, mirror images of each other. Below, the same molecules each carry an identical green flag labelled label, pointing the same way. At the bottom, a small graph with two separate peaks marked D and L." width="100%"}
+
+There are two common solutions:
+
+- **A one-handed column.** The particles in the column are themselves one-handed, so they hold one form more strongly than the other.
+- **A one-handed label.** If the label is itself one-handed, the labelled L form and the labelled D form are no longer mirror images. They have slightly different shapes, so they travel at different speeds even in an ordinary column.
+
+The NAC part of the OPA/NAC label is a one-handed molecule, so the OPA/NAC label is of the second kind. Our reading is that this is how a chromatogram can show the D and L forms of the same amino acid as two separate peaks, as in Figure 3 of the Bennu paper ([open the paper](https://doi.org/10.1038/s41550-024-02472-9)).
+
+## A close relative: gas chromatography {#gc}
+
+**Gas chromatography (GC)** uses the same idea, with a gas instead of a liquid flowing through the column. The molecules must turn into a gas when they are heated. Amino acids do not do this easily, so they are first changed chemically into forms that do. Gas chromatography is often connected to a mass spectrometer (GC-MS).
+
+## What chromatography can tell you, and what it cannot {#limits}
+
+What it can tell you:
+
+- How many different kinds of molecule a mixture contains, if their peaks are well separated.
+- Which molecule a peak *probably* is, by comparison with a standard.
+- How much of each molecule there is, after calibration with standards.
+
+What it cannot tell you on its own:
+
+- The identity of a molecule for certain. A matching time is a clue, not a proof.
+- Whether a molecule came from the sample or from the laboratory. Only a [blank](#standards) can show what the laboratory adds.
+- Where a molecule came from, or whether life made it. These are different questions, and need other evidence, such as [isotopes](isotope-analysis.qmd#source).
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Chromatography | A method that separates a mixture, because different molecules travel at different speeds. |
+| Solvent | The liquid that carries the sample through the instrument. |
+| Column | The thin tube packed with tiny particles, in which the molecules separate. |
+| Detector | The part of the instrument that sees the molecules as they come out. |
+| Chromatogram | A graph of the detector signal against time. |
+| Peak | A rise and fall of the signal, caused by one kind of molecule. |
+| Retention time | The time a molecule takes to come out of the column. |
+| Calibration | Comparing the signal of a sample with the signals of known amounts. |
+| Standard | A sample of known molecules, used like an answer key. |
+| Blank | A sample without the real material, processed in the same way, to show what the laboratory adds. |
+| Label (derivatisation) | A small molecule attached to the molecules being studied, to make them easier to detect. |
+| Fluorescence | Light given off by a molecule after it takes in light. |
+| L and D forms | Two mirror-image forms of the same molecule, like left and right hands. |
+
+## Check the evidence
+
+The facts about the Bennu study come from Glavin et al. (2025). They are the same claims as in the [Bennu case](../cases/bennu-amino-acids/index.qmd), where they were checked against the published paper on 8 December 2026. The other explanations on this page are standard background in analytical chemistry.
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where |
+|---|---|---|---|
+| BEN-004 | Bennu amino acids identified by retention time and exact mass | Reported | Glavin et al. 2025, Extended Data Fig. 2 |
+| BEN-003 | Bennu amino acids labelled with OPA/NAC; measured by LC with fluorescence detection and high-resolution mass spectrometry | Reported | Glavin et al. 2025, Fig. 3; Extended Data Fig. 2 |
+| BEN-018 | D and L peaks of one amino acid appear separately in Fig. 3 of the Bennu paper | Read from figure | Glavin et al. 2025, Fig. 3d |
+| — | A one-handed label is why the D and L forms separate | Our reading | — |
+| — | How chromatography separates molecules; retention time; calibration; standards and blanks; overlapping peaks; labels; gas chromatography | Background | — |
+
+</details>
+
+**About the figures and the sources.** The drawings on this page are not copied from a paper. We drew them ourselves, and all the numbers in them are made up. Glavin et al. (2025) is published under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This page reports facts from that paper in our own words, with a citation each time, but it does not show any of its figures. Instead, it links to the paper. Our use of the paper does not mean that its authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

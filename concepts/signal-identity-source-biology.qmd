@@ -1,0 +1,128 @@
+---
+title: "Signal, identity, source, biology"
+subtitle: "How far does a measurement take us toward a claim about life?"
+---
+
+## The question
+
+Every case in the Casebook starts with a measurement: a peak in a chromatogram, a dip in a spectrum, a shape in a rock. Every case ends with the same question: does this tell us anything about life?
+
+Between the measurement and the answer there are four steps. This page explains them, and shows how far the evidence reaches in each case.
+
+## The four steps {#steps}
+
+![The four steps from a measurement to a claim about life. Each step asks a new question, and each has other explanations that must be tested before the next step can help. Own drawing.](figures/chain_steps.svg){fig-alt="Drawing of four coloured boxes joined by arrows: 1. Signal, is something really there? 2. Identity, what is it? 3. Source, where did it come from? 4. Biology, is life the best explanation? Below each box, a grey box lists other explanations: random noise and the background of the method; another molecule, gas or shape that gives the same signal; contamination from the lab or instrument, and chemistry or geology without life. Under Biology: life is preferred only after the other explanations have been tested." width="100%"}
+
+1. **Signal: is something really there?** The measurement must stand out clearly from random noise and from the background of the method. A [procedural blank](detection-limits-upper-limits-and-blanks.qmd#blanks) shows that background.
+2. **Identity: what is it?** A clear signal must then be identified: which molecule, which gas, which structure. One check alone can mislead, because another molecule or shape can give the same signal. For example, a peak at the right time in a chromatogram is a clue, not a proof (see [standards and blanks](../techniques/chromatography.qmd#standards)).
+3. **Source: where did it come from?** This step has two parts. Did it come from the sample, or from the laboratory or the instrument? And which process made it: living things, or chemistry or geology without life?
+4. **Biology: is life the best explanation?** Life is accepted only when the explanations without life have been tested and found weaker. One published framework, the Ladder of Life Detection, treats life as the explanation of last resort [@neveu2018, abstract].
+
+Each step rests on the one before it. A firm answer at a later step cannot make up for an open question at an earlier one.
+
+See [what life needs and what life leaves behind](what-life-needs-and-leaves-behind.qmd#teaches) for the next checks after finding a nutrient, a gas or a pattern in a mixture.
+
+At each step, something else can pass for the answer, and a test can also miss what is there. See [Look-alikes and misses](look-alikes-and-misses.qmd).
+
+The six questions on every case page follow these steps:
+
+| Step | Questions on each case page |
+|---|---|
+| Before the steps | 1. What was measured? |
+| Signal | 2. Is the signal real? |
+| Identity | 3. What is it? |
+| Source | 4. Is it from the sample? 5. What process made it? |
+| Biology | 6. What does it say about life? |
+
+## How far each case reaches {#cases}
+
+![Where four earlier cases stand on the four steps, in our reading of the case pages. The key is below the table. Own drawing.](figures/chain_cases.svg){fig-alt="Table drawing with four rows and four columns. Bennu, amino acids: signal answered (clear peaks), identity answered (time and mass), source open (extra L-valine: lab or Bennu?), biology: evidence points away from life. Mars methane, rover: signal open (lines disagree), identity waits for the signal, source open (instrument leak?), biology not tested. Isua, pointed shapes: signal answered (a shape on the surface), identity open (cone or ridge?), source depends on identity, biology not reached. Molecular diversity, amino acids: signal answered (a real difference), identity not used (a pattern), source open (samples or the way they were measured?), biology not on its own." width="100%"}
+
+### Bennu: past identity, held at source {#bennu}
+
+In samples from the asteroid Bennu, the amino acid glycine gives a clear peak, much larger than the peak in the blank [@glavin2025, fig. 3a]. Its identity was checked twice: by the time it took to leave the column, and by its exact mass [@glavin2025, Extended Data fig. 2]. So the first two steps are answered.
+
+At the source step, the evidence points away from life. The amino acids that life does not use came in equal amounts of their L and D forms. This is not the pattern that life on Earth produces [@glavin2025, Results].
+
+One signal looked more like life: extra L-valine. But the blank also contained L-valine, so it is not yet known whether the extra L-valine came from Bennu or from the laboratory [@glavin2025, Results and fig. 3d]. This signal is held at the source step. The authors state that isotope measurements of valine are needed to find out where it came from [@glavin2025, Results]. See the [Bennu case](../cases/bennu-amino-acids/index.qmd), and [Isotope analysis](../techniques/isotope-analysis.qmd#valine) for how such a test works.
+
+### Methane on Mars: the first step is still open {#mars-methane}
+
+The orbiter found no methane above its limits [@montmessin2021, Abstract]. A non-detection sits before the first step. It does not give a signal, but it sets an [upper limit](detection-limits-upper-limits-and-blanks.qmd#mars-upper-limits) on how much methane could be in the air the orbiter looked through.
+
+The rover reports a signal, but two questions are open. First, the three methane lines that the rover measures disagree, which may mean that the uncertainties are larger than reported [@viscardy2025, Sections 4 and 5]. That is a question about the signal. Second, the methane might come from Earth methane inside the instrument, through a small leak [@viscardy2025, Sections 2, 3.3 and 6]. That is a question about the source: is it from the sample? The rover team reports no evidence of an important leak [@webster2021, Section 2.3].
+
+Even if both questions are settled, living things and reactions between rock and water can both make methane [@montmessin2021, Section 1]. So the process that made it would still be open. See the [Mars methane case](../cases/mars-methane/index.qmd).
+
+### Isua: the question is identity {#isua}
+
+At Isua in Greenland, small pointed shapes are visible on the rock surface [@westall2025; @bell2026, sec. 3.2]. Both teams agree that the rock was later strongly stretched [@nutman2019; @zawaski2020; @vankranendonk2025]. So there is a signal: a real shape.
+
+The two teams disagree at the identity step: what is the shape in three dimensions? The second team describes long ridges that run in the same direction as the folds in the rock [@zawaski2020]. The first team describes cones, with the sediment layers above lapping onto their sides in all directions [@vankranendonk2025]. An independent review states that the later observations do not rule out a biological origin, but cast substantial doubt on it [@bell2026, sec. 3.2].
+
+Our reading is that for a structure, the identity step carries extra weight. Calling the shape a stromatolite already says that microbes helped to build it. That is why the debate centres on the shape itself. See the [Isua case](../cases/isua-stromatolites/index.qmd).
+
+### Molecular diversity: a pattern instead of one molecule {#molecular-diversity}
+
+This study takes a different route through the steps. It does not identify one molecule and trace where it came from. Instead, it asks whether the pattern of many molecules in a sample can point to life [@yoffe2026, abstract]. So the identity of single molecules is not used.
+
+For amino acids, our own tests on the study's open data found a real difference between samples made by life and samples made without it, clearly above chance [@yoffe2026data]. But part of its size comes from how the original laboratories measured: which amino acids they looked for, and how small an amount they reported (see [what changes when we count fewer compounds](detection-limits-upper-limits-and-blanks.qmd#diversity-cutoffs)). That is a source question about the data: does the pattern come from the samples, or from the way they were measured? For fatty acids, the two groups were measured on different chain lengths, so the data cannot separate origin from chain length. On its own, the pattern does not reach the biology step. See the [molecular-diversity case](../cases/molecular-diversity/index.qmd).
+
+### Enceladus: from ice-grain signals to ocean chemistry {#enceladus-phosphate}
+
+Cassini recorded three extra peaks in nine ice grains. The pattern matched a mixture of sodium phosphates in the laboratory. The ocean estimate assumed that the salt-rich grains as a group represented the water feeding the plume [@postberg2023phosphate, Results and Figs. 1–2].
+
+Our reading is that the measurements support identification of phosphate and an estimate of its availability in the plume source water. The biology question remains open. See the [Enceladus phosphate case](../cases/enceladus-phosphate/index.qmd#ocean-estimate) [@postberg2023phosphate, Abstract and Discussion].
+
+### Earth as an exoplanet: from an ultraviolet dip to ozone {#earth-as-an-exoplanet}
+
+LCROSS measured reflected light from part of Earth’s visible disk. The authors report that the spectra show absorption by ozone, and that a model of Earth matched the measurements within the uncertainty of the calibration. They also warn that a detection of this ozone band could be a false positive [@robinson2014lcross, Abstract].
+
+Our reading is that the Earth observation supports the identity of the gas. Earth works like an answer key, because we know that it has life. Even so, the authors conclude that this band alone would not show life on another planet [@robinson2014lcross, Conclusions]. On an unfamiliar planet, its source would still need testing. Models show that ozone could be detectable on some lifeless planets [@domagalgoldman2014ozone, Abstract]. See the [Earth ozone case](../cases/earth-as-an-exoplanet/index.qmd#biology).
+
+### K2-18 b: the signal is still open {#k2-18b-dms}
+
+In 2025, one team reported DMS or DMDS in the air of the planet K2-18 b, at about 3σ [@madhusudhan2025, Sec. 3.2]. Other teams analysed the same telescope data. They found that the answer changes with the way the data are handled, and that several other molecules fit the data as well or better [@luque2025, Abstract; @stevenson2025, Sec. 3.2; @welbanks2025, Methods].
+
+Our reading is that this case is still at the first two steps: is the signal real, and which gas made it? The source question comes after these. Even then, the authors of the 2025 study note that both gases have been made without life in laboratory experiments [@madhusudhan2025, Sec. 4.2]. See the [K2-18 b case](../cases/k2-18b-dms/index.qmd#biology).
+
+### Venus: three steps disputed at once {#venus-phosphine}
+
+At Venus, one faint radio line is disputed at three steps at the same time.
+
+- **Signal.** Whether the line stands out from the noise depends on how the smooth level under the line is drawn. Two teams re-analysed the radio data and found no statistically significant line [@snellen2020; @thompson2021venus]. The team that reported phosphine replies that, when the smooth level is drawn in another way, a line of the size it reported would stand out clearly [@greaves2020addendum, Abstract and Fourier section].
+- **Identity.** A line of sulfur dioxide lies very close to the phosphine line. Lincowski and colleagues find that sulfur dioxide alone can explain the line [@lincowski2021, Sec. 3.1]. The team that reported phosphine finds that sulfur dioxide can make only a small part of it [@greaves2022, Abstract].
+- **Source.** Bains and colleagues, from the team that reported phosphine, found no known process without life that could make enough phosphine on Venus [@bains2021, Abstract]. Their study assumes that the detection is valid [@bains2021, Introduction and Sec. 2]. Truong and Lunine propose a route through volcanoes [@truong2021, Abstract]. Bains and colleagues answer that volcanoes could supply the phosphine only under conditions that are unexpected, though not physically impossible, and that can all be tested by observation [@bains2022, Sec. 4].
+
+A member of the team that reported phosphine writes that the discovery papers never claimed evidence for life, only for phosphine [@clements2026, Abstract]. Our reading is that the biology step is not reached: each of the three steps before it is still open. See the [Venus phosphine case](../cases/venus-phosphine/index.qmd#biology).
+
+## What this teaches {#teaches}
+
+- A firm answer at one step does not carry over to the next. A clear peak is not yet an identity. A known molecule is not yet a known source.
+- Stopping at an early step is not a negative result. It shows where the next measurement is needed.
+- When a possible sign of life is rejected, ask at which step. Removing one piece of evidence is not the same as showing that there was no life.
+
+Before using a result to make a claim about life, ask:
+
+1. Is the signal clearly above the noise and the blank?
+2. How was it identified, and could something else give the same signal?
+3. Could it come from the laboratory, the instrument or the surroundings? Which processes, with and without life, could make it?
+4. Have the explanations without life been tested, or only the one with life?
+
+## Check the evidence
+
+- **The four steps** are the Casebook's way of reading a measurement. The second drawing shows our reading of four earlier cases. The sections above also cover Enceladus, ozone on Earth, K2-18 b and Venus. Each fact here repeats a claim from those pages, with the same citation, and each case page lists its claims with their sources.
+- **Bennu and Mars.** Glavin et al. (2025), Webster et al. (2021) and Montmessin et al. (2021) are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Viscardy et al. (2025) uses [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), which allows reuse for non-commercial purposes only [@glavin2025; @webster2021; @montmessin2021; @viscardy2025].
+- **Isua.** Westall (2025) is published under CC BY 4.0, and Bell and Fournier (2026) under CC BY-NC 4.0. The other Isua papers are subscription papers. We use only their public abstracts, in our own words and without their numbers [@westall2025; @bell2026; @nutman2019; @zawaski2020; @vankranendonk2025].
+- **Molecular diversity.** The study's aim is taken from its published abstract. The results are from our own re-analysis of the study's released data, which carry CC BY 4.0 [@yoffe2026, abstract; @yoffe2026data].
+- **Enceladus.** Postberg et al. (2023) is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [@postberg2023phosphate].
+- **Ozone on Earth.** The two journal papers are all rights reserved. We use only their abstracts and conclusions, in our own words and without their numbers, and link readers to the papers [@robinson2014lcross; @domagalgoldman2014ozone].
+- **K2-18 b.** The papers used here are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The study by Welbanks et al. is used in its arXiv version 3, which carries the same licence [@madhusudhan2025; @luque2025; @stevenson2025; @welbanks2025].
+- **Venus.** The papers by Greaves and colleagues and by Bains and colleagues are used in their arXiv versions, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); Lincowski et al. (2021) is published under CC BY 4.0, and the arXiv version of Clements under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Snellen et al. (2020) and Thompson (2021) have no open licence, and Truong and Lunine (2021) allows no adapted versions ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)), so we give only their conclusions or main points, in our own words and without numbers [@greaves2020addendum; @greaves2022; @bains2021; @bains2022; @lincowski2021; @clements2026; @snellen2020; @thompson2021venus; @truong2021].
+- **Ladder of Life Detection.** Neveu et al. (2018) is open access under CC BY-NC 4.0. We use only the point stated in its abstract [@neveu2018, abstract].
+- **Drawings.** Both drawings are our own. They show no figure or data from any paper. Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

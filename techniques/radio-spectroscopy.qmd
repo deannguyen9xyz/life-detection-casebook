@@ -1,0 +1,258 @@
+---
+title: "Radio spectroscopy"
+subtitle: "How one dish, or many dishes together, measure a faint line"
+resources:
+  - radio-spectroscopy-claims.csv
+---
+
+## In one sentence {#summary}
+
+In **radio spectroscopy**, a radio telescope measures sky brightness at thousands of close frequencies, and each gas shows up as a narrow dip or peak at its own frequencies.
+
+Used in the Casebook: [Venus phosphine](../cases/venus-phosphine/index.qmd). It uses the same idea as [laser absorption spectroscopy](laser-absorption-spectroscopy.qmd#idea), at much lower frequencies.
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## The idea: molecules that turn {#idea}
+
+Molecules turn, like tiny spinning tops. A molecule can turn only at certain fixed rates. When it changes from one rate to the next, it takes in or gives out a radio wave of one exact **frequency**. So each kind of molecule has its own set of frequencies, like a [barcode](laser-absorption-spectroscopy.qmd#idea).
+
+For phosphine (PH₃), a gas made of phosphorus and hydrogen, one of these lines is at 266.9445 GHz, which is a wavelength of about 1.123 mm [@greaves2020arxiv, Results]. One GHz (gigahertz) is a thousand million waves per second.
+
+A planet such as Venus gives out a weak, warm radio glow of its own. Gas higher up in its air can take out a little of that glow at the gas's own frequency. The telescope then sees a narrow dip in the glow. The size of the dip is measured as a fraction of the glow around it, which is called the **line-to-continuum ratio**.
+
+## Frequency as speed: the km/s axis {#velocity}
+
+When gas moves towards us, its line moves to a slightly higher frequency. When it moves away, the line moves to a slightly lower one. This is the same effect that makes the sound of a passing car change.
+
+Because of this, radio astronomers often draw a spectrum against **speed**, in kilometres per second (km/s), instead of against frequency. Zero is the line's own frequency. A line from another molecule that lies very close appears a few km/s to one side. For example, the nearest line of sulfur dioxide (SO₂) lies at +1.3 km/s from the phosphine line [@greaves2020arxiv, Results]. Two lines this close are hard to tell apart (see [look-alikes at the identity step](../concepts/look-alikes-and-misses.qmd#identity)).
+
+## One big dish {#single-dish}
+
+A radio telescope with one large dish is called a **single dish**. The dish collects radio waves and sends them, through a second mirror, to a **receiver**. The receiver mixes the faint signal with a steady signal made in the telescope. This brings it down to a lower frequency that electronics can handle [@tms2017, Sec. 7.1]. Then a **spectrometer** splits the signal into thousands of narrow **channels**, one for each small range of frequency.
+
+![One dish records a spectrum. Radio waves from Venus fall on the dish, go via the second mirror to the receiver, and the spectrometer splits them into many narrow channels. A gas in the planet's air takes out one frequency, which shows as a dip. Own drawing; simplified; made-up numbers; not to scale.](figures/rad_single_dish.svg){fig-alt="Drawing of Venus at the top left, with a wavy arrow down to a radio dish. Labels name the second mirror above the dish and the receiver below it. A line leads from the receiver to a box labelled spectrometer, which splits the signal into thousands of narrow channels. An arrow leads to a graph of brightness against speed from minus 40 to plus 40 km/s: a flat blue line, labelled glow of the planet, with one narrow dip at 0, labelled the gas takes out one frequency." width="100%"}
+
+The drawing is simplified. A real radio telescope has more mirrors in the path of the radio waves. The dip is also drawn much deeper than a real one, so that it can be seen.
+
+**An example: JCMT.** The James Clerk Maxwell Telescope (JCMT) is a dish 15 metres across on Mauna Kea, in Hawaii. For the Venus observations of June 2017, its spectrometer had 8192 channels across a range of 250 MHz [@greaves2020arxiv, Supplementary Information]. One MHz (megahertz) is a thousandth of a GHz.
+
+A single dish sees the sky through a **beam**, a small patch of sky that it measures at once. The JCMT beam was about 19 arcseconds wide, a little smaller than Venus, which then looked 22 arcseconds across [@greaves2020arxiv, Supplementary Information]. An arcsecond is a very small angle: one 3600th of a degree.
+
+## The baseline under a line {#baseline}
+
+The receiver does not record a flat glow. Slow waves, called **ripples**, run across the spectrum, and they are made by the telescope itself. A weak line can hide among them. In the JCMT data of Venus, the team that reported phosphine traced the ripples to reflections of the planet's bright signal inside the telescope, which arrive a little late [@greaves2020arxiv, Methods].
+
+To see the line, scientists model the ripples with a smooth curve and subtract it. The smooth level under the line is called the **baseline**. The curve is often a **polynomial**, a smooth curve whose order sets how much it can bend: a higher order lets it bend more. The place where the line should be is left out of the fit, so that the curve does not follow the line itself [@greaves2020arxiv, Methods].
+
+![Removing the baseline. (a) The recorded spectrum has slow ripples that hide a weak dip. (b) A smooth curve is fitted to the ripples, leaving out the place where the line should be. (c) After the curve is subtracted, the dip remains. Own drawing; made-up numbers.](figures/rad_baseline.svg){fig-alt="Three graphs side by side, each of brightness against speed from minus 40 to plus 40 km/s. (a) What is recorded: a grey wavy line with slow ripples; a note says a weak dip is hidden here. (b) Fit a smooth curve: the same grey line with an orange dashed smooth curve following the ripples; a dashed box around 0 is labelled left out. (c) After subtracting it: a nearly flat blue line with a small dip at 0, labelled a line, if the curve was right. Text below: how many bends the smooth curve may have is a choice, and it can change the result." width="100%"}
+
+How many bends the curve may have is a choice, and it matters when the line is weak. The team that reported phosphine writes that a curve with more bends than the ripples have peaks and troughs can create false lines. A curve with too few bends leaves large leftovers, which make a real line look weaker [@greaves2020addendum, Supplementary Information, point 1].
+
+In the Venus debate, the teams disagree about how this was done:
+
+- Snellen and colleagues re-analysed the ALMA data. They report that the high-order polynomial used could produce false features, and that the same method could make other strong lines appear near the phosphine frequency. They find no statistical evidence for phosphine in these data [@snellen2020].
+- Thompson re-analysed the JCMT data with several fitting methods. He reports no statistically significant line, and that the polynomial fitting produced false detections [@thompson2021venus].
+- The team that reported phosphine replies by modelling the ripples in another way, as a sum of regular waves (a Fourier method). It finds that a line of the size it reported would stand out clearly from them [@greaves2020addendum, Abstract and Fourier section].
+
+Which way of drawing the baseline is best for these data is still argued. The [Venus case page](../cases/venus-phosphine/index.qmd#baseline) sets out each side.
+
+You can try this yourself in the model ["Draw the baseline"](../cases/venus-phosphine/index.qmd#draw-baseline) on the Venus case page.
+
+### Two meanings of "baseline" {#two-baselines}
+
+Radio astronomers use the word "baseline" for two different things. On this page and on the Venus case page, it means only the smooth level under a spectrum line. The distance between two dishes, which papers also call a baseline, is called the **antenna spacing** here.
+
+![The two meanings of "baseline". Own drawing.](figures/rad_two_baselines.svg){fig-alt="Two panels. Left, titled between two dishes: two radio dishes with a double arrow between them, labelled antenna spacing, papers also call it a baseline. Right, titled under a spectrum line: a blue wavy spectrum with one narrow dip, and an orange dashed smooth curve under the dip, labelled spectral baseline, the smooth level under the line. A note says that on this page, baseline means this one." width="100%"}
+
+## Many dishes as one telescope: the interferometer {#interferometer}
+
+An **interferometer** is a group of dishes that work together as one telescope. The signals from every pair of dishes are combined. The distance between the two dishes of a pair, measured in wavelengths, sets the size of the detail that the pair measures [@tms2017, Sec. 2.3]:
+
+- dishes **far apart** measure **fine detail**;
+- dishes **close together** measure **broad, smooth structure**.
+
+A computer joins the measurements of all the pairs into a picture of the sky, with a spectrum at every point.
+
+**An example: ALMA.** The Atacama Large Millimeter/submillimeter Array (ALMA) is in Chile, 5000 metres above sea level. It was opened in 2013. Its full array has 66 dishes: 54 of 12 metres and 12 of 7 metres. The dishes can be moved, and the largest distance between them can be set from 150 metres to 16 kilometres [@eso1312]. For the Venus observations of March 2019, 44 dishes of 12 metres were used, and pairs less than 33 metres apart were left out of the analysis [@greaves2020arxiv, Supplementary Information].
+
+## What an interferometer misses {#missing}
+
+Every layout of dishes has a largest size that it can recover. Anything broader and smooth is measured only weakly, or lost.
+
+![Left: in an array, each pair of dishes sees a different size of structure. Dishes close together see broad, smooth structure; dishes far apart see fine detail. Right: every layout has a largest size it can recover. A planet larger than that loses part of a smooth signal spread over it. Own drawing; not to scale.](figures/rad_spacing.svg){fig-alt="Left: eleven small circles for dishes seen from above. A short solid blue line joins two dishes close together, labelled close pair: sees broad, smooth structure. A long dashed orange line joins two dishes far apart, labelled far pair: sees fine detail. Right: a large yellow disc for a planet, with a smaller dashed circle inside it labelled largest size this layout can recover. A label on the planet's edge says the planet is larger: part of a smooth signal spread over it is lost." width="100%"}
+
+For the ALMA data of March 2019, with the shortest antenna spacings left out, Akins and colleagues estimate this size at about 7.1 arcseconds. Venus was 15.36 arcseconds across [@akins2021, Sec. 2.2]. So part of a line spread smoothly over the whole planet could be lost. This loss is called **dilution**. Akins and colleagues estimate that lines from a gas spread widely over the planet lose most of their signal in these data [@akins2021, Sec. 3.2]. The team that reported phosphine also notes that only part of the planet's glow is measured by the longer spacings it used [@greaves2021reply, Abundances].
+
+**Our reading.** Both sides agree that some signal is lost in this way. They disagree about what the loss means. The team that reported phosphine finds little SO₂ in the ALMA data [@greaves2021reply, Supplementary material S2–S3]. Akins and colleagues argue that, because of dilution, the absence of an SO₂ line in these data does not show that SO₂ was low [@akins2021, Sec. 4]. The [Venus case page](../cases/venus-phosphine/index.qmd#identity) compares their estimates.
+
+### Try it yourself: what does a pair of dishes see?
+
+::: {.whatif}
+*Teaching model with made-up numbers. The physics is simplified.*
+
+Choose the distance between two dishes and the size of a smooth, round glow in the sky, such as a planet. The model shows how much of the glow's signal this one pair of dishes records.
+
+```{=html}
+<div class="whatif-widget" id="pair-model">
+  <label for="spIn" class="whatif-label">Distance between the two dishes (made-up units): <strong><span id="spOut">2</span></strong></label>
+  <input type="range" id="spIn" min="1" max="20" step="1" value="2">
+  <label for="szIn" class="whatif-label">Size of the glow in the sky (made-up units): <strong><span id="szOut">3</span></strong></label>
+  <input type="range" id="szIn" min="1" max="10" step="1" value="3">
+  <div class="whatif-result" id="pairResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="shareOut">48%</div>
+    <div class="whatif-caption">of the glow's signal is recorded by this pair<br><span id="pairMsg"></span></div>
+  </div>
+  <svg id="pairChart" viewBox="0 0 460 240" width="100%" style="max-width:460px" role="img" aria-label="Share of the signal recorded against the distance between the dishes"></svg>
+</div>
+<script>
+(function () {
+  // Teaching model, made-up numbers. An evenly bright round glow seen by one pair of dishes.
+  // Share recorded = |2 J1(x) / x|, with x = K * size * spacing (standard result for a uniform disc;
+  // the size of each dish is ignored). J1 is computed from its integral form.
+  var K = 0.12, LEFT = 56, RIGHT = 450, TOP = 14, BASE = 180, SMAX = 20;
+  var BLUE = "#257de0", ORANGE = "#e8601c", ORANGE_TEXT = "#c1480a", INK = "#191919", INK2 = "#666666", GRID = "#e5e5e5";
+  function j1(x) {
+    var n = 200, s = 0;
+    for (var i = 0; i <= n; i++) {
+      var t = Math.PI * i / n, w = (i === 0 || i === n) ? 0.5 : 1;
+      s += w * Math.cos(t - x * Math.sin(t));
+    }
+    return s / n;
+  }
+  function share(size, sp) {
+    var x = K * Math.PI * size * sp;
+    return x < 1e-9 ? 1 : Math.abs(2 * j1(x) / x);
+  }
+  function render() {
+    var sp = parseInt(document.getElementById("spIn").value, 10);
+    var sz = parseInt(document.getElementById("szIn").value, 10);
+    var f = share(sz, sp), pct = Math.round(f * 100);
+    document.getElementById("spOut").textContent = sp;
+    document.getElementById("szOut").textContent = sz;
+    document.getElementById("spIn").setAttribute("aria-valuetext", sp + " units apart");
+    document.getElementById("szIn").setAttribute("aria-valuetext", "size " + sz);
+    document.getElementById("shareOut").textContent = pct + "%";
+    var msg = f >= 0.8 ? "Nearly all: this pair sees the glow well."
+      : f >= 0.2 ? "Part of it: the glow is getting too broad for this pair."
+      : "Almost nothing: this pair cannot see something this broad.";
+    document.getElementById("pairMsg").textContent = msg;
+    function X(s) { return LEFT + (s - 0) / SMAX * (RIGHT - LEFT); }
+    function Y(v) { return BASE - v * (BASE - TOP); }
+    var svg = "";
+    svg += '<line x1="' + LEFT + '" x2="' + RIGHT + '" y1="' + BASE + '" y2="' + BASE + '" stroke="' + INK2 + '"/>';
+    svg += '<line x1="' + LEFT + '" x2="' + LEFT + '" y1="' + TOP + '" y2="' + BASE + '" stroke="' + INK2 + '"/>';
+    [0, 0.5, 1].forEach(function (v) {
+      svg += '<line x1="' + LEFT + '" x2="' + RIGHT + '" y1="' + Y(v) + '" y2="' + Y(v) + '" stroke="' + GRID + '"/>';
+      svg += '<text x="' + (LEFT - 6) + '" y="' + (Y(v) + 4) + '" font-size="11" text-anchor="end" fill="' + INK2 + '">' + Math.round(v * 100) + '%</text>';
+    });
+    [0, 5, 10, 15, 20].forEach(function (t) {
+      svg += '<text x="' + X(t) + '" y="' + (BASE + 14) + '" font-size="11" text-anchor="middle" fill="' + INK2 + '">' + t + '</text>';
+    });
+    var d = "";
+    for (var i = 0; i <= 200; i++) {
+      var s = SMAX * i / 200;
+      d += (i ? " L" : "M") + X(s).toFixed(1) + "," + Y(share(sz, s)).toFixed(1);
+    }
+    svg += '<path d="' + d + '" fill="none" stroke="' + BLUE + '" stroke-width="2.2"/>';
+    svg += '<circle cx="' + X(sp).toFixed(1) + '" cy="' + Y(f).toFixed(1) + '" r="6" fill="' + ORANGE + '" stroke="#ffffff" stroke-width="1.5"/>';
+    svg += '<text x="' + ((LEFT + RIGHT) / 2) + '" y="' + (BASE + 30) + '" font-size="12" text-anchor="middle" fill="' + INK2 + '">Distance between the two dishes (made-up units)</text>';
+    svg += '<text x="14" y="' + ((TOP + BASE) / 2) + '" font-size="12" text-anchor="middle" fill="' + INK2 + '" transform="rotate(-90 14 ' + ((TOP + BASE) / 2) + ')">Share recorded</text>';
+    svg += '<line x1="' + (LEFT + 8) + '" x2="' + (LEFT + 30) + '" y1="' + (BASE + 48) + '" y2="' + (BASE + 48) + '" stroke="' + BLUE + '" stroke-width="2.2"/>';
+    svg += '<text x="' + (LEFT + 36) + '" y="' + (BASE + 52) + '" font-size="12" fill="' + INK + '">all distances, for this glow</text>';
+    svg += '<circle cx="' + (LEFT + 230) + '" cy="' + (BASE + 48) + '" r="5" fill="' + ORANGE + '"/>';
+    svg += '<text x="' + (LEFT + 240) + '" y="' + (BASE + 52) + '" font-size="12" fill="' + ORANGE_TEXT + '">your pair of dishes</text>';
+    var chart = document.getElementById("pairChart");
+    chart.innerHTML = svg;
+    chart.setAttribute("aria-label", "Made-up graph of the share recorded against the distance between the dishes, for a glow of size " + sz + ". The share falls from 100% as the dishes move apart. Your pair, at distance " + sp + ", records " + pct + "%.");
+  }
+  ["spIn", "szIn"].forEach(function (id) { document.getElementById(id).addEventListener("input", render); });
+  render();
+})();
+</script>
+```
+
+**What to notice:** a broad glow is seen well only by dishes close together. Move the dishes apart, or make the glow larger, and the recorded share falls towards zero, with only small bumps after that. An interferometer without its closest pairs therefore misses broad, smooth structure, however good its dishes are.
+:::
+
+## Calibration: separating the telescope from the sky {#calibration}
+
+Every receiver changes the signal a little, and by a different amount at each frequency. **Calibration** measures this so that it can be removed.
+
+- A **single dish** usually compares the sky with reference sources of known temperature inside the telescope, called calibration loads. How this step should be handled was itself argued about in the Venus debate (see the [Venus case](../cases/venus-phosphine/index.qmd#heights)).
+- An **interferometer** observes a source whose signal is known, and uses it to measure its own response [@tms2017, Sec. 7.3.3]. For the Venus observations of 2019, this source was Callisto, a moon of Jupiter [@greaves2020arxiv, Supplementary Information].
+
+A calibration error can make a line or remove one. After an error was found in the first processing of the ALMA Venus data, the data were processed again. This corrected the brightness scale, the model of Callisto and the calibration across frequencies [@greaves2020reply, Sec. 2].
+
+## What radio spectroscopy can tell you, and what it cannot {#limits}
+
+What it can tell you:
+
+- Which molecules are present, from the exact frequencies of their lines.
+- How fast the gas moves towards us or away from us, from small shifts of the lines.
+- With a model of the atmosphere, roughly how much of each gas there is, and at what height.
+
+What it cannot tell you on its own:
+
+- **Which molecule made a line, when two lines lie very close.** Villanueva and colleagues write that the phosphine and SO₂ lines lie too close to be separated with the spectral detail of either telescope [@villanueva2021, abstract of the arXiv version]. The team that reported phosphine argues that SO₂ can explain only a small part of the line [@greaves2022, Abstract]. Both arguments are on the [Venus case page](../cases/venus-phosphine/index.qmd#identity).
+- **A weak line, separated cleanly from leftover ripple.** The result can depend on how the baseline is drawn.
+- **Broad, smooth structure, with an interferometer alone.** Part of it is lost.
+- **A height or an amount without a model.** Both come from a model of the air, and depend on what the model assumes. For example, the team that reported phosphine calculates where the background glow forms, near the cloud decks, and places the gas at or above it [@greaves2020arxiv, Results]. Lincowski and colleagues calculate that the narrow centre of the same JCMT line forms well above the cloud tops [@lincowski2021, Sec. 3.2].
+- **Whether life made a gas.** That needs other evidence (see the [four steps from a measurement to a claim about life](../concepts/signal-identity-source-biology.qmd)).
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Frequency | How many waves pass each second. Radio lines are given in GHz. |
+| GHz, MHz | Gigahertz and megahertz. 1 GHz is a thousand million waves per second; 1 MHz is a thousandth of a GHz. |
+| Spectrum line | A narrow dip or peak at the frequency of one molecule. |
+| Continuum | The smooth glow around a line, here the radio glow of the planet. |
+| Line-to-continuum ratio | The size of a line, as a fraction of the glow around it. |
+| km/s axis | A way to draw a spectrum against speed instead of frequency. Zero is the line's own frequency. |
+| Receiver | The part that picks up the radio signal and brings it down to a lower frequency. |
+| Spectrometer, channel | The spectrometer splits the signal into many narrow ranges of frequency, called channels. |
+| Beam | The small patch of sky that a dish measures at once. |
+| Arcsecond | A very small angle: one 3600th of a degree. |
+| Baseline | Here: the smooth level under a spectrum line, which is modelled and subtracted. |
+| Ripple | A slow wave across a spectrum, made by the telescope itself. |
+| Polynomial | A smooth curve fitted to the data. A higher order lets the curve bend more. |
+| Interferometer | A group of dishes that work together as one telescope. |
+| Antenna spacing | The distance between two dishes of an interferometer. Papers also call it a baseline. |
+| Dilution | The loss of a broad, smooth signal by an interferometer. |
+| Calibration | Measuring how the telescope changes the signal, so that the change can be removed. |
+
+## Check the evidence
+
+The facts about the Venus observations come from the published papers of the team that reported phosphine and of other teams. Most of them are also in the claim table of the Venus case. All were checked against the papers in December 2026. The general physics comes from a textbook of radio interferometry, and the facts about ALMA from an ESO press release. The teaching model is our own arithmetic. The other explanations are standard background in physics and astronomy. The table below lists each claim and where to find it. [Download the full claim table (CSV)](radio-spectroscopy-claims.csv).
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where |
+|---|---|---|---|
+| RAD-001 | Molecules take in or give out radio waves at exact frequencies; the PH₃ line is at 266.9445 GHz (about 1.123 mm) | Reported + background | Greaves et al. 2020, arXiv v1, Results |
+| RAD-002 | A shift in frequency means motion towards or away from us; the nearest SO₂ line lies at +1.3 km/s from the PH₃ line | Background + reported | Greaves et al. 2020, arXiv v1, Results |
+| RAD-003 | JCMT: 15 m dish on Mauna Kea; 8192 channels across 250 MHz; beam about 19 arcseconds; Venus 22 arcseconds in June 2017 | Reported | Greaves et al. 2020, arXiv v1, Supplementary Information |
+| RAD-004 | Receivers mix the signal down to a lower, intermediate frequency | Background | Thompson, Moran & Swenson 2017, Sec. 7.1 |
+| RAD-005 | Ripples are made by the telescope; in the JCMT Venus data, the reporting team traced them to delayed reflections of the planet's bright signal | Background + authors' statement | Greaves et al. 2020, arXiv v1, Methods |
+| RAD-006 | Ripples are modelled with polynomials and subtracted, with the line region left out | Reported | Greaves et al. 2020, arXiv v1, Methods |
+| RAD-007 | Too many bends can create false lines and too few can weaken a real one (reporting team); polynomial fitting produced false features and no statistical evidence for phosphine (Snellen et al., ALMA) and false detections with no statistically significant line (Thompson, JCMT); a line of the reported size would stand out against a Fourier baseline (reporting team) | Authors' statements | Greaves et al., Addendum, arXiv, Supplementary Information point 1 and Fourier section; Snellen et al. 2020, Abstract; Thompson 2021, Abstract |
+| RAD-008 | ALMA, opened in 2013: a full array of 66 dishes (54 of 12 m and 12 of 7 m), 5000 m above sea level, largest distance between dishes from 150 m to 16 km | Background | ESO press release eso1312 (2013) |
+| RAD-009 | Venus, March 2019: 44 dishes of 12 m; pairs less than 33 m apart left out | Reported | Greaves et al. 2020, arXiv v1, Supplementary Information |
+| RAD-010 | The distance between two dishes, in wavelengths, sets the size of detail measured | Background | Thompson, Moran & Swenson 2017, Sec. 2.3 |
+| RAD-011 | Largest recoverable size about 7.1 arcseconds without the shortest spacings (the authors' estimate); Venus 15.36 arcseconds | Reported | Akins et al. 2021, arXiv, Sec. 2.2 |
+| RAD-012 | Lines from a widely spread gas lose most of their signal (Akins et al.); only part of the planet's glow is measured by the longer spacings (reporting team); both sides agree some signal is lost (our reading); little SO₂ in the ALMA data (reporting team) against no SO₂ line does not show low SO₂ (Akins et al.) | Reported + authors' statements + our reading | Akins et al. 2021, arXiv, Sec. 3.2 and 4; Greaves et al., arXiv 2104.09285, Abundances and Supplementary material S2–S3 |
+| RAD-013 | Calibration with loads (single dish) or a known source (interferometer); Callisto in 2019; the ALMA data were processed again, correcting the flux scale, the Callisto model and the calibration across frequencies | Background + reported | Thompson, Moran & Swenson 2017, Sec. 7.3.3; Greaves et al. 2020, arXiv v1, Supplementary Information; Greaves et al., arXiv 2011.08176, Sec. 2 |
+| RAD-014 | Teaching model: share recorded by one pair for an evenly bright round glow, the absolute value of 2 J₁(x)/x | Derived (our arithmetic) | — |
+| RAD-015 | The PH₃ and SO₂ lines lie too close to be separated (Villanueva et al.), and SO₂ can explain only a small part of the line (reporting team); the gas lies at or above the height where the background glow forms, near the cloud decks (reporting team); the narrow centre of the line forms well above the cloud tops (Lincowski et al.) | Authors' statements | Villanueva et al. 2021, arXiv abstract; Greaves et al. 2022, arXiv v3, Abstract; Greaves et al. 2020, arXiv v1, Results; Lincowski et al. 2021, Sec. 3.2 |
+| — | Molecules turning, the Doppler shift, dishes, beams, calibration loads, picture-making by interferometers in general | Background | — |
+
+</details>
+
+**About the figures and the sources.** The four drawings on this page are not copied from any source, including any ESO, ALMA or observatory graphic. We drew them ourselves, and their numbers are made up. In the teaching model, all numbers are made up. Thompson, Moran and Swenson (2017) is an open-access book under a licence called [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). For Greaves et al. (2020, 2021, 2022), we use the versions on arXiv, which are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the journal versions of the 2020 paper and of the replies of 2021 are subscription articles. Lincowski et al. (2021) is under CC BY 4.0. For Akins et al. (2021), we use the version on arXiv, which is under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The text of the ESO press release is under CC BY 4.0. For Snellen et al. (2020), Thompson (2021) and Villanueva et al. (2021), this site's reuse rules allow only their conclusions, which we give in our own words. This page reports facts from these sources in our own words, with a citation each time, and shows none of their figures, tables or text. Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

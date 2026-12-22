@@ -1,0 +1,98 @@
+---
+title: "Was life here, or is it active now?"
+subtitle: "How can we tell when a possible sign of life formed?"
+---
+
+```{=html}
+<style>
+  .life-comparison table { width: 100%; overflow-wrap: anywhere; }
+  @media (max-width: 520px) {
+    .life-comparison table, .life-comparison tbody,
+    .life-comparison tbody tr, .life-comparison td { display: block; }
+    .life-comparison thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+    .life-comparison tbody tr { padding: .55rem 0; border-top: 1px solid #dee2e6; }
+    .life-comparison tbody td { border: 0; padding: .3rem 0; }
+    .life-comparison tbody td::before { display: block; font-size: .88rem; font-weight: 600; }
+    .life-comparison tbody td:nth-child(1)::before { content: "What was observed"; }
+    .life-comparison tbody td:nth-child(2)::before { content: "What it tells us about timing"; }
+    .life-comparison tbody td:nth-child(3)::before { content: "What to check next"; }
+  }
+</style>
+```
+
+## The question
+
+On an exposed rock surface at Isua, Greenland, some shapes look like small cones or domes. The rock is about 3.7 billion years old [@westall2025, Section 2(c)]. Did the shapes form as sediment built up there, or much later when the rock was squeezed and stretched?
+
+On Mars, the Curiosity rover reported more methane in a night measurement than in the daytime measurements before and after it [@webster2021, Section 2.1 and Table 2]. If the gas was in the air near the rover, when was it made?
+
+At Isua, we start with the age of the rock. On Mars, we start with the time of the measurements. To place life in time, we would need to work out what produced each possible trace and when.
+
+## When did the shape form? {#isua}
+
+Nutman and colleagues interpreted the Isua shapes as **stromatolites**. These layered structures can build up as microbial communities trap sediment or help minerals form. In the team’s interpretation, the shapes grew on the floor of a shallow sea as sediment accumulated [@nutman2016, Abstract; @allwood2018, Abstract].
+
+Allwood and colleagues examined the shapes from different directions and compared them with the layers and folds in the surrounding rock. They argued that the shapes formed long after burial, when the rock was squeezed and stretched [@allwood2018, Abstract; @zawaski2020egu, Abstract].
+
+**Our reading.** To place microbial activity at the time this sediment accumulated, we need evidence that the shapes formed then and that microbes helped build them. Look for fine layers in and around the same shape in cuts made in different directions. How those layers fit together can help test whether the shape grew with the sediment or formed during later deformation. The [Isua case](../cases/isua-stromatolites/index.qmd#so-did-microbes-build-them) shows what the teams looked for [@nutman2016, Abstract; @allwood2018, Abstract; @zawaski2020egu, Abstract].
+
+## When was the gas made? {#methane}
+
+Curiosity used the same procedure for all three measurements near the ground in Gale crater [@webster2021, Section 2.1 and Table 2]. The Trace Gas Orbiter’s closest observations to Gale sampled air higher above the surface and at different times from the rover’s reported detections. The orbiter team gave **upper limits**, estimates of how much methane could have escaped detection in the air it observed. Comparing those limits with the rover’s readings requires accounting for how methane might move between the two sampling heights [@montmessin2021, Sections 3.4 and 4, Fig. 9].
+
+Viscardy and colleagues reanalysed the rover data. They proposed that methane might have entered the sample cell from another part of the instrument. The [Mars methane case](../cases/mars-methane/index.qmd#what-could-change-the-answer) describes the test they proposed [@viscardy2025, Sections 3.3 and 7].
+
+**Our reading.** First we would need to show that the signal came from Martian air. If comparable measurements confirmed a rise, we could place an increase in methane near the rover between those observations. Fresh production or release from storage could supply gas. Even with a steady supply, methane could build up near the ground if the air mixes less [@montmessin2021, Section 4; @oehleretiope2017, Sections 3 and 5].
+
+Imagine two patches of ground giving the same methane reading. In one, microbes are making methane and some of it reaches the surface. In the other, methane made long ago escapes from an underground store. Gas is reaching the surface in both examples. To infer that microbes are active now, we need evidence about when the released gas was made and what produced it.
+
+## What this teaches {#teaches}
+
+1. When was the observation made?
+2. When did the trace form? For a gas, also ask when it was released.
+3. What evidence connects the formation of the trace to living things?
+
+```{=html}
+<div class="life-comparison">
+  <table class="table" role="table" aria-label="Timing evidence from Isua and Mars">
+    <thead role="rowgroup">
+      <tr role="row">
+        <th scope="col" role="columnheader">What was observed</th>
+        <th scope="col" role="columnheader">What it tells us about timing</th>
+        <th scope="col" role="columnheader">What to check next</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      <tr role="row">
+        <td role="cell"><strong>Isua.</strong> Shapes in an exposed rock surface.</td>
+        <td role="cell">If the shapes grew as sediment accumulated, they date to that time. If they formed when the rock was deformed, they record a later event.</td>
+        <td role="cell">Compare any fine layers inside the shapes with those in the surrounding rock.</td>
+      </tr>
+      <tr role="row">
+        <td role="cell"><strong>Mars.</strong> A reported difference between near-ground readings by day and at night.</td>
+        <td role="cell">If confirmed in Martian air, the readings place a local change between observations.</td>
+        <td role="cell">Confirm the signal came from Martian air. Then test what changed the amount of methane.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+```
+
+See [what life needs and what life leaves behind](what-life-needs-and-leaves-behind.qmd) for other examples of how a measurement can be linked to biology.
+
+## Check the evidence
+
+- **Isua.** We summarise the public abstracts of Nutman et al. and Allwood et al. in our own words [@nutman2016; @allwood2018]. Westall’s review and the Zawaski et al. conference abstract are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [@westall2025; @zawaski2020egu].
+- **Mars methane.** Webster et al. and Montmessin et al. are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [@webster2021; @montmessin2021]. Viscardy et al. use a Creative Commons Attribution–NonCommercial licence [@viscardy2025]. Oehler and Etiope use [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) [@oehleretiope2017]. We describe their findings and hypotheses in our own words.
+- **Comparison table and example.** The table and the two imagined gas sources are the Casebook’s own teaching material.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

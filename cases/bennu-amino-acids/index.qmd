@@ -1,0 +1,292 @@
+---
+title: "Amino acids from asteroid Bennu"
+subtitle: "Did scientists find a sign of life?"
+resources:
+  - claims.csv
+---
+
+::: {.short-answer}
+**Short answer.** No. This measurement does not point to life. [Read why](#so-is-this-a-sign-of-life).
+:::
+
+
+## The question
+
+A spacecraft brought small pieces of the asteroid Bennu back to Earth. In these pieces, scientists found amino acids [@glavin2025].
+
+Amino acids are small molecules. All living things on Earth use them to build proteins. So a simple question follows: if an asteroid contains amino acids, does that mean there was life on it?
+
+This page answers the question in four steps:
+
+1. Where the sample came from.
+2. What the scientists did with it.
+3. What they found.
+4. What the results mean, and what they do not mean.
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## 1. The sample: a piece of an asteroid
+
+Bennu is an asteroid, a small rocky body that travels around the Sun. NASA's OSIRIS-REx mission collected samples from Bennu and brought them back to Earth [@glavin2025].
+
+Why go so far for a sample? Rocks from space also fall to Earth as meteorites. But a meteorite is exposed to Earth's environment after it lands, and this makes its organic material harder to interpret [@glavin2025, Abstract]. A sample collected directly from the asteroid avoids much of this problem.
+
+The piece studied here weighed 25.6 milligrams, about the mass of a grain of rice [@glavin2025, Methods].
+
+## 2. What the scientists did
+
+**Step 1: Make an extract.** The scientists sealed the piece in a glass tube with 1 millilitre of very clean water and heated it at 100 °C for 24 hours. Molecules that dissolve in hot water moved from the rock into the water, a little like making tea.
+
+**Step 2: Split the extract.** One part (40%) was measured directly. This part shows the *free* amino acids. Another part (40%) was first treated with hot hydrochloric acid vapour (6 M HCl, 150 °C, 3 hours). The acid breaks larger molecules apart and releases more amino acids. This part shows the *total* amount. Before the measurement, the salts that had dissolved from the rock were removed from both parts. This step is called desalting [@glavin2025, Methods].
+
+::: {.techlink}
+**Why remove the salts?** Salts and minerals in a sample can change a measurement. See [Matrix effects](../../concepts/matrix-effects.qmd#checks).
+:::
+
+**Step 3: Add a label.** Amino acids are hard to detect on their own. So the scientists attached a chemical label, called OPA/NAC, to each amino acid [@glavin2025, Extended Data fig. 2].
+
+**Step 4: Separate and weigh.** The labelled molecules were pushed through a long, thin tube called a chromatography column. Different molecules travel through it at different speeds, so they come out at different times. This time is called the *retention time*. At the end of the column, a mass spectrometer measures the mass of each molecule very precisely.
+
+You can think of it as a race. Each kind of molecule finishes the race at its own time, and at the finish line it is weighed.
+
+::: {.techlink}
+**How do these techniques work?** See the pages on [liquid chromatography](../../techniques/chromatography.qmd), with drawings of the instrument and of a chromatogram, and on [mass spectrometry](../../techniques/mass-spectrometry.qmd). The OPA/NAC label is explained [here](../../techniques/chromatography.qmd#label).
+:::
+
+**Two important checks.** The scientists also prepared two other samples in exactly the same way:
+
+- A **standard**: a mixture of known amino acids. It shows the time and the mass at which each amino acid should appear. It works like an answer key.
+- A **blank**: a clean powder of fused silica (a very pure glass), first heated to 500 °C to burn away any organic material. It goes through every step, but contains no Bennu material [@glavin2025, Methods]. Anything found in the blank must come from the laboratory itself: the water, the chemicals or the equipment.
+
+## 3. What they found
+
+### How to read Figure 3 of the paper
+
+The paper shows these results in its Figure 3. This page does not copy the figure. To follow this section, open the paper in a second window: [Glavin et al. (2025), Figure 3](https://doi.org/10.1038/s41550-024-02472-9). The paper is free to read.
+
+This page uses panels a and d of the figure. Each of them has three rows: **Bennu** at the top, the **blank** in the middle and the **standard** at the bottom. The horizontal axis shows time in minutes. The vertical axis shows the strength of the signal: roughly, a taller peak means more of that molecule. The Bennu row and the blank row use the same scale, so you can compare them directly. The standard has its own scale.
+
+### Glycine: a clear result
+
+**Look at panel a of Figure 3** in the paper ([open the paper](https://doi.org/10.1038/s41550-024-02472-9)). It shows glycine in the Bennu sample (top row), the blank (middle row) and the standard (bottom row).
+
+- **Is it really glycine?** The Bennu peak comes out at about 51 minutes, at the same time as the glycine in the standard. Its mass also matches the expected mass of labelled glycine within 5 ppm. Two independent checks agree, so the peak is identified as glycine [@glavin2025, fig. 3a and Extended Data fig. 2]. The paper's supplement names a third check: the glow of the label, called fluorescence, was also compared with the standard [@glavin2025, Supplementary Information, "LC-FD/HRMS analyses"].
+- **Could it come from the laboratory?** The blank shows a small glycine peak, about one tenth of the height of the Bennu peak. The laboratory adds a little glycine, but it cannot explain the large Bennu peak.
+- **How much?** Glycine was the most common amino acid in the sample, at 44 nanomoles per gram, and most of it was in free form [@glavin2025, Results].
+
+::: {.techlink}
+**Free or total?** The paper gives two amounts for glycine, one for each part of the extract. See [what each one measures](../../concepts/free-or-total.qmd#two-measurements).
+:::
+
+In total, the scientists identified 33 amino acids in the Bennu samples. They include 14 of the 20 amino acids that life on Earth uses to build proteins [@glavin2025].
+
+### Left-handed and right-handed molecules
+
+Many amino acids exist in two forms that are mirror images of each other, like your left and right hands. The two forms are called **L** and **D**. Life on Earth uses almost only the L form to build proteins.
+
+This gives scientists a useful test. A sample with much more L than D could point to life, or to contamination from Earth, where L amino acids are everywhere. A sample with equal amounts of L and D shows no preference at all.
+
+::: {.techlink}
+**How can an instrument tell L from D?** Mirror-image molecules are hard to separate. See [Telling L from D](../../techniques/chromatography.qmd#l-and-d).
+:::
+
+In Bennu, the amino acids that life does not use for proteins came in equal amounts of L and D, within the accuracy of the measurement [@glavin2025, Results]. You can see one example, isovaline, in panel d of Figure 3 in the paper: its D and L peaks from Bennu have about the same height.
+
+### Valine: a puzzle
+
+**Look at panel d of Figure 3** in the paper ([open the paper](https://doi.org/10.1038/s41550-024-02472-9)). It shows valine and other five-carbon amino acids in the Bennu sample (top row), the blank (middle row) and the standard (bottom row).
+
+Valine is one of the amino acids that life uses for proteins. In Bennu, the scientists measured more L-valine than D-valine: an excess of about 34% after the acid treatment. Here, excess means the percentage of L minus the percentage of D [@glavin2025, Results and fig. 6].
+
+Now look at the blank row of panel d. It contains a large L-valine peak, about two-thirds of the height of the Bennu L-valine peak, and almost no D-valine. The blank contains no Bennu material, so this L-valine came from the laboratory. The authors therefore state that laboratory contamination is a possible explanation for the extra L-valine in the Bennu sample [@glavin2025, Results and fig. 3d].
+
+See [what a procedural blank can show](../../concepts/detection-limits-upper-limits-and-blanks.qmd#blanks) for the difference between checking the source of a signal and identifying a compound.
+
+### Try it yourself: what if the lab added some L-valine?
+
+::: {.whatif}
+*Teaching model with made-up numbers. It does not recalculate the paper's result.*
+
+Imagine that the instrument measures **67 units of L-valine** and **33 units of D-valine**. That is an L-excess of 34%, like the Bennu result. In this model, the lab adds only L-valine, as the blank in panel d of Figure 3 suggests.
+
+Move the slider to choose how much of the measured L-valine came from the lab. The model removes that share and shows what is left from Bennu.
+
+```{=html}
+<div class="whatif-widget" id="valine-model">
+  <label for="labShare" class="whatif-label">L-valine added by the lab: <strong><span id="labShareOut">0</span>% of the measured amount</strong></label>
+  <input type="range" id="labShare" min="0" max="50" step="1" value="0" aria-describedby="whatifResult">
+  <div class="whatif-result" id="whatifResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="excessOut">34%</div>
+    <div class="whatif-caption">L-excess of the part that came from Bennu (measured: 34%)<br><span id="msgOut">Most of the L-excess is still there.</span></div>
+  </div>
+  <svg id="valineChart" viewBox="0 0 460 250" width="100%" style="max-width:460px" role="img" aria-label="Bar chart of L-valine and D-valine in the teaching model"></svg>
+  <table class="whatif-table">
+    <thead><tr><th></th><th>From Bennu</th><th>Added by the lab</th><th>Measured</th></tr></thead>
+    <tbody>
+      <tr><td>L-valine</td><td id="tLb">67</td><td id="tLl">0</td><td>67</td></tr>
+      <tr><td>D-valine</td><td>33</td><td>0</td><td>33</td></tr>
+    </tbody>
+  </table>
+</div>
+<script>
+(function () {
+  var MEAS_L = 67, MEAS_D = 33, Y_MAX = 70;
+  var W = 460, H = 250, LEFT = 44, TOP = 16, BOTTOM = 34, PH = H - TOP - BOTTOM;
+  var BW = 70, GAP = 2, XL = LEFT + 40, XD = XL + BW + 60;
+  var BLUE = "#257de0", ORANGE = "#e8601c", INK = "#191919", INK2 = "#666666", GRID = "#e5e5e5";
+  function y(v) { return TOP + PH - (v / Y_MAX) * PH; }
+  function h(v) { return (v / Y_MAX) * PH; }
+  function bar(x, yTop, w, hh, r) {
+    r = Math.min(r, hh);
+    return "M" + x + "," + (yTop + hh) + " L" + x + "," + (yTop + r) + " Q" + x + "," + yTop + " " + (x + r) + "," + yTop +
+      " L" + (x + w - r) + "," + yTop + " Q" + (x + w) + "," + yTop + " " + (x + w) + "," + (yTop + r) +
+      " L" + (x + w) + "," + (yTop + hh) + " Z";
+  }
+  function label(x, yy, txt) {
+    return '<text x="' + x + '" y="' + (yy + 4) + '" font-size="12" fill="' + INK + '">' + txt + '</text>';
+  }
+  function render(share) {
+    var labL = Math.round(MEAS_L * share / 100), bennuL = MEAS_L - labL;
+    var excess = Math.round((bennuL - MEAS_D) / (bennuL + MEAS_D) * 100);
+    var msg = excess >= 30 ? "Most of the L-excess is still there."
+      : excess >= 10 ? "The L-excess is getting smaller."
+      : excess > 0 ? "Almost no L-excess is left: the lab could explain nearly all of it."
+      : "No L-excess is left: the lab could explain all of it.";
+    document.getElementById("labShareOut").textContent = share;
+    document.getElementById("labShare").setAttribute("aria-valuetext", share + " percent of the measured amount");
+    document.getElementById("excessOut").textContent = excess + "%";
+    document.getElementById("msgOut").textContent = msg;
+    document.getElementById("tLb").textContent = Math.round(bennuL);
+    document.getElementById("tLl").textContent = Math.round(labL);
+    var showLab = labL > 0, svg = "";
+    [0, 20, 40, 60].forEach(function (t) {
+      svg += '<line x1="' + LEFT + '" x2="' + (XD + BW + 10) + '" y1="' + y(t) + '" y2="' + y(t) + '" stroke="' + (t === 0 ? INK2 : GRID) + '" stroke-width="1"/>';
+      svg += '<text x="' + (LEFT - 8) + '" y="' + (y(t) + 4) + '" text-anchor="end" font-size="12" fill="' + INK2 + '">' + t + '</text>';
+    });
+    svg += '<text x="12" y="' + (TOP + PH / 2) + '" font-size="12" fill="' + INK2 + '" text-anchor="middle" transform="rotate(-90 12 ' + (TOP + PH / 2) + ')">Amount (made-up units)</text>';
+    svg += '<path d="' + bar(XL, y(bennuL), BW, h(bennuL), showLab ? 0 : 4) + '" fill="' + BLUE + '"><title>L-valine from Bennu: ' + Math.round(bennuL) + ' units</title></path>';
+    if (showLab) {
+      svg += '<path d="' + bar(XL, y(MEAS_L), BW, Math.max(h(labL) - GAP, 0), 4) + '" fill="' + ORANGE + '"><title>L-valine added by the lab: ' + Math.round(labL) + ' units</title></path>';
+    }
+    svg += '<path d="' + bar(XD, y(MEAS_D), BW, h(MEAS_D), 4) + '" fill="' + BLUE + '"><title>D-valine from Bennu: ' + MEAS_D + ' units</title></path>';
+    if (h(bennuL) >= 14) svg += label(XL + BW + 6, y(bennuL / 2), Math.round(bennuL));
+    if (showLab && h(labL) >= 14) svg += label(XL + BW + 6, y(bennuL + labL / 2), Math.round(labL));
+    svg += label(XD + BW + 6, y(MEAS_D / 2), MEAS_D);
+    svg += '<text x="' + (XL + BW / 2) + '" y="' + (H - 12) + '" text-anchor="middle" font-size="13" fill="' + INK + '">L-valine</text>';
+    svg += '<text x="' + (XD + BW / 2) + '" y="' + (H - 12) + '" text-anchor="middle" font-size="13" fill="' + INK + '">D-valine</text>';
+    var lx = XD + BW + 34;
+    svg += '<rect x="' + lx + '" y="' + (TOP + 4) + '" width="12" height="12" rx="2" fill="' + BLUE + '"/>';
+    svg += '<text x="' + (lx + 18) + '" y="' + (TOP + 14) + '" font-size="12" fill="' + INK + '">From Bennu</text>';
+    svg += '<rect x="' + lx + '" y="' + (TOP + 24) + '" width="12" height="12" rx="2" fill="' + ORANGE + '"/>';
+    svg += '<text x="' + (lx + 18) + '" y="' + (TOP + 34) + '" font-size="12" fill="' + INK + '">Added by the lab</text>';
+    var chart = document.getElementById("valineChart");
+    chart.innerHTML = svg;
+    chart.setAttribute("aria-label", "Bar chart. L-valine: " + Math.round(bennuL) + " units from Bennu and " + Math.round(labL) +
+      " units added by the lab. D-valine: " + MEAS_D + " units from Bennu. L-excess of the Bennu part: " + excess + " percent.");
+  }
+  var slider = document.getElementById("labShare");
+  slider.addEventListener("input", function () { render(parseInt(slider.value, 10)); });
+  render(parseInt(slider.value, 10));
+})();
+</script>
+```
+
+**What to notice:** if about half of the measured L-valine came from the lab, the L-excess disappears. The model cannot tell us how much the lab really added to the Bennu sample. That is one reason the authors want isotope measurements (Section 4).
+:::
+
+## 4. So, is this a sign of life?
+
+**No. This measurement does not point to life.**
+
+What the evidence shows:
+
+- Real amino acids are present in the Bennu sample. They were identified by independent checks, including time and mass. For glycine, the blank signal is much smaller than the Bennu signal.
+
+What the evidence does not show:
+
+- That living things made these amino acids. The amino acids that life does not use came in equal L and D amounts. This is not the pattern that life on Earth produces.
+- That the extra L-valine belongs to Bennu. The blank also contains L-valine, so the laboratory could be the source.
+
+The authors go one step further. They suggest that the preference of life on Earth for L amino acids may not come from molecules that asteroid impacts delivered to the early Earth [@glavin2025, Abstract].
+
+**What could change the answer?** Atoms of the same element can have slightly different masses. These versions are called isotopes. The mix of isotopes in a molecule can depend on where the molecule formed. The authors state that measuring the isotopes of valine is needed to find out where the extra L-valine came from [@glavin2025, Results].
+
+A later study, published in 2026, measured the isotopes of several Bennu amino acids. It gives no isotope value for valine [@baczynski2026, Results and Table 1].
+
+::: {.techlink}
+**What is an isotope measurement, and how could it test the valine?** See [Isotope analysis](../../techniques/isotope-analysis.qmd#valine).
+:::
+
+See [how far the evidence reaches](../../concepts/signal-identity-source-biology.qmd#bennu): it passes the signal and identity steps, and the extra L-valine is held at the source step.
+
+::: {.techlink}
+**Could a result come from the laboratory instead of the sample?** See [Look-alikes and misses](../../concepts/look-alikes-and-misses.qmd#source).
+:::
+
+## What this case teaches
+
+- Finding the molecules that life uses is not the same as finding life.
+- A **standard** tells you *what* a signal is. A **blank** tells you *what the laboratory adds*.
+- An exciting signal, like the extra L-valine, must always be compared with the blank.
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Asteroid | A small rocky body that travels around the Sun. |
+| Amino acid | A small molecule. Living things join amino acids together to make proteins. |
+| Extract | A liquid that contains what dissolved out of a sample. |
+| Desalting | Removing the salts from an extract before it is measured. |
+| Chromatography | A method that separates a mixture, because different molecules travel at different speeds. [More](../../techniques/chromatography.qmd) |
+| Retention time | The time a molecule takes to come out of the chromatography column. [More](../../techniques/chromatography.qmd#chromatogram) |
+| Mass spectrometer | An instrument that measures the mass of molecules very precisely. [More](../../techniques/mass-spectrometry.qmd) |
+| ppm | Parts per million. A match within 5 ppm means the measured mass differs from the expected mass by less than 5 millionths of it. [More](../../techniques/mass-spectrometry.qmd#ppm) |
+| Fluorescence | Light given off by a molecule after it takes in light. Here, the glow of the label attached to each amino acid. [More](../../techniques/chromatography.qmd#label) |
+| Standard | A sample of known molecules, used like an answer key. [More](../../techniques/chromatography.qmd#standards) |
+| Blank | A sample without the real material, processed in the same way, to show what the laboratory adds. |
+| Contamination | Unwanted material added by people, equipment or chemicals. |
+| L and D forms | Two mirror-image forms of the same molecule, like left and right hands. |
+| Isotopes | Atoms of the same element with slightly different masses. [More](../../techniques/isotope-analysis.qmd#idea) |
+| Nanomoles per gram | A very small amount of a substance in each gram of sample. One nanomole is one billionth of a mole. |
+
+## Check the evidence
+
+All results and numbers on this page come from the paper by Glavin et al. (2025), except one sentence in Section 4, which comes from a 2026 paper by Baczynski et al., and the made-up numbers in the "Try it yourself" model. General explanations, such as what an isotope is, are standard background. The table below lists each claim and where to find it in the paper. All claims were checked against the published versions, on 8 December 2026 (Glavin et al.; its Supplementary Information on 12 December 2026) and on 11 December 2026 (Baczynski et al.). Peak heights read from Figure 3 of the paper are approximate. [Download the full claim table (CSV)](claims.csv).
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where in the paper |
+|---|---|---|---|
+| BEN-014 | Samples returned from Bennu by OSIRIS-REx | Reported | Abstract |
+| BEN-019 | Exposure to Earth complicates organic matter in meteorites | Reported | Abstract |
+| BEN-002 | 25.6 mg extracted in water (100 °C, 24 h); free and acid-treated parts, both desalted | Reported | Methods |
+| BEN-003 | Amino acids analysed as OPA/NAC derivatives by LC-FD/HRMS | Reported | Fig. 3; Extended Data Fig. 2 |
+| BEN-006 | Blank: heated fused silica, processed in parallel | Reported | Methods; Fig. 3 |
+| BEN-001 | Figure 3 compares standard, blank and Bennu extract | Reported | Fig. 3 |
+| BEN-005 | Panel a tracks glycine at m/z 337.08527 | Reported | Fig. 3a |
+| BEN-004 | Identification by retention time and exact mass; mass chromatograms at 5 ppm | Reported | Extended Data Fig. 2 |
+| BEN-021 | Fluorescence as a third check; mass within 3 ppm (high-resolution instrument) or 10 ppm (second instrument) | Reported | Supplementary Information |
+| BEN-015 | Bennu glycine peak at the same time as the standard | Reported | Fig. 3a |
+| BEN-016 | Blank glycine peak about one tenth of the Bennu peak | Read from figure | Fig. 3a |
+| BEN-008 | Glycine most common, 44 nmol per gram, mostly free | Reported | Results |
+| BEN-012 | 33 amino acids, including 14 of the 20 used in proteins | Reported | Results; Abstract |
+| BEN-009 | Non-protein chiral amino acids racemic | Reported | Results |
+| BEN-018 | Bennu D- and L-isovaline peaks of similar height | Read from figure | Fig. 3d |
+| BEN-010 | L-valine excess of about 34%; elevated L-valine in blank | Reported | Results; Fig. 3d |
+| BEN-017 | Blank L-valine peak about two-thirds of the Bennu peak | Read from figure | Fig. 3d |
+| BEN-007 | Blank amino acids likely from solvents and reagents | Authors' interpretation | Fig. 3 |
+| BEN-013 | Racemic amino acids and the origin of life's L preference | Authors' interpretation | Abstract |
+| BEN-011 | Isotopic measurements of valine needed | Proposed test (authors) | Results |
+| BEN-020 | A 2026 study measured isotopes of several Bennu amino acids; no value for valine | Reported | Baczynski et al. 2026, Results; Table 1 |
+
+</details>
+
+**About the figures.** This page does not show any figures from the paper. As a rule, the Casebook does not copy, crop or redraw figures from papers, even when the licence of the paper would allow it. Instead, the page links to Figure 3 in the paper, which is free to read. All results and numbers from the paper are given in our own words, with a citation each time. The chart in "Try it yourself" is our own teaching model with made-up numbers. It is not drawn from the data of the paper.
+
+**About the sources.** An Author Correction published on 23 November 2026 changed some amine values in the paper by Glavin et al. It does not list the amino-acid data used here among the corrected items [@glavin2026corr]. The 2026 paper by Baczynski et al. is published under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This page uses one fact from it, in our own words.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

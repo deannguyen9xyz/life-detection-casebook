@@ -1,0 +1,177 @@
+---
+title: "Matrix effects"
+subtitle: "How can the rest of a sample change what we measure?"
+---
+
+## The question
+
+The Curiosity rover drilled into a mudstone on Mars and heated the rock powder. Its instrument found chlorobenzene, a small carbon molecule that contains chlorine [@freissinet2015, abstract]. Was chlorobenzene in the rock?
+
+On Earth, the team that studied the [Bennu samples](../cases/bennu-amino-acids/index.qmd) removed the salt from their water extract before they measured its amino acids [@glavin2025, Methods]. Why?
+
+Both questions have the same answer. A sample is never only the molecule we want to measure. Everything else in the sample can change the result.
+
+## What is a matrix? {#matrix}
+
+Chemists call the substance they want to measure the **analyte**. Everything else in the sample is the **matrix**: water, salts, minerals and other molecules, or, in a sample of air, the other gases. A **matrix effect** is the change that all of this together causes in the measurement. When one part of the matrix can be named as the cause, chemists call it an **interference** [@iupac2025matrix; @iupac2025matrixeffect].
+
+A matrix effect is not the same as contamination. Contamination adds something from outside the sample, for example from the laboratory or the instrument. A matrix effect comes from the sample itself.
+
+## Four ways a matrix can change a result {#four-ways}
+
+1. **It can hide or boost the signal.** In many instruments, salt or other material in the sample weakens the signal of the analyte, or sometimes makes it stronger. The same amount then gives a different reading.
+2. **It can hold the analyte back.** Minerals and salts can hold on to molecules, so an extraction does not take them all out. The Bennu samples are about 80% clay-like minerals by volume. The Bennu team thinks that most of the ammonia was held as salts or bound to clay minerals or organic matter. It describes the amount released by hot water as likely to be a lower limit, because meteorites release more ammonia when treated with water at 300 °C and 100 MPa, about 1,000 times the air pressure at sea level [@glavin2025, Methods, Results and Discussion].
+3. **It can turn the analyte into another molecule.** When a sample is heated, its salts and minerals can react with the molecules in it. The instrument then measures the product, not the original molecule. The Bennu team points out this risk for its own method: earlier laboratory tests of how amino acids survive the hot-water step were done without minerals, so it cannot rule out that the minerals in the samples changed the amino acids [@glavin2025, Supplementary Information, "Sample extraction and AccQ·Tag derivatization method"]. The two Mars sections below show the effect clearly.
+4. **It can add a signal of its own.** Another substance may give a signal in the same place as the analyte. In [chromatography](../techniques/chromatography.qmd#overlap), two peaks can overlap. In [laser absorption](../techniques/laser-absorption-spectroscopy.qmd#laser), another gas can absorb light at the same wavelength.
+
+## Try it yourself: salt that hides a signal {#try}
+
+::: {.whatif}
+*Teaching model. All numbers are made up. The model assumes that the salt weakens the signal by the same share for the molecule already in the sample and for the added spike, and that the signal grows in proportion to the amount.*
+
+A sample contains 10 units of a molecule. The instrument was calibrated with standards made in pure water. Move the slider to add salt to the sample. Then add a **spike**: a known extra amount of the same molecule.
+
+```{=html}
+<div class="whatif-widget" id="salt-model">
+  <label for="saltIn" class="whatif-label">Salt in the sample: <strong><span id="saltOut">40</span>%</strong> of the highest level</label>
+  <input type="range" id="saltIn" min="0" max="100" step="5" value="40" aria-describedby="saltResult">
+  <div style="margin:0.5rem 0;font-size:0.95rem">
+    <label><input type="checkbox" id="spikeIn"> Add a spike of 10 units and measure again</label>
+  </div>
+  <div class="whatif-result" id="saltResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="readOut" style="flex-shrink:0">7.6</div>
+    <div class="whatif-caption">units read by the instrument (true amount: 10 units)<br><span id="saltMsg"></span></div>
+  </div>
+  <svg id="saltChart" viewBox="0 0 460 150" width="100%" style="max-width:460px" role="img" aria-label="Bars comparing the true amount with the readings"></svg>
+</div>
+<script>
+(function () {
+  var TRUE_AMOUNT = 10, SPIKE = 10, LOSS_AT_MAX = 0.6, VMAX = 20;
+  var LEFT = 130, RIGHT = 360;
+  var ORANGE = "#e8601c", PURPLE = "#6a4ce2", INK = "#191919", INK2 = "#666666", GRID = "#e5e5e5", GREY = "#9e9e9e";
+  function x(v) { return LEFT + (RIGHT - LEFT) * v / VMAX; }
+  function f1(v) { return v.toFixed(1); }
+  function bar(y, v, colour, name, note) {
+    var s = '<text x="' + (LEFT - 8) + '" y="' + (y + 13) + '" font-size="12" text-anchor="end" fill="' + INK + '">' + name + '</text>';
+    s += '<rect x="' + LEFT + '" y="' + y + '" width="' + Math.max(x(v) - LEFT, 0).toFixed(1) + '" height="18" fill="' + colour + '"/>';
+    s += '<text x="' + (x(v) + 6) + '" y="' + (y + 13) + '" font-size="12" fill="' + INK + '">' + f1(v) + (note || "") + '</text>';
+    return s;
+  }
+  function render() {
+    var salt = parseInt(document.getElementById("saltIn").value, 10);
+    var spiked = document.getElementById("spikeIn").checked;
+    var share = 1 - LOSS_AT_MAX * salt / 100;
+    var read = TRUE_AMOUNT * share, readSpiked = (TRUE_AMOUNT + SPIKE) * share;
+    var recovery = (readSpiked - read) / SPIKE;
+    document.getElementById("saltOut").textContent = salt;
+    document.getElementById("saltIn").setAttribute("aria-valuetext", salt + " percent of the highest level");
+    document.getElementById("readOut").textContent = f1(read);
+    var msg;
+    if (!spiked) {
+      msg = salt === 0 ? "No salt: the reading is right."
+        : "Nothing in this one reading shows that " + Math.round((1 - share) * 100) + "% of the signal is missing.";
+    } else {
+      msg = "The spike came back at " + Math.round(recovery * 100) + "%. Corrected amount: " + f1(read) + " ÷ " +
+        recovery.toFixed(2) + " = " + f1(read / recovery) + " units.";
+    }
+    document.getElementById("saltMsg").textContent = msg;
+    var svg = "";
+    [0, 10, 20].forEach(function (v) {
+      svg += '<line x1="' + x(v) + '" x2="' + x(v) + '" y1="4" y2="' + (spiked ? 112 : 78) + '" stroke="' + GRID + '"/>';
+      svg += '<text x="' + x(v) + '" y="' + (spiked ? 128 : 94) + '" font-size="12" text-anchor="middle" fill="' + INK2 + '">' + v + '</text>';
+    });
+    svg += bar(8, TRUE_AMOUNT, GREY, "True amount");
+    svg += bar(42, read, ORANGE, "Reading");
+    if (spiked) { svg += bar(76, readSpiked, PURPLE, "Reading with spike", " (expected 20)"); }
+    svg += '<text x="' + RIGHT + '" y="' + (spiked ? 146 : 112) + '" font-size="12" text-anchor="end" fill="' + INK2 + '">units</text>';
+    var chart = document.getElementById("saltChart");
+    chart.innerHTML = svg;
+    chart.setAttribute("aria-label", "True amount 10 units. Reading " + f1(read) + " units." +
+      (spiked ? " Reading with spike " + f1(readSpiked) + " units, expected 20." : ""));
+  }
+  document.getElementById("saltIn").addEventListener("input", render);
+  document.getElementById("spikeIn").addEventListener("change", render);
+  render();
+})();
+</script>
+```
+
+**What to notice:** the true amount never changed. The salt changed only the reading, and one reading cannot show this. The spike shows it, because the analyst knows how much was added. But a spike added to an extract tests only the signal. It cannot show molecules that stayed bound in the solid sample, like the Bennu ammonia.
+:::
+
+## How analysts check {#checks}
+
+A matrix effect does not show in a single reading. Analysts look for it with a few standard checks:
+
+- **Spike recovery.** Add a known amount of the analyte and measure again. If only part of it is found, something is hiding or holding the rest.
+- **Standard addition.** Add several known amounts to portions of the same sample, so that the calibration takes place in the sample's own matrix.
+- **Matrix-matched standards.** Make the calibration standards in a material similar to the sample, not in pure water.
+- **Internal standards.** Add a molecule that behaves almost like the analyte, often the same molecule made with heavier [isotopes](../techniques/isotope-analysis.qmd#idea). The matrix affects both in almost the same way.
+- **Removing the matrix.** Take out the troublesome parts of the sample before the measurement.
+
+Two of the cases show the last of these. The Bennu team passed both parts of its water extract through a cation-exchange resin, which it used to remove salts and other interfering ions before measuring amino acids [@glavin2025, Methods, and Supplementary Information, "Standards and reagents" and "Extraction and derivatization methods for amino acid analyses"]. The amounts were then worked out by comparing peak areas with standards measured in the same way. We found no spike-recovery test or internal standard for the amino acids in the paper or its supplement [@glavin2025, Supplementary Information, "LC-FD/ToF-MS analyses"]. On Mars, Curiosity's laser instrument can remove carbon dioxide, the main gas of Mars air, before it measures methane. In these enrichment runs, the methane becomes about 25 times more concentrated [@webster2021, Section 2]. See [how the instrument does this](../techniques/laser-absorption-spectroscopy.qmd#tls) and the [Methane on Mars case](../cases/mars-methane/index.qmd).
+
+Our reading: removing the matrix can make a measurement possible. But the removal step must not take away any of the analyte, or add anything that looks like it. In the Bennu study, the desalting resin added one extra peak to the chromatograms. The authors note that it did not interfere with the glycine measurement [@glavin2025, Supplementary Fig. 8 caption].
+
+A treatment with acid can also change how much of a molecule is found. See [when "total" is lower than "free"](free-or-total.qmd#lower).
+
+The [Enceladus phosphate case](../cases/enceladus-phosphate/index.qmd#phosphate-peak-pattern) shows how the scientists compared a pattern from salty ice grains with patterns from known mixtures.
+
+## Mars: salts that burn the evidence {#perchlorate}
+
+Perchlorate, a salt that contains chlorine and oxygen, has been found in Martian soil and rock, for example at the Phoenix landing site and in Gale crater [@royle2018, Section 4.1]. To look for organic molecules, Curiosity heats its samples in a small oven and sends the gases to a [mass spectrometer](../techniques/mass-spectrometry.qmd). Heat breaks perchlorate apart and releases oxygen: magnesium perchlorate above 400 °C, other perchlorate salts at temperatures that range from about 200 to 800 °C [@royle2018, Sections 1 and 4]. The oxygen burns organic matter. Most of the carbon leaves as carbon dioxide, and some as carbon monoxide [@royle2018, Sections 1 and 3]. The instrument still sees the carbon, as carbon dioxide, but not the molecules that carried it.
+
+![What heating can do to organic molecules in a sample that contains perchlorate. Own drawing, simplified; no amounts are shown.](figures/me_oven.svg){fig-alt="Drawing. A sample with organic molecules and perchlorate salt goes into an oven. Three arrows lead out: burnt by oxygen from the salt, measured as carbon dioxide or carbon monoxide; joined by chlorine from the salt, measured as new molecules such as chlorobenzene; some survive and are measured as they were, if there was much more organic matter than salt." width="95%"}
+
+How much organic matter can survive? A laboratory team heated charcoal-like organic matter with magnesium perchlorate, very fast, to 650 °C. From these tests, the team concluded that organic molecules can be detected only when there is at least about 4.7 times as much organic carbon as perchlorate, by mass. For a statistically significant detection, one that passes the team's statistical test, about 9.6 times as much is needed [@royle2018, Sections 2.2, 4 and 5]. The authors call their fast heating a worst case, because the salt and the organic matter break down at the same time. Curiosity heats more slowly, at 35 °C per minute [@royle2018, Section 4]. At the amounts of organic matter estimated for Mars, the authors do not expect organic molecules to be detected in average Martian soil [@royle2018, Section 5]. Our reading: whether a single sample keeps its organic molecules depends on how much organic matter and salt it holds, and on how it is heated.
+
+Perchlorate is not the only problem. Some sulfate minerals also break down when heated. A natural clay from southern England contained about 5% jarosite, an iron sulfate mineral. When it was heated to 600 °C, the carbon dioxide released held about 68% of the carbon in the clay. Molecules that a solvent had extracted from the same clay were not detected after heating; the authors explain this by their turning into carbon dioxide [@lewis2015, Sections 2.1, 3.1, 3.3, 3.4 and 3.6].
+
+What can be done? The authors of these studies suggest three things:
+
+- analyse the minerals first, then choose the heating temperature [@lewis2015, Sections 4.1 and 5];
+- search where liquid water has been, because perchlorate dissolves in water and may have been washed away [@royle2018, abstract and Sections 4.1 and 5];
+- wash the salts out with water before heating. In one laboratory study of salty soils from the Atacama Desert in Chile, organic matter was found only after the salts had been washed out [@montgomery2019, abstract].
+
+## Mars: a molecule made in the oven {#chlorinated}
+
+Back to the question at the top. In powder from the Cumberland drill hole in Gale crater, Curiosity found chlorobenzene and several other carbon molecules that contain chlorine. The team found that these were above the background of the instrument [@freissinet2015, abstract and Section 4.1]. But the authors suggest that the molecules were mostly **made in the oven**. The chlorine probably came from perchlorate-type salts in the rock, and the carbon from organic matter in the mudstone itself. The original organic molecules were not identified [@freissinet2015, Sections 4.1 and 4.3].
+
+So, in the authors' reading, the rock contains organic carbon. The measurement does not show which molecules carried that carbon.
+
+An earlier sample, sand from a place called Rocknest, shows how a matrix effect and contamination can meet. Laboratory tests suggested that several of its chlorine-containing molecules could come from chlorine in a Martian salt reacting with carbon from a chemical carried inside the instrument [@glavin2013, abstract]. At Cumberland, the team tested this chemical and ruled it out as the source of the carbon in chlorobenzene [@freissinet2015, Sections 2.3.1 and 4.1.2].
+
+Methane released when Cumberland powder was heated is discussed on the [isotope analysis page](../techniques/isotope-analysis.qmd#mars).
+
+## Where matrix effects sit in the chain {#chain}
+
+Our reading, using [the four steps](signal-identity-source-biology.qmd#steps):
+
+- **Signal.** A matrix can weaken a signal or remove it. A heated sample that is rich in perchlorate may show no organic molecules even if some were there. Such a missing signal covers only what the method could see (compare [what an upper limit covers](detection-limits-upper-limits-and-blanks.qmd#mars-upper-limits)). The authors of the salt-washing study suggest that earlier analyses of salty soils that found little or no organic matter should be checked again [@montgomery2019, abstract].
+- **Identity.** The molecule measured may not be the molecule that was in the sample, as with chlorobenzene at Cumberland.
+- **Source.** One measured molecule may carry atoms from two sources, the sample and the instrument, as at Rocknest.
+
+Matrix effects, contamination and chemistry without life are three different questions. Each needs its own test, even when two of them meet in one signal.
+
+## What this teaches
+
+Before using a measurement in a claim about life, ask:
+
+1. What else was in the sample, and could it hide, hold back, change or imitate the analyte?
+2. Was a known amount added and found again?
+3. Was the molecule measured as it was in the sample, or was it made during the analysis?
+4. If part of the matrix was removed, could that step have removed or added any of the analyte?
+
+## Check the evidence
+
+- **Bennu and Methane on Mars.** Glavin et al. (2025) and Webster et al. (2021) are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Bennu facts on desalting, quantification and the authors' caveat come from the paper's Supplementary Information, reported in our own words. The Mars methane fact repeats a claim from the Methane on Mars case, with the same citation [@glavin2025; @webster2021].
+- **Perchlorate and sulfates.** Royle et al. (2018) and Lewis et al. (2015) are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each number is given with the conditions of the experiment [@royle2018; @lewis2015].
+- **Cumberland.** Freissinet et al. (2015) is published under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), which does not allow changed versions. We give only its main points, in our own words and without numbers [@freissinet2015].
+- **Rocknest and washing out salts.** Glavin et al. (2013) and Montgomery et al. (2019) are subscription papers. We use only their public abstracts, in our own words and without their numbers [@glavin2013, abstract; @montgomery2019, abstract].
+- **Definitions.** The IUPAC Gold Book entries are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The wording on this page is our own [@iupac2025matrix; @iupac2025matrixeffect].
+- **Drawing and teaching model.** Both are our own and show no figure, table or data from any paper. The model uses made-up numbers. Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

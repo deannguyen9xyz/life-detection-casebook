@@ -1,0 +1,404 @@
+---
+title: "Methane on Mars"
+subtitle: "Can the rover and the orbiter both be right?"
+resources:
+  - claims.csv
+---
+
+::: {.short-answer}
+**Short answer.** Possibly. But each way of making them agree depends on something that has not yet been shown. [Read why](#so-can-both-be-right).
+:::
+
+
+## The question
+
+Methane is a small, simple gas. On Earth, living things such as microbes make most of it, but some reactions between rock and water can make it too. For this reason, scientists have long seen methane on Mars as a possible sign of life, or of a planet that is still geologically active [@montmessin2021, Section 1].
+
+Two spacecraft have searched for methane on Mars, and their results seem to disagree:
+
+- The **Curiosity rover** measures the air near the ground inside Gale crater. At night, it reports a small amount of methane [@webster2021].
+- The **Trace Gas Orbiter** circles Mars and looks through the atmosphere from above. It found no methane [@montmessin2021].
+
+So the question for this page is: **can both results be right?** And if they can, what would have to be true?
+
+This page answers the question in four steps:
+
+1. How the two spacecraft look for methane.
+2. What the scientists did.
+3. What they found.
+4. What the results mean, and what they do not mean.
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## 1. Two ways to look for methane
+
+### The rover: a sample of air
+
+Curiosity carries a small laboratory called SAM. One of its instruments is a laser spectrometer called TLS. TLS takes a sample of the air near the ground and measures the methane in it [@webster2021, Section 2].
+
+You can think of it as taking one sip of air, in one place, at one time.
+
+::: {.techlink}
+**How does a laser measure a gas?** See [Laser absorption spectroscopy](../../techniques/laser-absorption-spectroscopy.qmd), with drawings of absorption lines and of an instrument like TLS.
+:::
+
+### The orbiter: looking through the air at the Sun
+
+The Trace Gas Orbiter carries an instrument called ACS. As the orbiter circles Mars, it sees the Sun rise and set behind the planet. Just after sunrise and just before sunset, the sunlight crosses a long slice of the Martian atmosphere before it reaches the instrument. Gases on the way absorb some of the light, each at its own wavelengths. This method is called **solar occultation** [@montmessin2021, Section 2].
+
+Between April 2018 and November 2020, ACS made 640 of these observations, over about one and a half Martian years [@montmessin2021, Abstract].
+
+If the rover takes a sip of air, the orbiter looks through a long tube of air, mostly far above the ground.
+
+::: {.techlink}
+**How does this work?** See [Solar occultation](../../techniques/solar-occultation.qmd), with a drawing of how the orbiter looks through the atmosphere, and what it cannot see well.
+:::
+
+## 2. What the scientists did
+
+### On the rover
+
+**Step 1: Take in air and concentrate the methane.** The air of Mars is mostly carbon dioxide. The rover passes its air sample through a molecular sieve, a material that removes carbon dioxide. This makes the methane about 25 times more concentrated, so it is easier to measure [@webster2021, Section 2].
+
+::: {.techlink}
+**Why remove the carbon dioxide first?** Taking out the main part of a sample before measuring is a common step in chemical analysis. See [Matrix effects](../../concepts/matrix-effects.qmd#checks).
+:::
+
+**Step 2: Shine the laser.** Laser light passes through the sample. Methane absorbs the light at three wavelengths that lie close together, called absorption lines. The instrument measures all three lines, and the team combines them into one methane value [@webster2021, Appendix B].
+
+**Step 3: Empty the cell and measure again.** The sample cell is then pumped empty and measured again. The methane in the sample is the difference between the full and the empty measurements [@webster2021, Section 2]. The empty measurement does a job like the blank in our [Bennu case](../bennu-amino-acids/index.qmd): it shows the signal that does not come from the sample.
+
+**Step 4: Choose the time.** Most runs started around midnight, local Mars time. In December 2019 and January 2020, the team also made two runs in the daytime, with one night run in between. The authors state that these new runs used exactly the same procedure as the earlier ones [@webster2021, Section 2.1]. All the runs used on this page were made in northern summer on Mars [@webster2021, Table 2].
+
+**A check on the instrument itself.** The laser sits in a separate compartment next to the sample cell, called the foreoptics chamber. This chamber contains methane from Earth, because Earth air leaked into it at the launch site [@viscardy2025, Section 2]. The TLS team states that the chamber holds about 1–2 nanomoles of methane. They measured its pressure and the empty-cell values again and again, and studied the instrument's own records over eight years. They report no evidence of any important leak, or of any change in the chamber's methane [@webster2021, Section 2.3].
+
+**Is the signal real? A second look at the three lines.** In 2025, Sébastien Viscardy, David Catling and Kevin Zahnle re-analysed the published TLS data. In five experiments with more complete data, they found that the three absorption lines gave different amounts of methane, although all three come from the same gas. They argue that combining the lines as if they were independent measurements probably makes the uncertainty look smaller than it really is. They estimate that disagreement like this in all five experiments would happen by chance only a few times in a thousand, which points to an error that the reported uncertainties do not include [@viscardy2025, Sections 4 and 5].
+
+One example is the night run of 26 December 2019, which is in our table below. Taken one at a time, the three lines gave 0.35, 0.22 and 0.87 ppbv (each ±0.17 to ±0.29 ppbv). Only the strongest line, on its own, points to methane. Combined, they gave a firm-looking 0.58 ± 0.13 ppbv [@viscardy2025, Section 4]. (Our table shows 0.520 ppbv for this run, because the TLS team later adjusted it for air pressure.)
+
+::: {.techlink}
+**Why should three lines agree?** See [Three lines, one gas](../../techniques/laser-absorption-spectroscopy.qmd#three-lines) and [Why measure an empty cell?](../../techniques/laser-absorption-spectroscopy.qmd#empty-cell).
+:::
+
+### On the orbiter
+
+**Step 1: Record the sunlight.** During each sunrise or sunset, ACS records the infrared spectrum of the Sun through the atmosphere at many heights [@montmessin2021, Section 2].
+
+**Step 2: Look for the methane pattern.** The team searched each spectrum for the absorption pattern of methane [@montmessin2021, Section 2].
+
+**Step 3. Set an upper limit after a non-detection.** The orbiter team uses the uncertainty in the methane estimate to set a bound for each observation. Its **1σ** and **2σ** limits use one and two times the team's adjusted uncertainty [@montmessin2021, Section 2.3].
+
+::: {.techlink}
+See [what an upper limit tells us about Mars](../../concepts/detection-limits-upper-limits-and-blanks.qmd#mars-upper-limits), or try the teaching model [A line in the noise](../../techniques/laser-absorption-spectroscopy.qmd#upper-limit).
+:::
+
+**Two checks on the method.** First, the team calculated its uncertainties in a cautious way. As a result, the authors state, their 1σ and 2σ limits correspond to 1.5σ and 3σ in some other studies. Second, they added a small, made-up methane signal to real spectra and checked that their method found it again. This works like the standard in the Bennu case: a known amount shows that the method can see it [@montmessin2021, Section 2.3].
+
+## 3. What they found
+
+### The rover
+
+| Run started | Local Mars time | Methane (ppbv) |
+|---|---|---|
+| 17 Mar 2014 | 01:57 (night) | 0.419 ± 0.089 |
+| 9 Jul 2014 | 01:22 (night) | 0.653 ± 0.121 |
+| 24 Apr 2016 | 23:55 (night) | 0.502 ± 0.097 |
+| 15 Dec 2019 | 11:20 (day) | 0.067 ± 0.167 |
+| 26 Dec 2019 | 23:56 (night) | 0.520 ± 0.109 |
+| 12 Jan 2020 | 12:25 (day) | 0.036 ± 0.147 |
+
+: Single runs in northern summer. Values are adjusted for the seasonal change in air pressure; ± is one standard error. From Table 2 of Webster et al. (2021).
+
+![Methane in single rover runs, at night (blue circles) and by day (orange squares), all in northern summer. Vertical lines show ±1 standard error. Own re-plot of values in Table 2 of Webster et al. (2021), *Astronomy & Astrophysics*, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The dashed line is the best 2σ upper limit of the orbiter (clear northern summer, high latitudes) from Montmessin et al. (2021), also CC BY 4.0. It applies to different air (high above the ground, at sunrise or sunset, mostly far from Gale), so it is drawn only to show the size of the numbers.](figures/mars_methane_tls_runs.svg){fig-alt="Dot chart of six rover runs. Four night runs between 2014 and 2019 lie between 0.42 and 0.65 ppbv. Two day runs in December 2019 and January 2020 lie at 0.07 and 0.04 ppbv, with error bars that reach below zero. A dashed line at 0.02 ppbv marks the orbiter limit." width="100%"}
+
+The authors combine these runs into two averages [@webster2021, Abstract]:
+
+- **Night:** 0.52 ± 0.10 ppbv, from four runs.
+- **Day:** 0.05 ± 0.22 ppbv, from two runs. This range includes zero, so no methane was detected in the daytime.
+
+The authors give both ranges as 95% confidence intervals.
+
+### The orbiter
+
+ACS detected no methane in any of its 640 observations. Its best results came in the clear northern summer: upper limits of about **10 pptv at 1σ**, or **20 pptv at 2σ**. Over the whole year, the smallest limits averaged 20 pptv; the authors do not give a confidence level for this average [@montmessin2021, Abstract].
+
+The orbiter carries a second spectrometer, NOMAD. It also found no methane, but its limits are less strict than those of ACS [@knutsen2021; @escuderojimenez2026].
+
+These best limits come with conditions:
+
+- They come from high latitudes, more than 60° north or south. Gale crater lies near the equator.
+- They apply at heights of about 10–30 km above the ground. Fewer than 10 observations reached below 5 km [@montmessin2021, Section 3.2].
+- Dust in the air made the limits weaker near the equator and in the southern spring and summer [@montmessin2021, Abstract].
+
+Nine observations came within about 600 km of Gale crater. Their limits were higher, about 100–450 pptv; the best was 100 pptv, at a height of 11 km. The paper does not say whether these limits are 1σ or 2σ [@montmessin2021, Section 3.4]. The authors state that the 1σ limits near Gale were still up to four times lower than the methane levels Curiosity usually reports in the same seasons [@montmessin2021, Abstract].
+
+### Why does the orbiter matter for Gale?
+
+The orbiter looked far from Gale and high above the ground. So why should its result matter for air inside one crater?
+
+The reason is time. Models of the chemistry of the Martian air predict that a methane molecule should last about 300 years before reactions driven by sunlight break it apart [@viscardy2025, Section 1]. Both the rover team and the orbiter team use this value in their calculations [@webster2021, Section 3; @montmessin2021, Section 4]. Over hundreds of years, winds have plenty of time to spread a gas around the whole planet. So if methane lasts that long, the amount the rover usually measures at Gale is difficult to reconcile with the low limits of the orbiter. The rover team says so itself [@webster2021, Section 1]. This is the real puzzle.
+
+### Putting the numbers side by side
+
+The two teams use different units. One ppbv (part per billion by volume) equals 1000 pptv (parts per trillion). So the rover's night average, 0.52 ppbv, is 520 pptv. The orbiter's 2σ limit, 20 pptv, is 0.020 ppbv. The orbiter team states that the mean of its best limits is ten times below the smallest amounts of methane that Curiosity has reported [@montmessin2021, Section 5].
+
+But did the two instruments measure the same thing? The table compares them.
+
+| | Rover (TLS on Curiosity) | Orbiter (ACS on the Trace Gas Orbiter) |
+|---|---|---|
+| What is measured | Methane in one sample of air, in a closed cell | Methane along a long path of sunlight through the atmosphere |
+| Where | Floor of Gale crater | All over Mars; best limits above 60° latitude; nine observations within about 600 km of Gale |
+| Height | Near the ground | Best at about 10–30 km; below 5 km in fewer than 10 observations |
+| Time of day | Night runs started 23:55–01:57; day runs at 11:20 and 12:25 | Sunrise or sunset |
+| Season and years | Northern summer, 2014–2020 | April 2018 to November 2020; best limits in clear northern summer |
+| Result | Night: 0.52 ± 0.10 ppbv; day: 0.05 ± 0.22 ppbv | No methane detected |
+| What the number means | A measured amount, with a 95% confidence interval | An upper limit: about 10 pptv at 1σ, 20 pptv at 2σ |
+
+Our reading of this table: the two instruments never measured the same air, at the same place, height and time.
+
+## 4. So, can both be right?
+
+**Possibly. But each way of making them agree depends on something that has not yet been shown.** The papers offer two main explanations.
+
+### Explanation 1: the methane is real, but stays near the ground
+
+This is the explanation of Webster and colleagues, the TLS team. They suggest that methane seeps slowly out of the ground. At night, the air near the ground stays in a shallow layer that does not mix upwards, and winds flowing down the crater walls keep the methane inside the crater. In the daytime, the air mixes higher and winds carry the methane out of the crater, so it becomes too dilute to detect. Computer models of the air in Gale crater support this picture [@webster2021, Section 3]. The authors state that the daytime non-detections agree with the results of the orbiter [@webster2021, Abstract].
+
+**What it needs.** Trapping at night is not enough on its own, because of the 300-year problem above. The authors state that some fast process must be destroying or trapping methane in the lower atmosphere of Mars. No such process has been identified. Without one, they calculate that only an area about 1.5 times the size of the Gale crater region could be releasing methane [@webster2021, Section 3].
+
+The orbiter team discussed the same night-trapping idea, in the form first modelled by Moores and colleagues in 2019, and finds it harder to accept with its new limits. Montmessin and colleagues argue that it would need Gale to be the only place on Mars that releases methane. They put the chance that Curiosity landed in exactly that place at about 1 in 5000. They also conclude that methane released at Gale could be no older than about 10 Mars years [@montmessin2021, Sections 4 and 5]. They add that detailed models of the air flow around Gale are still needed [@montmessin2021, Section 4].
+
+### Explanation 2: the methane comes from inside the instrument
+
+This is the explanation of Viscardy and colleagues. It asks a different question: is the methane really from the sample of Mars air? They report that the gas in the foreoptics chamber usually contained methane at levels 1000 to 10 000 times higher than the levels reported in the sample cell [@viscardy2025, Section 3.1]. A simple calculation then shows that a leak of less than 0.1% of the chamber's air would be enough to give the rover's values, and the pressure change would be too small to notice. A model of gas slowly passing through the rubber seal between the two compartments supports this picture [@viscardy2025, Sections 3.3 and 6]. The authors state that their estimates do not prove that the methane in the cell came from the chamber [@viscardy2025, Section 3.4].
+
+Their overall conclusion is that the methane may come from the rover itself, most likely from this leak, or may be an artefact of underestimated uncertainties, or both [@viscardy2025, Section 7].
+
+The authors also looked at how the methane values changed during each run. In the 18 published experiments, the values rose more often than they fell, in about two runs out of three. They say this may support the idea of a leak, but also that the trend in any single run cannot prove or rule out a leak [@viscardy2025, Section 6.3].
+
+**What it needs.** A leak that the checks of the TLS team did not see. The TLS team reports no evidence of an important leak (see Section 2). A leak would also have to explain why the two daytime runs, made with the same procedure, gave lower values than the night runs.
+
+Our reading: if a leak explains all of the signal, the rover's readings would tell us nothing about the air of Mars, and there would be no conflict with the orbiter.
+
+Notice what kind of question this is. It is about **contamination**: methane added by the instrument. It is not about which natural process on Mars could make methane. These are two different questions, and this case keeps them apart.
+
+### Try it yourself: a big store and a small leak
+
+::: {.whatif}
+*Teaching model with made-up numbers. It does not recalculate any result from the papers, and it does not show that a leak happened.*
+
+Imagine that the instrument reads **0.5 units** of methane in the sample cell, like a night reading. Next to the cell, the chamber holds **500 units**, a thousand times more.
+
+Move the slider to choose what share of the chamber's methane leaks into the cell during a measurement. The reading stays the same. The model shows how much of it would then come from the leak, and how much from Mars air.
+
+```{=html}
+<div class="whatif-widget" id="leak-model">
+  <label for="leakShare" class="whatif-label">Leak: <strong><span id="leakShareOut">0.00</span>% of the chamber's methane</strong></label>
+  <input type="range" id="leakShare" min="0" max="10" step="1" value="0" aria-describedby="leakResult">
+  <div class="whatif-result" id="leakResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="leakPartOut">0%</div>
+    <div class="whatif-caption">of the reading comes from the leak (reading: 0.5 units)<br><span id="leakMsgOut">All of the reading comes from Mars air.</span></div>
+  </div>
+  <svg id="leakChart" viewBox="0 0 300 112" width="100%" style="max-width:460px" role="img" aria-label="Bar showing how the reading splits between Mars air and the leak"></svg>
+  <table class="whatif-table">
+    <thead><tr><th></th><th>Units</th></tr></thead>
+    <tbody>
+      <tr><td>From Mars air</td><td id="tMars">0.50</td></tr>
+      <tr><td>From the leak</td><td id="tLeak">0.00</td></tr>
+      <tr><td>Reading</td><td>0.50</td></tr>
+    </tbody>
+  </table>
+</div>
+<script>
+(function () {
+  var READING = 0.5, STORE = 500;
+  var LEFT = 4, TOP = 28, BH = 40, PW = 292;
+  var BLUE = "#257de0", ORANGE = "#e8601c", INK = "#191919";
+  function fmt(v) { return v.toFixed(2); }
+  function render(step) {
+    var share = step / 100;                       /* percent of the store, 0.00 to 0.10 */
+    var leak = Math.min(STORE * share / 100, READING);
+    var mars = READING - leak;
+    var part = Math.round(leak / READING * 100);
+    var msg = part === 0 ? "All of the reading comes from Mars air."
+      : part < 50 ? "Most of the reading still comes from Mars air."
+      : part === 50 ? "Half of the reading comes from the leak."
+      : part < 100 ? "Most of the reading now comes from the leak."
+      : "The leak alone explains the whole reading. Mars air adds nothing.";
+    document.getElementById("leakShareOut").textContent = share.toFixed(2);
+    document.getElementById("leakShare").setAttribute("aria-valuetext", share.toFixed(2) + " percent of the chamber's methane");
+    document.getElementById("leakPartOut").textContent = part + "%";
+    document.getElementById("leakMsgOut").textContent = msg;
+    document.getElementById("tMars").textContent = fmt(mars);
+    document.getElementById("tLeak").textContent = fmt(leak);
+    var wM = PW * mars / READING, wL = PW * leak / READING, svg = "";
+    svg += '<text x="' + LEFT + '" y="18" font-size="14" fill="' + INK + '">Reading in the sample cell: 0.5 units</text>';
+    if (wM > 0) svg += '<rect x="' + LEFT + '" y="' + TOP + '" width="' + Math.max(wM - (wL > 0 ? 2 : 0), 0) + '" height="' + BH + '" rx="4" fill="' + BLUE + '"><title>From Mars air: ' + fmt(mars) + ' units</title></rect>';
+    if (wL > 0) svg += '<rect x="' + (LEFT + wM) + '" y="' + TOP + '" width="' + wL + '" height="' + BH + '" rx="4" fill="' + ORANGE + '"><title>From the leak: ' + fmt(leak) + ' units</title></rect>';
+    var ly = TOP + BH + 26;
+    svg += '<rect x="' + LEFT + '" y="' + (ly - 11) + '" width="12" height="12" rx="2" fill="' + BLUE + '"/>';
+    svg += '<text x="' + (LEFT + 18) + '" y="' + ly + '" font-size="14" fill="' + INK + '">From Mars air</text>';
+    svg += '<rect x="' + (LEFT + 130) + '" y="' + (ly - 11) + '" width="12" height="12" rx="2" fill="' + ORANGE + '"/>';
+    svg += '<text x="' + (LEFT + 148) + '" y="' + ly + '" font-size="14" fill="' + INK + '">From the leak</text>';
+    var chart = document.getElementById("leakChart");
+    chart.innerHTML = svg;
+    chart.setAttribute("aria-label", "Bar chart. Of a reading of 0.5 units, " + fmt(mars) + " units come from Mars air and " + fmt(leak) + " units from the leak.");
+  }
+  var slider = document.getElementById("leakShare");
+  slider.addEventListener("input", function () { render(parseInt(slider.value, 10)); });
+  render(parseInt(slider.value, 10));
+})();
+</script>
+```
+
+**What to notice:** a leak of only 0.1% of the chamber's methane gives the same reading as methane in the Mars air. The instrument sees only the total, so the reading alone cannot tell the two apart. This model does not show that a leak happened; the TLS team reports no evidence of one. It shows why a test that can separate the two is needed.
+:::
+
+### What the evidence shows, and what it does not show
+
+What the evidence shows:
+
+- In the same northern summer, the rover's night readings were higher than its day readings [@webster2021, Table 2].
+- The orbiter found no methane above its limits, at the places, heights and times it looked [@montmessin2021].
+
+What the evidence does not show:
+
+- That the rover's methane is in the air of Mars. The three absorption lines disagree, and an instrument leak has been proposed. The test that could settle this has not been published.
+- That there is no methane near the ground at night in Gale crater. The orbiter's limits do not cover that air.
+- Anything about life. Even if the methane is real, these papers do not test where it came from.
+
+### Who is right?
+
+The published papers do not settle this, and this page does not choose a winner. When we checked (8 December 2026), we found no published reply to Viscardy and colleagues, and no published result of their proposed test.
+
+The TLS team is preparing an answer. In December 2026 it released a dataset that it describes as part of a reply paper with new measurements [@webster2026data]. That paper had not been published when we checked, so its results are not used here. This page will be updated when it appears.
+
+### What could change the answer?
+
+- **The two-night test.** Viscardy and colleagues propose keeping the same sample of Mars air sealed in the cell and measuring it on two different nights. Methane that came in with the Mars air should not grow in a sealed sample. But if methane leaks in from the chamber, their model predicts clearly more methane on the second night, and they state that one day between the two measurements should be enough to confirm or rule out the leak [@viscardy2025, Section 7]. This matters because, as the authors note, no upcoming Mars mission is planned that could add new measurements of the atmosphere to settle the question [@viscardy2025, Section 1].
+- **More orbiter measurements.** Montmessin and colleagues state that more ACS measurements in the aphelion season, when Mars is farthest from the Sun and observing conditions are best, should help to find the cause of the disagreement [@montmessin2021, Section 5].
+- **The reply of the TLS team.** Its new measurements, once published, may test the leak idea directly.
+
+If the signal is confirmed, [when was the gas made?](../../concepts/was-life-here-or-is-it-active-now.qmd#methane) explains what would help distinguish fresh methane production from release of gas made earlier.
+
+### What does this say about life?
+
+**Nothing yet.** First, the methane must be shown to be in the air of Mars. Even then, living things and reactions between rock and water can both make methane, so its source would still be open. Viscardy and colleagues state that their aim was to check how reliable the detections are, not to explain how methane behaves on Mars [@viscardy2025, Section 1].
+
+::: {.techlink}
+**How could the source of the methane be traced?** See [Isotope analysis](../../techniques/isotope-analysis.qmd#mars).
+:::
+
+See [how far the evidence reaches](../../concepts/signal-identity-source-biology.qmd#mars-methane): for the rover, the first step, the signal, is still open.
+
+::: {.techlink}
+**What could make the rover's "yes" or the orbiter's "no" wrong?** See [Look-alikes and misses](../../concepts/look-alikes-and-misses.qmd#two-ways).
+:::
+
+The [Earth ozone case](../earth-as-an-exoplanet/index.qmd#biology) follows the same question about a gas’s source after the gas has been identified.
+
+## What this case teaches
+
+- A non-detection covers only what the instrument could see: where, when and how high it looked.
+- Before calling two results a contradiction, check that they measured the same thing.
+- Ask whether a signal comes from the sample or from the instrument. Keep that question apart from the question of which process made it.
+- When giving an upper limit, include the study's uncertainty rule, such as 1σ or 2σ in this case.
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Methane | A simple gas made of one carbon atom and four hydrogen atoms. |
+| ppbv | Parts per billion by volume: how many methane molecules there are in every billion molecules of air. |
+| pptv | Parts per trillion by volume. 1 ppbv = 1000 pptv. |
+| Gale crater | The large crater on Mars where the Curiosity rover works. |
+| Rover | A vehicle that drives on the surface of a planet. |
+| Orbiter | A spacecraft that circles a planet. |
+| SAM and TLS | SAM is the small laboratory on Curiosity. TLS is its laser instrument that measures methane. |
+| ACS | The instrument on the Trace Gas Orbiter that searched for methane. |
+| Spectrometer | An instrument that measures how much light a sample absorbs at each wavelength. [More](../../techniques/laser-absorption-spectroscopy.qmd) |
+| Absorption line | A narrow wavelength at which a gas absorbs light. Each gas has its own pattern of lines. [More](../../techniques/laser-absorption-spectroscopy.qmd#idea) |
+| Molecular sieve | A material that holds back some molecules, here carbon dioxide, and lets others through. |
+| Sample cell | The closed space in the instrument that holds the air sample during a measurement. [More](../../techniques/laser-absorption-spectroscopy.qmd#tls) |
+| Foreoptics chamber | The compartment next to the sample cell that holds the laser. [More](../../techniques/laser-absorption-spectroscopy.qmd#empty-cell) |
+| Solar occultation | Measuring sunlight that passes through a planet's atmosphere at sunrise or sunset. [More](../../techniques/solar-occultation.qmd) |
+| Upper limit | A bound on the amount, set using the observations and a stated uncertainty rule. [More](../../concepts/detection-limits-upper-limits-and-blanks.qmd#mars-upper-limits) |
+| 1σ and 2σ (sigma) | One and two times the adjusted uncertainty in the orbiter team's methane estimate. [More](../../concepts/how-sure-sigma-and-significance.qmd#error-bars) |
+| Standard error | How uncertain an average or a single measured value is. |
+| 95% confidence interval | A range that is expected to contain the true value in 95 out of 100 repeated studies. [More](../../concepts/how-sure-sigma-and-significance.qmd#error-bars) |
+| Non-detection | A measurement that did not find a signal clearly above its uncertainty. |
+| Contamination | Unwanted material added by people, equipment or the instrument itself. |
+| Lifetime | How long a molecule lasts, on average, before it is broken down. |
+| Northern summer | The season when the northern half of Mars is tilted towards the Sun. |
+| Aphelion | The point in the orbit of Mars farthest from the Sun. |
+| Model | A calculation that describes how something might work, used to test an idea. |
+
+## Check the evidence
+
+All results and numbers on this page come from three papers: Webster et al. (2021), Montmessin et al. (2021) and Viscardy, Catling and Zahnle (2025), except the made-up numbers in the "Try it yourself" model. The figure is our own re-plot of Table 2 in Webster et al. (2021). One sentence draws on two later studies with the NOMAD instrument, and one on a dataset released by the TLS team. General explanations, such as what an upper limit is, are standard background. All claims were checked against the published versions on 8 December 2026. [Download the full claim table (CSV)](claims.csv).
+
+Two notes on the sources:
+
+- Webster et al. (2021) are not fully consistent about the night average. The abstract says it comes from four runs and gives a 95% confidence interval; the caption of their Figure 1 says five runs and two standard errors. The four runs in our table reproduce the reported average of 0.52 ppbv.
+- The upper limits of Montmessin et al. (2021) are given here exactly as the authors define them, at 1σ or 2σ where the authors state the level, and without a level where they do not.
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where in the paper |
+|---|---|---|---|
+| MET-030 | Methane seen as a possible sign of life or of geological activity | Reported | Montmessin, Section 1 |
+| MET-001 | TLS measures near-surface air at Gale; CO₂ removed, about 25× enrichment; full minus empty cell | Reported | Webster, Section 2 |
+| MET-032 | Three absorption lines combined into one value | Reported | Webster, Appendix B |
+| MET-039 | New runs, day and night, used the same procedure | Reported | Webster, Section 2.1 |
+| MET-035 | Values of the four northern-summer night runs | Reported | Webster, Table 2 |
+| MET-002 | Values of the two daytime runs | Reported | Webster, Table 2 |
+| MET-007 | Day–night–day sequence, Dec 2019 to Jan 2020 | Reported | Webster, Table 2 |
+| MET-004 | Night: 0.52 ± 0.10 ppbv (95% CI), four runs | Reported | Webster, Abstract |
+| MET-003 | Day: 0.05 ± 0.22 ppbv (95% CI), two runs | Reported | Webster, Abstract |
+| MET-005 | Four runs reproduce the reported night average | Derived (our arithmetic) | Webster, Table 2 |
+| MET-006 | Abstract and Figure 1 caption differ (four vs five runs) | Reported | Webster, Abstract; Fig. 1 |
+| MET-009 | Foreoptics methane about 1–2 nmol; no evidence of an important leak | Reported | Webster, Section 2.3 |
+| MET-027 | Earth air leaked into the foreoptics chamber before launch | Reported | Viscardy, Section 2 |
+| MET-024 | Three lines disagree in five experiments; uncertainty likely underestimated | Authors' interpretation | Viscardy, Sections 4–5 |
+| MET-045 | Line values for the 26 Dec 2019 run: 0.35, 0.22, 0.87 ppbv | Reported | Viscardy, Section 4; Fig. 4 |
+| MET-014 | 640 ACS solar occultations, Apr 2018 to Nov 2020; no methane detected | Reported | Montmessin, Abstract; Section 2.1 |
+| MET-015 | Upper limits about 10 pptv (1σ), 20 pptv (2σ); annual mean of smallest limits 20 pptv | Reported | Montmessin, Abstract |
+| MET-016 | How the upper limit is defined and tested | Reported | Montmessin, Section 2.3 |
+| MET-017 | Best at 10–30 km; below 5 km in fewer than 10 observations; dust | Reported | Montmessin, Abstract; Section 3.2 |
+| MET-040 | NOMAD also found no methane, with less strict limits | Reported | Knutsen 2021; Escudero-Jiménez 2026 (abstracts) |
+| MET-018 | Nine observations near Gale, about 100–450 pptv | Reported | Montmessin, Abstract; Section 3.4 |
+| MET-044 | Confidence level not stated for the near-Gale limits and the annual mean | Not reported | Montmessin, Abstract; Section 3.4 |
+| MET-036 | Models predict a methane lifetime of about 300 years; both teams use it | Reported | Viscardy, Section 1; Webster, Section 3; Montmessin, Section 4 |
+| MET-038 | With a 300-year lifetime, Curiosity's usual values are hard to reconcile with the orbiter limits | Reported | Viscardy, Section 1; Webster |
+| MET-034 | Unit conversion ppbv to pptv | Derived (our arithmetic) | — |
+| MET-019 | Best limits ten times below the smallest Curiosity values | Reported | Montmessin, Section 5 |
+| MET-031 | The two instruments sampled different air | Our reading | Webster, Table 2; Montmessin, Sections 2–3 |
+| MET-011 | Night-time trapping near the ground, daytime mixing | Authors' interpretation | Webster, Section 3 |
+| MET-013 | Daytime non-detections agree with the orbiter | Authors' interpretation | Webster, Abstract |
+| MET-012 | A fast destruction or trapping process is required | Authors' interpretation | Webster, Section 3 |
+| MET-020 | Reconciliation harder; Gale as the only source; 1 in 5000 | Authors' interpretation | Montmessin, Sections 4–5 |
+| MET-021 | Night-trapping idea further limited; air-flow models needed | Authors' interpretation | Montmessin, Section 4 |
+| MET-022 | Foreoptics methane 1000–10 000 times the cell values | Reported | Viscardy, Section 3.1 |
+| MET-023 | A leak below 0.1% would be enough; not shown by pressure; not proof | Authors' interpretation | Viscardy, Sections 3.3, 3.4, 6 |
+| MET-046 | Overall conclusion: leak, underestimated uncertainty, or both | Authors' interpretation | Viscardy, Section 7 |
+| MET-041 | Values rose during about two runs in three; may support a leak | Authors' interpretation | Viscardy, Section 6.3 |
+| MET-028 | No published reply found (8 Dec 2026) | Not reported | Our search of Crossref, the publisher record and the web |
+| MET-043 | TLS team dataset released for a reply paper, not yet published | Reported | Zenodo record (Dec 2026) |
+| MET-025 | Two-night test on the same sealed sample; more methane on night 2 would point to a leak | Proposed test (authors) | Viscardy, Section 7; Fig. 7 |
+| MET-042 | No upcoming mission planned to add new atmospheric measurements | Reported | Viscardy, Section 1 |
+| MET-033 | Future ACS measurements in the aphelion season | Proposed test (authors) | Montmessin, Section 5 |
+| MET-026 | Aim: check reliability, not explain methane behaviour | Reported | Viscardy, Section 1 |
+
+</details>
+
+**About the figure and the sources.** The figure on this page is not copied from a paper. We drew it ourselves from the numbers in Table 2 of Webster et al. (2021), and added one number, the orbiter limit, from Montmessin et al. (2021). Both papers are published under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). In simple words, this licence lets anyone copy, share and change the content of the papers, also on a website like this one, on three conditions: name the authors and the paper, link to the licence, and say what was changed. The caption of the figure does all three: it names both papers, links the licence and says that the figure is our own re-plot. Our use of these papers does not mean that the authors support this page.
+
+Viscardy et al. (2025) use a different licence, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). It has the same conditions, plus one more: the content may be reused only for non-commercial purposes. This page reports facts and numbers from that paper in our own words, with a citation each time, but it does not show any of its figures.
+
+We found no corrections to any of the three papers.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

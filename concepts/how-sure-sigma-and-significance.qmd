@@ -1,0 +1,184 @@
+---
+title: "How sure? Sigma and significance"
+subtitle: "What a number like 3σ tells us, and what it does not"
+---
+
+## The question
+
+Several pages of the Casebook give a number with the Greek letter σ (sigma), and other sciences use it too:
+
+- On Mars, the orbiter set limits on methane "at 1σ" and "at 2σ" [@montmessin2021, Abstract].
+- On the planet WASP-39 b, carbon dioxide was found "at 26σ" [@ers2023co2, Abstract].
+- On the planet K2-18 b, a model with the gases DMS and DMDS was preferred "at 3.2σ" over the same model without them [@madhusudhan2025, Sec. 3.2].
+- In particle physics, an effect is said to qualify as a discovery at 5σ [@pdg2024, Ch. 40, Sec. 40.3.2].
+
+What does such a number tell us? How often could chance alone produce it? And why can two σ values from different studies not always be compared? This page explains, with examples from the cases.
+
+## What σ means {#sigma}
+
+Measure the same thing many times and the results will not all be the same. They scatter around a middle value. The **standard deviation**, written σ, is the usual size of that scatter. Most results land close to the middle, and results far from it are rare.
+
+For the most common shape of scatter, the bell-shaped **normal distribution**, the shares are fixed. About 68.3% of results lie within 1σ of the middle, 95.4% within 2σ, and 99.7% within 3σ [@pdg2024, Ch. 40, Table 40.1].
+
+![How far from the middle results fall, when the scatter has a normal (bell) shape. The brackets show the share of results within 1σ, 2σ and 3σ of the middle. Results beyond 3σ, on either side, happen about once in 370 tries. Own drawing. The shares are our arithmetic from Table 40.1 of the Particle Data Group statistics review [@pdg2024], published under CC BY 4.0.](figures/sigma_bell.svg){fig-alt="A bell-shaped curve with the middle marked. Shaded bands show 1, 2 and 3 sigma on each side. Brackets below the axis read: 68.3 percent of results within plus or minus 1 sigma, 95.4 percent within 2 sigma, 99.7 percent within 3 sigma. A note says that beyond 3 sigma is about 1 in 370, and that 5 sigma lies far off the drawing, about 1 in 1.7 million on both sides together." width="100%"}
+
+## From σ to chance {#chance}
+
+Now turn the question around. Suppose there is **nothing there**: no gas, no particle, only noise. How often would noise alone give a result this far from the middle? That chance is called a **p-value**.
+
+| Distance from the middle | Chance that noise alone goes this far, on either side | About 1 in … |
+|---|---|---|
+| 1σ | 0.3173 | 3 |
+| 2σ | 0.0455 | 22 |
+| 3σ | 0.0027 | 370 |
+| 5σ | 0.00000057 | 1.7 million |
+
+: Chance of a result at least this far from the middle, in either direction, when only noise is present. Values from Table 40.1 of the Particle Data Group statistics review [@pdg2024, Ch. 40, Sec. 40.4.2.2]. The last column is our arithmetic.
+
+The table counts results on **both sides** of the middle. Often only one side matters, for example when a signal can only add light, not remove it. Then the chance is half as large. At 5σ, the one-sided chance is 2.87 × 10⁻⁷, about 1 in 3.5 million. Particle physicists use this level as the point at which an effect is said to qualify as a discovery [@pdg2024, Ch. 40, Sec. 40.3.2].
+
+The team that reported DMS on K2-18 b called its result of about 3σ the lower end of what is usually required for scientific evidence, and asked for more observations [@madhusudhan2025, Sec. 4.3]. At the other end, carbon dioxide on WASP-39 b was reported at 26σ [@ers2023co2, Abstract]. Both of these numbers come from comparing two models, which is explained [below](#models).
+
+## Not all error bars are the same {#error-bars}
+
+A "±" after a number, or a bar on a graph, can mean different things. The Mars case shows three of them:
+
+- The rover team gives each methane result **± one standard error**: how uncertain that one value is [@webster2021, Table 2].
+- For its averages, the same team gives a **95% confidence interval**: a range that is expected to contain the true value in 95 out of 100 repeated studies [@webster2021, Abstract].
+- The orbiter team found no methane. It gives **upper limits at 1σ and 2σ**: bounds on how much methane could still be present, worked out with one and two times its uncertainty. That uncertainty was first adjusted upwards where the fit was poor. The authors note that, because of this adjustment, their 1σ and 2σ limits correspond to 1.5σ and 3σ in some other studies [@montmessin2021, Section 2.3].
+
+So the same "2" can mean different things. Before two numbers are compared, check which kind of error bar or limit each one uses. See also [when a weak signal counts as detected](detection-limits-upper-limits-and-blanks.qmd#detection) and [what the Mars upper limit covers](detection-limits-upper-limits-and-blanks.qmd#mars-upper-limits).
+
+## Looking in many places {#many-places}
+
+Noise alone lands more than 2σ above the middle about once in 44 tries (one side only: half of the 0.0455 in the table). That sounds rare. But if you search in 100 places, about two of them will pass 2σ by chance alone, even when nothing is there. Physicists call this the **look-elsewhere effect**. The chance of a fluke somewhere in the whole search can be much larger than the chance at any one place [@pdg2024, Ch. 40, Sec. 40.3.2.2].
+
+### Try it yourself: flukes in the noise
+
+::: {.whatif}
+*Teaching model with made-up numbers. It contains no signal at all, and it does not use data from any case.*
+
+Each dot is one channel, for example one wavelength or one molecule tested. All the values are pure noise, centred on zero, with σ = 1. Choose how many channels to search, and the threshold. A channel counts as a fluke when it lies above the threshold line (one side only).
+
+```{=html}
+<div class="whatif-widget" id="fluke-model">
+  <label for="flukeN" class="whatif-label">Channels searched: <strong><span id="flukeNOut">100</span></strong></label>
+  <input type="range" id="flukeN" min="0" max="5" step="1" value="3" aria-describedby="flukeResult">
+  <div style="margin:0.4rem 0 0.2rem">Threshold:
+    <label style="margin-left:0.6rem"><input type="radio" name="flukeT" value="2" checked> 2σ</label>
+    <label style="margin-left:0.6rem"><input type="radio" name="flukeT" value="3"> 3σ</label>
+  </div>
+  <div class="whatif-result" id="flukeResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="flukeCountOut">0</div>
+    <div class="whatif-caption">channels pass the threshold, although there is no signal<br><span id="flukeMsgOut"></span></div>
+  </div>
+  <svg id="flukeChart" viewBox="0 0 320 182" width="100%" style="max-width:480px" role="img" aria-label="Dots for noise channels, with the threshold line"></svg>
+</div>
+<script>
+(function () {
+  /* Fixed made-up noise: seeded generator, so every reader sees the same values. */
+  function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  var rnd = mulberry32(20261418), X = [];
+  while (X.length < 500) {
+    var u = rnd(), v = rnd();
+    if (u <= 0) continue;
+    var r = Math.sqrt(-2 * Math.log(u));
+    X.push(r * Math.cos(2 * Math.PI * v)); X.push(r * Math.sin(2 * Math.PI * v));
+  }
+  var NS = [10, 20, 50, 100, 200, 500];
+  var TAIL = { 2: 0.02275, 3: 0.00135 };       /* one-sided: half of PDG Table 40.1 */
+  var L = 30, R = 312, T = 22, B = 152, YMAX = 4;
+  var BLUE = "#257de0", ORANGE = "#e8601c", INK2 = "#5e5e5e", GREY = "#b4b4b4";
+  function yp(v) { return T + (YMAX - Math.max(-YMAX, Math.min(YMAX, v))) / (2 * YMAX) * (B - T); }
+  function render() {
+    var n = NS[parseInt(document.getElementById("flukeN").value, 10)];
+    var th = parseInt(document.querySelector('input[name="flukeT"]:checked').value, 10);
+    var count = 0, g = "";
+    g += '<line x1="' + L + '" y1="' + yp(0) + '" x2="' + R + '" y2="' + yp(0) + '" stroke="' + INK2 + '" stroke-dasharray="3 3"/>';
+    g += '<line x1="' + L + '" y1="' + yp(th) + '" x2="' + R + '" y2="' + yp(th) + '" stroke="' + ORANGE + '" stroke-width="1.5"/>';
+    g += '<text x="' + (R) + '" y="13" font-size="12" text-anchor="end" fill="#c1480a">threshold: ' + th + 'σ</text>';
+    [-3, 0, 3].forEach(function (v) { g += '<text x="' + (L - 4) + '" y="' + (yp(v) + 3) + '" font-size="12" text-anchor="end" fill="' + INK2 + '">' + (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v) + 'σ</text>'; });
+    for (var i = 0; i < n; i++) {
+      var x = L + (i + 0.5) / n * (R - L), hit = X[i] > th;
+      if (hit) count++;
+      g += '<circle cx="' + x.toFixed(1) + '" cy="' + yp(X[i]).toFixed(1) + '" r="' + (n > 200 ? 1.4 : 2.2) + '" fill="' + (hit ? ORANGE : GREY) + '"/>';
+    }
+    g += '<text x="' + ((L + R) / 2) + '" y="' + (B + 16) + '" font-size="12" fill="' + INK2 + '" text-anchor="middle">Channels searched (made-up noise, no signal)</text>';
+    var exp = n * TAIL[th];
+    document.getElementById("flukeNOut").textContent = n;
+    document.getElementById("flukeN").setAttribute("aria-valuetext", n + " channels");
+    document.getElementById("flukeCountOut").textContent = count;
+    document.getElementById("flukeMsgOut").textContent = "Expected by chance alone: about " + (exp < 1 ? exp.toFixed(2) : exp.toFixed(1)) + " of " + n + " channels above " + th + "σ.";
+    var chart = document.getElementById("flukeChart");
+    chart.innerHTML = g;
+    chart.setAttribute("aria-label", n + " channels of pure noise; " + count + " lie above the " + th + " sigma threshold.");
+  }
+  document.getElementById("flukeN").addEventListener("input", render);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="flukeT"]'), function (el) { el.addEventListener("change", render); });
+  render();
+})();
+</script>
+```
+
+**What to notice:** with only noise, more channels give more flukes above 2σ. At 3σ, flukes become rare: here one appears among 500 channels. The count found differs a little from the expected count, as it would in any real search. A result is easier to judge when the study says how many places it searched, and allows for them.
+:::
+
+The K2-18 b case is a real example. One team added one molecule at a time to a model of the planet's air. Of 90 molecules tried, 59 were favoured at 2σ or more in one of the two ways the mid-infrared data were processed [@welbanks2025, K2-18 b case study and Methods]. The team that reported DMS later tested 661 molecules. It names the problem of many comparisons itself, as something future work should measure. It also argues that finding the same molecule in several datasets and with several programs makes a real signal more likely [@picaciamarra2026, Sec. 6.1].
+
+## σ is not the chance that a claim is true {#not-truth}
+
+A p-value answers one question: if nothing were there, how often would noise give a result like this? It is **not** the probability that the claim is true [@pdg2024, Ch. 40, Sec. 40.3.2]. A 3σ result does not mean "99.7% sure that the gas is there".
+
+The same holds for comparisons between models. One team in the K2-18 b debate stresses that such a comparison shows only how well one model fits compared with another. Its result should not be read as the probability that a gas has been detected [@welbanks2025, Introduction and "Model Comparison Alone Is Not Detection"].
+
+## Comparing two models {#models}
+
+Many studies of planets do not ask "is this different from noise?" Instead, they compare two **models**: calculations of what the data should look like, for example one with a gas and one without it. The result is a **Bayes factor**: a number that says how much the data shift the odds from one model towards the other [@pdg2024, Ch. 40, Sec. 40.3.4]. Scientists often give its natural logarithm, written ln B.
+
+Teams then describe a Bayes factor in one of two ways:
+
+- **In words.** Taylor uses a common scale on which a ln B between 1 and 2.5 counts as "weak evidence" [@taylor2025, Sec. 3]. The team that reported DMS uses a threshold of ln B 2.0, which it sets below the usual 2.5 for "moderate" evidence, to allow for an uncertainty of about 0.5 [@picaciamarra2026, Sec. 3.2.1].
+- **As σ.** Here the numbers can differ. A widely used table turns a Bayes factor of 3 into 2σ [@luque2025, Sec. 3]. A second table gives values about 1σ lower [@fernandezrodriguez2026, Sec. 5]. One team gives no σ at all. Its authors explain that writing a Bayes factor of 3 as 2σ would be misleading, because the two do not mean the same chance of a false alarm [@luque2025, Sec. 3].
+
+So the same Bayes factor can appear as two σ values about 1σ apart, depending on the table used.
+
+## Back to the cases {#cases}
+
+| Case | Number | What it compares | How it is written |
+|---|---|---|---|
+| Methane on Mars, orbiter | About 10 pptv at 1σ, 20 pptv at 2σ | Upper limits: one and two times the adjusted uncertainty | Limits, not detections; the authors note they match 1.5σ and 3σ in some other studies |
+| Methane on Mars, rover | Night average 0.52 ± 0.10 ppbv | A measured amount | 95% confidence interval |
+| K2-18 b, claiming team | 3.4σ | Four-gas model against a flat line | σ from a Bayes factor |
+| K2-18 b, claiming team | 3.2σ | Model with DMS and DMDS against the same model without them | σ from a Bayes factor |
+| K2-18 b, Schmidt and colleagues | At best 2.2σ (Bayes factor 3.9) | Model with DMS against the same model without it, near-infrared data | σ from a Bayes factor |
+| K2-18 b, Taylor | About 2σ (ln B 1.21) | Bump shapes not tied to any gas, against a flat line | ln B and σ; "weak evidence" |
+| Venus, claiming team (JCMT, baseline as a sum of regular waves) | 4.8σ; about 3σ | A 20 ppb model line added to the fitted baseline, against two measures of the noise: the uncertainty of the baseline at that point, or the spread of the ripples | σ from the depth of a model line and a noise estimate; the second uses the definition of Snellen and colleagues |
+| WASP-39 b, JWST team | 26σ (ln B 340.5) | A bump shape against a flat line, fitted to what was left after removing a model without carbon dioxide | σ from a Bayes factor |
+
+: What some of the σ values in the Casebook compare. Sources: Montmessin et al. 2021 (Abstract, Section 2.3); Webster et al. 2021 (Abstract); Madhusudhan et al. 2025 (Sec. 3.1–3.2); Schmidt et al. 2025 (Sec. 4.1.1, 4.2.1); Taylor 2025 (Sec. 3); JWST ERS Team 2023 (Methods, "Quantifying feature detection significance"); Greaves et al., Addendum, arXiv 2012.05844 (Fourier section and Fig. 2).
+
+**Our reading.** Two σ values can be compared only when they answer the same question in the same way: the same pair of models, the same kind of limit, and the same table. The WASP-39 b and Taylor rows ask a similar question: a bump against a flat line. Even if their tables differed by about 1σ, 26σ and about 2σ would still be very far apart. In the K2-18 b debate, the values compare different things and use different tables, so a 3.2σ and a 2.2σ cannot simply be ranked. See [the analyses side by side](../cases/k2-18b-dms/index.qmd#side-by-side) on the K2-18 b page. The Venus row shows another reason: the same model line gives 4.8σ or about 3σ, depending only on how the noise is measured. See [how the smooth level under the line was drawn](../cases/venus-phosphine/index.qmd#baseline) on the Venus page.
+
+## What this teaches
+
+Before trusting a σ value, ask:
+
+1. **Compared with what?** Noise, a flat line, or a model without the gas?
+2. **Which rule?** One side or both sides; which table turned a Bayes factor into σ; or is it an upper limit?
+3. **How many places were searched?** And did the study allow for them?
+4. **What else would need to be true?** Even a large σ says only that the data differ from noise, or that one model fits better than another. It does not say which gas made the signal or where it came from. See [the four steps from a signal to life](signal-identity-source-biology.qmd#steps).
+
+## Check the evidence
+
+The claims on this page were checked against the sources on 14 December 2026.
+
+- **Statistics.** The *Review of Particle Physics* by the Particle Data Group (Navas et al. 2024) is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The chances in the table come from its Table 40.1. The shares within 1σ, 2σ and 3σ, and the "about 1 in …" values, are our arithmetic; the 5σ value uses twice the one-sided 2.87 × 10⁻⁷ given in the same chapter [@pdg2024].
+- **K2-18 b and WASP-39 b.** The papers are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the study by Welbanks et al. is used in its arXiv version 3, under the same licence. The facts repeat claims from the [K2-18 b case](../cases/k2-18b-dms/index.qmd) and the [transmission spectroscopy page](../techniques/transmission-spectroscopy.qmd), with the same citations. The way the 26σ for WASP-39 b was worked out comes from the Methods of that paper [@madhusudhan2025; @taylor2025; @welbanks2025; @luque2025; @schmidt2025; @picaciamarra2026; @fernandezrodriguez2026; @ers2023co2].
+- **Venus.** The Addendum by Greaves and colleagues is used in its arXiv version, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The values repeat a claim from the [Venus phosphine case](../cases/venus-phosphine/index.qmd), with the same citation; they were added on 21 December 2026 [@greaves2020addendum].
+- **Methane on Mars.** Montmessin et al. (2021) and Webster et al. (2021) are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The facts repeat claims from the [Mars methane case](../cases/mars-methane/index.qmd), with the same citations [@montmessin2021; @webster2021].
+- **Drawing and teaching model.** Both are our own and show no figure or data from any paper. The model uses made-up numbers. Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

@@ -1,0 +1,230 @@
+---
+title: "Pointed shapes in 3.7-billion-year-old rocks"
+subtitle: "Did microbes build them, or did the rock bend?"
+resources:
+  - claims.csv
+---
+
+::: {.short-answer}
+**Short answer.** We do not know. The question is still open. [Read why](#so-did-microbes-build-them).
+:::
+
+
+## The question
+
+South-west Greenland holds some of the oldest sedimentary rocks on Earth. In 2016, a team of scientists reported small pointed shapes in these rocks. They said that tiny living things had built them [@nutman2016]. If this is right, the shapes are among the oldest signs of life ever found.
+
+Other scientists disagree. They say that the shapes formed much later, when the rock was squeezed and stretched.
+
+This page follows the argument in four steps:
+
+1. Where the rocks are, and what the shapes might be.
+2. What the scientists did.
+3. What they found.
+4. What it means, and what it does not mean.
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## 1. The sample: some of Earth's oldest rocks
+
+The rocks come from the Isua Supracrustal Belt in south-west Greenland. They are carbonate rocks that heat and pressure later changed. Geologists call them metacarbonates. A recent review by Westall gives the age of the Isua rocks as 3.7 to 3.8 billion years [@westall2025, sec. 2(c)]. The rocks are also cut by igneous rocks that are 3.7 billion years old, so the host rock is at least that old [@bell2026, sec. 3.2].
+
+Notice what this age tells us. It is the age of the **rock**. It is not automatically the age of the **shapes** inside it. A shape can form when the sediment is laid down, or much later, when the rock is deformed.
+
+::: {.techlink}
+**How are rocks dated, and why is the age of a rock not the age of a shape inside it?** See [Rock dating](../../techniques/rock-dating.qmd), with drawings and a teaching model of a radioactive clock. The Isua example is explained [here](../../techniques/rock-dating.qmd#isua).
+:::
+
+**What is a stromatolite?** Some microbes live together as a thin, sticky sheet on the seafloor, called a microbial mat. The mat traps sediment or helps minerals to form. Layer after layer, it can build a small mound or cone. A rock that keeps these layers is called a stromatolite. To see one, look at this [NASA photo of a layered stromatolite, about 2.7 billion years old, from Western Australia](https://science.nasa.gov/resource/tumbiana-stromatolite/).
+
+**Why does it matter?** The first team states that, if these shapes are stromatolites, they are older than the earlier best evidence of life, from rocks in Australia [@nutman2016]. Westall's review names the stromatolites of the Dresser Formation in Western Australia, about 3.48 billion years old, as the oldest known [@westall2025, sec. 2(d)(ii)].
+
+## 2. What the scientists did
+
+### The first team: looking at the rock surface
+
+Nutman and colleagues studied a rock surface that had only recently been exposed. They found small layered shapes, and they interpreted them as stromatolites [@nutman2016]. As further support, they reported two signs of a shallow sea: chemistry in the carbonate that looks like seawater, and nearby sediment layers that suggest moving water and storms [@nutman2016].
+
+### What would you check next?
+
+::: {.whatif}
+*Teaching drawing, not real data. There is no score: each choice shows what it can and cannot tell you.*
+
+![](figures/isua_surface_point.svg){fig-alt="Teaching drawing of a flat rock surface with a small pointed shape in the middle. Thin lines above it seem to bend over its tip."}
+
+You see this shape on a rock surface. What would you do next to find out what it really is? Open each choice to see what it can and cannot tell you.
+
+<details>
+<summary>Choice 1: Look more closely at the same surface</summary>
+
+You may see finer layers, or how the layers meet the shape. But you still see only one flat slice of the rock. A point on this surface could be the tip of a cone, or the edge of a long ridge.
+
+</details>
+
+<details>
+<summary>Choice 2: Cut the rock at a right angle to the surface</summary>
+
+This shows how the shape continues into the rock. A cone shows a point again. A long ridge shows a long band. The second team did this, as the next part explains.
+
+</details>
+
+<details>
+<summary>Choice 3: Measure how old the rock is</summary>
+
+This tells you the age of the rock, not the age of the shape. The shape may have formed when the sediment was laid down, or long after, when the rock was squeezed.
+
+</details>
+
+:::
+
+### Why the direction of a cut matters
+
+![Cut 1 runs along the rock surface. Cut 2 runs at a right angle to it. A cone shows a point in both cuts. A long ridge shows a point in cut 1 but a long band in cut 2. Drawing for teaching, not real data.](figures/isua_cone_vs_ridge.svg){fig-alt="Teaching drawing. Top row: a cone, cut in two directions, shows a point both times. Bottom row: a long ridge shows a point in the first cut and a long flat-topped band in the second cut."}
+
+A rock surface is a single flat slice through the rock. In that slice, a cone and a long ridge can look exactly the same: a point. Only a second cut, at a right angle to the first, tells them apart.
+
+### The second team: looking in three dimensions
+
+In 2018, Allwood and colleagues studied the shapes in three dimensions. They looked at the form of the shapes and at the direction in which they lie, compared with the grain of the surrounding rock. They also measured the chemistry of particular parts of the rock [@allwood2018].
+
+In 2020, a team that included Allwood (Zawaski and colleagues) mapped the site again. They cut fresh rock faces both across and along the shapes. Then they made maps of the chemical elements and of the crystals in these faces [@zawaski2020; @zawaski2020egu].
+
+## 3. What they found
+
+### The second team: ridges, not cones
+
+- **Shape.** Zawaski and colleagues report that the shapes are long, straight ridges, not cones. The ridges run in the same direction as the folds in the surrounding rock [@zawaski2020]. An independent review sums this up: the ridges look like cones only on one rock surface [@bell2026, sec. 3.2].
+- **Layers.** In their fresh cuts, they found no layers inside the shapes. They explain the layers seen on the outcrop surface as an effect of weathering [@zawaski2020; @bell2026, sec. 3.2].
+- **What is inside.** They interpret the inside of each shape as a boudin. A boudin is a stretched lump of rock (here quartz, sometimes with dolomite) that forms when layers are pulled apart during deformation [@zawaski2020].
+
+Their conclusion: the shapes formed when the rock was deformed, long after the sediment was laid down. They were probably never stromatolites [@allwood2018; @zawaski2020].
+
+### The first team: strained, but still built by life
+
+The first team does not accept this. In a reply in 2019, they point out that the Isua rocks were deformed very unevenly. In rare places with little deformation, original features survive. These features are best seen on flat rock surfaces, and they are always stretched in the third direction, along the folds [@nutman2019].
+
+In the reply, they tested these questions:
+
+- Is the outcrop in place, and of known age?
+- How much of the carbonate is original, and how much was added later?
+- Is the seawater-like chemistry really carried by the carbonate?
+- Do the shape and the fine layers fit life, or deformation?
+
+They concluded that the evidence, taken together, fits a biological origin in shallow water, and does not fit an origin from non-living processes alone [@nutman2019]. In 2021, the two teams continued the debate in a comment and a reply in the same journal [@nutman2021; @zawaski2021].
+
+In 2025, the first team published a review. They also report observations in three dimensions:
+
+- The cones become narrower in the direction in which the rock was stretched.
+- The sediment layers above them lap onto their sides in all directions.
+
+They state that the shapes can be told apart from boudins, small folds and other non-biological structures by their geometry [@vankranendonk2025]. They conclude that the shapes are real stromatolites that were strained, and that they survived in a small, less deformed part of a fold [@vankranendonk2025].
+
+So both teams agree that the rock was stretched. They disagree about what was there before the stretching.
+
+### See the photographs
+
+This page does not copy any figure. To see the real rocks, open Figure 3 of an open-access review by Westall (2025) ([open the review](https://doi.org/10.1098/rstb.2024.0106)) [@westall2025]:
+
+- **panels a–f** come from the second team's 2018 paper: panel a shows the shapes on the outcrop, and panels b–f show cut faces with signs of strain;
+- **panels g–h** come from the first team's 2019 reply: they show cut faces across the shapes, with layers that the first team reads as lapping onto them.
+
+## 4. So, did microbes build them? {#so-did-microbes-build-them}
+
+**We do not know. The question is still open.**
+
+What the evidence shows:
+
+- On the exposed rock surface, the shapes look like small cones or domes [@westall2025; @bell2026, sec. 3.2].
+- The rocks were strongly squeezed and stretched. Both teams agree on this [@nutman2019; @zawaski2020; @vankranendonk2025].
+
+What the two teams disagree about:
+
+| | Second team (Allwood; Zawaski) | First team (Nutman; Van Kranendonk) |
+|---|---|---|
+| Shape in three dimensions | Long ridges that follow the folds | Cones that narrow along the stretching direction |
+| Layers | None inside; the surface layers come from weathering | Layered shapes; sediment layers lap onto their sides |
+| When the shapes formed | Long after burial, during deformation | On the seafloor, then strained later |
+
+See [when the shape could have formed](../../concepts/was-life-here-or-is-it-active-now.qmd#isua) for how these two histories change what Isua can tell us about past life.
+
+What two independent reviews say:
+
+- Bell and Fournier (2026) write that the later observations do not rule out a biological origin, but they cast substantial doubt on it [@bell2026, sec. 3.2].
+- Westall (2025) describes the evidence from Isua as suggestive of life, but not definitive, because each sign could also have a non-living cause [@westall2025].
+
+What the evidence does not show:
+
+- That there was no life at Isua. Even if these shapes are not stromatolites, that only removes them as evidence. Other signs from Isua, such as carbon in the rocks, are studied separately [@westall2025].
+
+See [how far the evidence reaches](../../concepts/signal-identity-source-biology.qmd#isua): the open question sits at the identity step, the question of what the shapes really are.
+
+::: {.techlink}
+**How can a shape look like a sign of life without being one?** See [Look-alikes and misses](../../concepts/look-alikes-and-misses.qmd#identity).
+:::
+
+**What could change the answer?** The second team states that, in deformed rocks, the question needs a combined study of shape, rock fabric and chemistry, in three dimensions and at the right scale [@allwood2018; @zawaski2020]. Our reading is that the most useful test would bring both teams to the same best-preserved structure. They would cut it in a series of known directions and follow its fine layers through every cut.
+
+## What this case teaches
+
+- One view of a 3D object can mislead. Look from more than one direction, and check that everyone is looking at the same object.
+- A shape that looks as if life made it is a starting point, not proof. Other processes can make similar shapes.
+- Rejecting one piece of evidence is not the same as showing that there was no life.
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Sediment | Sand, mud or tiny grains that settle on the floor of a sea or lake. |
+| Sedimentary rock | Rock made from sediment that was buried and became hard. [More](../../techniques/rock-dating.qmd#bracketing) |
+| Outcrop | A place where rock is exposed at the surface. |
+| Metacarbonate | A carbonate rock (such as limestone or dolomite) that heat and pressure changed. |
+| Igneous rock | Rock that formed from molten rock. [More](../../techniques/rock-dating.qmd#rules) |
+| Microbial mat | A thin, sticky sheet of microbes that grows on a surface. |
+| Stromatolite | A layered rock structure built with the help of a microbial mat. |
+| Layers (laminae) | Thin sheets inside a rock, one on top of another. |
+| Onlap | Younger layers that end against the side of an older mound. |
+| Deformation | A change in the shape of rock when it is squeezed, stretched or bent. |
+| Fold | A bend in rock layers. |
+| Ridge | A long, narrow raised shape, like the roof of a house. |
+| Cut (cross-section) | A flat face made by sawing through a rock, to see inside it. |
+| Boudin | A stretched lump of rock that forms when layers are pulled apart. |
+| Weathering | Slow breakdown of rock at the surface by water, air and ice. |
+
+## Check the evidence
+
+All results on this page come from public abstracts or open-access articles. Every reader can check them free of charge. General explanations, such as what a fold is, are standard background. The table below lists each claim and where to find it. All claims were checked against these public sources on 10 December 2026, and all numbers again on 11 December 2026. [Download the full claim table (CSV)](claims.csv).
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where |
+|---|---|---|---|
+| ISU-001 | Isua rocks 3.7–3.8 billion years old; cut by 3.7-billion-year-old igneous rocks | Reported | Westall 2025, §2(c); Bell & Fournier 2026, §3.2 |
+| ISU-004 | Older than the earlier best evidence of life; oldest known stromatolites 3.48 billion years old | Reported | Nutman 2016, abstract; Westall 2025, §2(d)(ii) |
+| ISU-002 | Small layered shapes, interpreted as stromatolites | Authors' interpretation | Nutman 2016, abstract; Westall 2025, §2(c) |
+| ISU-003 | Signs of a shallow sea | Reported | Nutman 2016, abstract |
+| ISU-005 | Three-dimensional study of shape and direction; targeted chemistry | Reported | Allwood 2018, abstract |
+| ISU-008 | Cuts across and along the shapes; no layers inside; weathering | Reported | Zawaski 2020, abstract; EGU 2020 abstract; Bell & Fournier 2026, §3.2 |
+| ISU-007 | Long ridges along the folds, not cones | Authors' interpretation | Zawaski 2020, abstract and highlights; Bell & Fournier 2026, §3.2 |
+| ISU-009 | Boudins; probably never stromatolites | Authors' interpretation | Zawaski 2020, abstract and highlights |
+| ISU-006 | Deformation structures formed long after burial | Authors' interpretation | Allwood 2018, abstract |
+| ISU-010 | Very uneven deformation; features stretched in the third direction | Reported | Nutman 2019, abstract |
+| ISU-011 | Questions tested; evidence fits a biological origin | Authors' interpretation | Nutman 2019, abstract |
+| ISU-012 | Comment and reply, 2021 | Reported | Nutman 2021; Zawaski 2021 (titles) |
+| ISU-013 | Cones narrow along the stretching direction; layers lap on in all directions | Reported | Van Kranendonk 2025, abstract |
+| ISU-014 | Strained stromatolites, preserved in a low-strain fold hinge | Authors' interpretation | Van Kranendonk 2025, abstract |
+| ISU-018 | Photographs in Westall Figure 3 | Reported | Westall 2025, Fig. 3 caption |
+| ISU-015 | Two independent reviews: open question | Reported | Bell & Fournier 2026, §3.2; Westall 2025, §2(c), §4 |
+| ISU-016 | Rejecting the shapes does not show that there was no life | Our reading | — |
+| ISU-017 | Combined 3D study needed; joint study of one structure | Authors' recommendation; our reading | Allwood 2018, abstract; Zawaski 2020, highlights |
+
+</details>
+
+**About the figures.** This page does not show any figure or photograph from a paper. As a rule, the Casebook does not copy, crop or redraw figures from papers. The two drawings on this page are our own teaching drawings. They show one idea, the direction of a cut, and are not real data. To see photographs of the rocks, follow the link to Figure 3 of Westall (2025).
+
+**About the sources.** The results of the subscription papers are taken only from their public abstracts. They are given in our own words and without their numbers: every age on this page comes from an open-access source. Westall (2025) and two conference abstracts by the Zawaski team are published under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Bell and Fournier (2026) use [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), which allows use for non-commercial purposes only. Our use of these papers does not mean that their authors support this page. An erratum to Allwood et al. (2018) corrected a location map. This page does not use that map [@allwood2018err].
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

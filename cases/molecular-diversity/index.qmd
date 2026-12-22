@@ -1,0 +1,363 @@
+---
+title: "Molecular diversity"
+subtitle: "Can the mix of molecules in a sample tell life from non-life?"
+resources:
+  - claims.csv
+---
+
+::: {.short-answer}
+**Short answer.** Not on its own. [Read why](#so-is-this-a-sign-of-life).
+:::
+
+
+## The question
+
+In our [Bennu case](../bennu-amino-acids/index.qmd), scientists found amino acids in pieces of an asteroid. Living things use amino acids to build proteins. But amino acids also form without life, in space and in laboratory experiments. So finding amino acids is not the same as finding life.
+
+A study published in 2026 proposes a new kind of [biosignature](#w-biosignature), or sign of life [@yoffe2026]. It does not look for one special molecule. It looks at the whole mix of molecules in a sample: how many kinds there are, and how much there is of each kind. The authors call this the [molecular diversity](#w-diversity) of a sample. Their idea is that living things leave a typical pattern in this mix.
+
+The authors tested their idea on amino acids from 69 samples, some made by life and some made without it, and on fatty acids from a smaller set of samples. They also shared all their data and computer code. This allowed us to repeat their calculation and to test it ourselves.
+
+So the question for this page is: **can the mix of molecules in a sample tell life from non-life?** Because the numbers come from many different laboratories, a second question follows: **does the pattern come from the samples, or partly from the way they were measured?**
+
+This page answers the question in four steps:
+
+1. Where the numbers came from.
+2. What the scientists did with them.
+3. What they found.
+4. What the results mean, and what they do not mean, including what happened when we tested the method ourselves.
+
+Some words on this page may be new, such as biotic, evenness and normalised MCC. They are explained in the list [at the end of the page](#words). In the text, each of these words links to the list the first time it appears.
+
+## 1. The samples: numbers from many laboratories
+
+The study did not measure any new samples. The authors searched earlier studies for measurements of amino acids, and collected the published numbers in one large table. On this page, we call it the [combined table](#w-combined). For each sample, it lists how much of each amino acid the original study reported.
+
+The 69 samples fall into three groups [@yoffe2026data]:
+
+- **30 [abiotic](#w-biotic) samples**, made without life. 26 of them are [meteorites](#w-meteorite), rocks from space that fell to Earth. Two are pieces of [asteroids](#w-asteroid) that spacecraft brought back to Earth: Bennu, the asteroid of our Bennu case, and Ryugu, from which a Japanese spacecraft returned samples in 2020. The last two come from laboratory experiments without life. One of them was made to imitate the ocean under the ice of Enceladus, a small moon of Saturn.
+- **28 biotic samples**, made by life. They include microbes grown in the laboratory, [sediments](#w-sediment), very old rocks (older than about 540 million years) and fossils.
+- **11 mixed samples**. Most of them are meteorites that may contain material from Earth, picked up after they landed.
+
+**How were the amounts measured?** Each original study took the amino acids out of its samples and measured how much of each kind was there, with laboratory instruments. Different laboratories used different instruments and methods. They looked for different lists of amino acids, and some reported much smaller amounts than others. This will matter later.
+
+::: {.techlink}
+**How are amino acids measured?** Common methods first separate the mixture and then detect each amino acid. See the pages on [liquid chromatography](../../techniques/chromatography.qmd) and [mass spectrometry](../../techniques/mass-spectrometry.qmd). Our [Bennu case](../bennu-amino-acids/index.qmd) follows one such measurement step by step.
+:::
+
+::: {.techlink}
+**Free or total amounts?** Treating an extract with acid can change how much of each amino acid is found. See [which amounts the study used](../../concepts/free-or-total.qmd#chain).
+:::
+
+**A small part of the combined table.** The table below shows three of the 69 samples and five of the amino acids. To make the samples easy to compare, each amount is shown as a [share](#w-share): the percentage it makes up of all the amino acids in that sample.
+
+| Sample | Glycine | Alanine | β-Alanine | Isovaline | Lysine | Kinds above zero |
+|---|---|---|---|---|---|---|
+| Bennu, asteroid (abiotic) | 64.2% | 11.5% | 4.8% | 0.2% | 0 | 27 |
+| Murchison, meteorite (abiotic) | 31.6% | 7.9% | 11.5% | 4.7% | 0 | 28 |
+| *Geobacillus*, bacteria (biotic) | 9.5% | 12.1% | — | — | 7.2% | 14 |
+
+: Shares calculated by the Casebook from the combined table [@yoffe2026data]. "0" means the table holds a zero; "—" means it holds no value. "Kinds above zero" counts all the amino acids with a value above zero in that sample. Murchison is a meteorite that fell in Australia in 1969. *Geobacillus* is a kind of bacteria; this sample was grown in the laboratory.
+
+Even this small part shows three things. The two samples from space contain many kinds of amino acid, some in tiny shares. The bacteria contain fewer kinds, in more similar shares. And the table has two kinds of gap: zeros, and cells with no value at all.
+
+## 2. What the scientists did
+
+The scientists turned the combined table into a test in four steps [@yoffe2026arxiv].
+
+**Step 1: Turn amounts into shares.** For each sample, the scientists divided the amount of each amino acid by the total of all the amino acids in that sample, as in the table above. Shares do not depend on the units that each laboratory used. So samples from different studies can be put side by side.
+
+**Step 2: Describe each mix with one number.** Imagine two bags of sweets. In the first bag, one kind of sweet fills almost the whole bag, and a few other kinds appear only once or twice. In the second bag, ten kinds of sweet appear in similar numbers. The second bag is more **even**.
+
+The scientists describe each mix with a number called [evenness](#w-evenness). It is close to 1 when all the amino acids in a sample have similar shares, and close to 0 when a few amino acids dominate.
+
+![Two real amino-acid mixes from the combined table. Each bar is one amino acid, sorted from the largest share to the smallest. Left: the Murchison meteorite (abiotic). Glycine alone makes up about a third of the total, and many amino acids are present in tiny shares. Right: *Geobacillus* bacteria (biotic). The shares are spread more evenly. Drawn by the Casebook from the study's open data [@yoffe2026data]; data licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).](figures/fig_md_profiles.png){fig-alt="Two bar charts. The meteorite profile has one tall bar near 32 percent and a long tail of small bars; evenness 0.42. The bacteria profile has bars between about 3 and 14 percent; evenness 0.89." width="95%"}
+
+One detail will matter later. Evenness depends on how many kinds of amino acid are counted. An amino acid with only 0.1% of the total still counts as one kind, just like an amino acid with 30%.
+
+**Step 3: Allow for uncertainty.** Every measured amount has an [uncertainty](#w-uncertainty). The scientists made many possible versions of each sample, each within its uncertainty. Then they compared every pair of samples, to see whether their evenness was clearly different.
+
+**Step 4: Sort the samples.** A computer then placed all the samples on a flat map, so that samples with similar mixes sit close together. Each sample was given the group of the samples nearest to it on the map. This is called [nearest-neighbour sorting](#w-nn). You can think of it as guessing which team a football fan supports from the shirts of the people sitting next to them.
+
+**The score.** The scientists scored the sorting with a number called [normalised MCC](#w-mcc). A raw MCC of zero gives 50% on this scale.
+
+**A check against chance.** The scientists also shuffled the group labels at random and sorted the samples again. The score with the real labels was clearly higher than the scores with shuffled labels. This check works like the blank in the Bennu case: it shows what the method gives when there is nothing real to find.
+
+## 3. What they found
+
+The authors report the following results [@yoffe2026arxiv].
+
+**Amino acids.** The samples made by life were more diverse than the samples made without life: their amino acids were spread more evenly. The two groups separated clearly in the sorting. The paper shows this result in its Figure 2.
+
+**Does the result repeat?** Yes. We ran the authors' code on their data and got sorting scores of 89.7% to 94.1%, depending on how the mixed samples are grouped. This matches the published result.
+
+**Meteorites with material from Earth.** Some meteorites that may contain material from Earth fall among the biotic samples. Examples are fragments of Sutter's Mill, a meteorite that fell in California in 2012, and Nakhla, a meteorite from Mars that fell in Egypt in 1911. So [contamination](#w-contamination) from Earth also changes the shape of the mix.
+
+**Fatty acids.** The authors also studied [fatty acids](#w-fatty), the molecules that build cell membranes. Here the pattern was reversed: the samples made without life were more even than the samples made by life. The paper shows this in its Figure 3.
+
+**The authors' view.** The authors read both results as signs of one thing: a typical way in which life organises its chemistry. They also point out an advantage of the method. Because it needs only shares, it could be used with data from past, present and future space missions.
+
+## 4. So, is this a sign of life? {#so-is-this-a-sign-of-life}
+
+**Not on its own. For amino acids, the pattern is a real difference between these samples, but how large it looks depends on how the combined table was built. For fatty acids, the data cannot show whether the pattern comes from life at all.**
+
+See [when a mixture can point to life](../../concepts/what-life-needs-and-leaves-behind.qmd#mixtures) for how microbes can change amino-acid proportions and how reporting choices can change the pattern we see.
+
+Why not? The combined table brings together numbers from many laboratories (Section 1). A pattern built from such a table could belong partly to the samples and partly to the laboratories. Because the authors shared their data and code, we could test this. The tests below are the Casebook's own work. They are not part of the paper.
+
+### Is the score fair?
+
+The published scores let each sample count as one of its own neighbours. This can make the sorting look better than it would be on new samples. We repeated the scoring so that each sample is sorted only by the other samples. This is called leave-one-out scoring. Each sample is excluded from its own set of neighbours. The map of sample similarities still includes all the samples.
+
+In this [leave-one-out check](#w-unseen), the score was 86%, against 90% in the published style of scoring. For the three-group test, the score with shuffled labels averaged about 62%. This is the [chance level](#w-chance) for this comparison.
+
+The scores below use the same check.
+
+### What does a zero in the combined table mean?
+
+Many cells in the combined table hold a zero, like the lysine cells of Bennu and Murchison in Section 1. We went back to the original papers to see what each zero meant. A zero turned out to mean several different things:
+
+- the amino acid was looked for and **not detected**;
+- it was **below a limit** set by the laboratory's [blank](#w-blank), the clean control sample explained in the Bennu case;
+- its signal **overlapped** with that of another amino acid, so it could not be measured (see [when two peaks overlap](../../techniques/chromatography.qmd#overlap));
+- it was **not determined** for another reason;
+- it was **never looked for**, because that study measured a shorter list of amino acids.
+
+In the calculation, all of these become the same zero. We found no test in the paper of how such limits affect the result.
+
+### What happens if we apply the same cutoff to every sample? {#what-if-every-laboratory-had-the-same-detection-threshold}
+
+Laboratories differ in how small an amount they report. In a typical abiotic sample of the combined table, the smallest reported amino acid makes up less than 0.1% of the total. In a typical biotic sample, the smallest reported amino acid makes up about 1%. Remember from Section 2: every amino acid that is counted adds one kind, however small its share.
+
+We applied one common [cutoff](#w-threshold) to the compiled table. We left out any amino-acid entry below a set share of its sample's total before filtering, then repeated the calculation. See [what changes when small entries are left out](../../concepts/detection-limits-upper-limits-and-blanks.qmd#diversity-cutoffs).
+
+### Try it yourself: one cutoff for every sample {#try-it-yourself-one-threshold-for-every-laboratory}
+
+::: {.whatif}
+*Teaching model with made-up numbers. It shows the idea, not the study's result.*
+
+Imagine two mixes of molecules. The **meteorite-like** mix has one large share and many tiny ones. The **cell-like** mix has twelve molecules in similar shares.
+
+Move the slider to choose a cutoff. The model removes molecules whose shares fall below it and recalculates the evenness of each mix.
+
+```{=html}
+<div class="whatif-widget" id="even-model">
+  <label for="thr" class="whatif-label">Cutoff: <strong><span id="thrOut">0</span>% of the sample total</strong></label>
+  <input type="range" id="thr" min="0" max="5" step="0.5" value="0" aria-describedby="evenResult">
+  <div class="whatif-result" id="evenResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="dE">0.60</div>
+    <div class="whatif-caption">Difference in evenness between the two mixes<br><span id="msg">The two mixes look very different.</span></div>
+  </div>
+  <svg id="evenChart" viewBox="0 0 460 128" width="100%" style="max-width:460px" role="img" aria-label="Bar chart of the evenness of the two mixes in the teaching model"></svg>
+  <table class="whatif-table">
+    <thead><tr><th></th><th>Kinds counted</th><th>Evenness</th></tr></thead>
+    <tbody>
+      <tr><td>Meteorite-like mix</td><td id="mN">12</td><td id="mE">0.36</td></tr>
+      <tr><td>Cell-like mix</td><td id="cN">12</td><td id="cE">0.96</td></tr>
+    </tbody>
+  </table>
+</div>
+<script>
+(function () {
+  var M = [50, 20, 10, 5, 5, 3, 2, 2, 1, 1, 0.5, 0.5];
+  var C = [12, 11, 10, 10, 9, 9, 8, 8, 7, 6, 5, 5];
+  var PURPLE = "#6a4ce2", GREEN = "#008a17", INK = "#191919", INK2 = "#666666", GRID = "#e5e5e5";
+  var LEFT = 118, RIGHT = 420, TOP = 14, BH = 26, GAP = 18;
+  function evenness(v) {
+    var tot = v.reduce(function (a, b) { return a + b; }, 0), H = 0;
+    v.forEach(function (x) { var p = x / tot; H -= p * Math.log(p); });
+    return v.length > 1 ? (Math.exp(H) - 1) / (v.length - 1) : 0;
+  }
+  function keep(v, t) {
+    var tot = v.reduce(function (a, b) { return a + b; }, 0);
+    return v.filter(function (x) { return 100 * x / tot >= t; });
+  }
+  function xpos(e) { return LEFT + e * (RIGHT - LEFT); }
+  function bar(y, e, color, name) {
+    var w = Math.max(xpos(e) - LEFT, 0), r = Math.min(4, w);
+    var d = "M" + LEFT + "," + y + " L" + (LEFT + w - r) + "," + y + " Q" + (LEFT + w) + "," + y + " " + (LEFT + w) + "," + (y + r) +
+      " L" + (LEFT + w) + "," + (y + BH - r) + " Q" + (LEFT + w) + "," + (y + BH) + " " + (LEFT + w - r) + "," + (y + BH) +
+      " L" + LEFT + "," + (y + BH) + " Z";
+    return '<text x="' + (LEFT - 8) + '" y="' + (y + BH / 2 + 4) + '" text-anchor="end" font-size="13" fill="' + INK + '">' + name + '</text>' +
+      '<path d="' + d + '" fill="' + color + '"><title>' + name + ': evenness ' + e.toFixed(2) + '</title></path>' +
+      '<text x="' + (LEFT + w + 6) + '" y="' + (y + BH / 2 + 4) + '" font-size="13" fill="' + INK + '">' + e.toFixed(2) + '</text>';
+  }
+  function render(t) {
+    var m = keep(M, t), c = keep(C, t), em = evenness(m), ec = evenness(c), d = ec - em;
+    document.getElementById("thrOut").textContent = t;
+    document.getElementById("thr").setAttribute("aria-valuetext", t + " percent of the sample total");
+    document.getElementById("mN").textContent = m.length;
+    document.getElementById("cN").textContent = c.length;
+    document.getElementById("mE").textContent = em.toFixed(2);
+    document.getElementById("cE").textContent = ec.toFixed(2);
+    document.getElementById("dE").textContent = d.toFixed(2);
+    document.getElementById("msg").textContent = d > 0.5 ? "The two mixes look very different."
+      : d > 0.4 ? "The difference is getting smaller." : "The two mixes look much more alike.";
+    var svg = "", base = TOP + 2 * BH + GAP;
+    [0, 0.5, 1].forEach(function (v) {
+      svg += '<line x1="' + xpos(v) + '" x2="' + xpos(v) + '" y1="' + (TOP - 4) + '" y2="' + (base + 4) + '" stroke="' + (v === 0 ? INK2 : GRID) + '" stroke-width="1"/>';
+      svg += '<text x="' + xpos(v) + '" y="' + (base + 20) + '" text-anchor="middle" font-size="12" fill="' + INK2 + '">' + v + '</text>';
+    });
+    svg += bar(TOP, em, PURPLE, "Meteorite-like");
+    svg += bar(TOP + BH + GAP, ec, GREEN, "Cell-like");
+    svg += '<text x="' + ((LEFT + RIGHT) / 2) + '" y="' + (base + 36) + '" text-anchor="middle" font-size="12" fill="' + INK2 + '">Evenness</text>';
+    var chart = document.getElementById("evenChart");
+    chart.innerHTML = svg;
+    chart.setAttribute("aria-label", "Bar chart. Evenness of the meteorite-like mix: " + em.toFixed(2) +
+      ". Evenness of the cell-like mix: " + ec.toFixed(2) + ".");
+  }
+  var s = document.getElementById("thr");
+  s.addEventListener("input", function () { render(parseFloat(s.value)); });
+  render(parseFloat(s.value));
+})();
+</script>
+```
+
+**What to notice:** removing the tiny shares makes the meteorite-like mix look more even. The cell-like mix does not change. The difference between the two shrinks, although nothing about where the samples came from has changed.
+:::
+
+**With the real data, the same thing happened.** At a threshold of 1%, the rule removed 226 amino-acid values from abiotic samples and 30 from biotic samples. Most of the removed abiotic values were amino acids that life does not use for proteins, and that most biotic studies did not measure at all. The three-group score fell from 86% to 79% at a 1% cutoff, and to 74% at 2%. Both were above the scores obtained with shuffled labels. At 5%, the three-group score was close to the shuffled-label benchmark.
+
+**We also tried the opposite.** For abiotic samples, several of the original papers give an [upper limit](#w-upper) for amino acids whose amounts were below a stated limit. When we counted these amino acids as present at their limits, or at half of them, the three-group score on unseen samples fell by 1 point or less. With the mixed samples counted as biotic, it fell by 4 to 5 points. The biotic papers give no such limits, so this test could be done on one side only.
+
+### What if every sample had the same list of amino acids?
+
+Meteorite studies usually looked for a longer list of amino acids than studies of samples made by life. So we reduced every sample to the same six amino acids: glycine, alanine, serine, aspartic acid, glutamic acid and valine. These are the ones measured in at least half of the abiotic samples and at least half of the biotic samples. The score fell from 86% to 72%.
+
+### All the scores together
+
+![How well the method sorts amino-acid samples it has not seen (normalised MCC, three groups). Green: the published data. Grey: four tests by the Casebook. The shaded area shows what sorting with shuffled labels reaches. Drawn by the Casebook from its own calculations on the study's open data [@yoffe2026data]; data licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).](figures/fig_md_tests.png){fig-alt="Horizontal bar chart. Published data 86 percent; threshold 1 percent 79 percent; threshold 2 percent 74 percent; same six compounds for all 72 percent; threshold 5 percent 62 percent. Chance is shaded up to about 63 percent." width="85%"}
+
+**How to read the figure.** Each bar is one version of the combined table. The further a bar reaches beyond the shaded area, the better the sorting works on unseen samples. The published data reach 86%. Each test shortens the bar. Only the 5% threshold brings it back to the chance level.
+
+**Two tests changed little.** Measurement errors that differ from one amino acid to another lowered the score by less than 4 points. Larger uncertainties changed it by less than 1 point. But they reduced how many pairs of samples count as clearly different: from 89% to 59% of pairs, when all uncertainties were made four times larger.
+
+### Fatty acids: short chains and long chains
+
+Fatty acids are chains of carbon atoms. They are grouped by [chain length](#w-chain): the number of carbon atoms in the chain.
+
+The paper's supplement describes a common window for the fatty-acid analysis: straight chains with 7 to 10 carbon atoms, where available. The same section also notes that studies of samples made by life mostly report long chains, while studies of samples made without life mostly report short ones. It says that the two rarely overlap, and it advises caution in reading the fatty-acid result [@yoffe2026arxiv, Supplementary Section 3]. We checked how large the overlap is in the released data.
+
+![Which chain lengths each fatty-acid sample was measured on. Each line is one entry in the released data file, from its shortest to its longest chain. Purple: abiotic. Green: biotic. Drawn by the Casebook from the study's open data [@yoffe2026data]; data licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).](figures/fig_md_fa_chains.png){fig-alt="Line chart. Most abiotic entries cover chain lengths 6 to 10. All biotic entries cover chain lengths of 12 or more; all but one start at 14 or above. Three abiotic entries cover 12 to 28 or 12 to 20." width="85%"}
+
+Most abiotic samples were measured on **short** chains, with 6 to 10 carbon atoms. All biotic samples were measured on **long** chains, with 12 to 28 carbon atoms; all but one start at 14. So the comparison mixes two questions: *made by life or not?* and *short chains or long chains?* With these data, the two cannot be separated.
+
+Our reading is that this is a stronger form of the limit that the authors themselves describe. In this dataset, no single chain-length window covers all the samples, and the short-chain abiotic entries share no chain length with any biotic entry.
+
+On unseen samples, the fatty-acid score was 80%, where sorting with shuffled labels reaches about 72%. A common threshold of 5% lowered it to 74%.
+
+### What the evidence shows, and what it does not show
+
+What the evidence shows:
+
+- The calculation repeats with the authors' data and code.
+- For amino acids, samples made by life and samples made without life differ in evenness. The sorting works clearly better than chance, also on unseen samples.
+- This difference survives realistic thresholds, measurement errors and larger uncertainties.
+
+What the evidence does not show:
+
+- That the size of the difference belongs to the samples alone. Part of it comes from tiny amounts that only some laboratories report, and from the longer lists of amino acids in meteorite studies. With the same six amino acids for every sample, more than half of the margin above chance disappears: 86% falls to 72%, with chance at about 62%.
+- That the fatty-acid pattern reflects life. The two groups were measured on different chain lengths.
+
+Our reading is that a diversity pattern is a property of the combined table as well as of the samples. Choices about limits, lists of amino acids and uncertainties shape it. Our tests do not overturn the authors' idea: the direction of the amino-acid result holds in every realistic test we ran. They show how much its size depends on choices that every combined table has to make.
+
+See [how far the evidence reaches](../../concepts/signal-identity-source-biology.qmd#molecular-diversity): a pattern of many molecules takes a different route through the four steps.
+
+::: {.techlink}
+**What can a zero in a combined table hide?** See [Look-alikes and misses](../../concepts/look-alikes-and-misses.qmd#misses).
+:::
+
+### What could change the answer?
+
+- **Samples made by life, measured like meteorites.** Biotic samples measured with the same long list of amino acids as meteorites, and reported down to tiny shares, would show whether the difference comes from the samples or from how deeply they were measured.
+- **Fatty acids on the same chain lengths.** Fatty acids measured over the same chain lengths in both groups would test whether the fatty-acid pattern reflects life.
+
+## What this case teaches
+
+- A zero in a combined table is not always a measured zero. It can mean "not detected", "below a limit", "overlapping signal", "not determined" or "never looked for".
+- A pattern built from many studies carries the habits of each laboratory with it.
+- Scoring a method on data it has already seen can make it look better than it is. Test it on data it has not seen.
+- When authors share their data and code, anyone can check how a result depends on these choices.
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| [Biosignature]{#w-biosignature} | A sign that could point to life. |
+| [Molecular diversity]{#w-diversity} | How many kinds of molecule a sample contains, and how evenly the amounts are spread among them. |
+| [Biotic and abiotic]{#w-biotic} | Made by living things / made without life. |
+| Amino acid | A small molecule. Living things join amino acids together to make proteins. Amino acids can also form without life. |
+| [Fatty acid]{#w-fatty} | A molecule with a chain of carbon atoms. Cell membranes are built from fatty acids. |
+| [Chain length]{#w-chain} | The number of carbon atoms in a fatty acid. |
+| [Meteorite]{#w-meteorite} | A rock from space that fell to Earth. |
+| [Asteroid]{#w-asteroid} | A small rocky body that travels around the Sun. |
+| [Sediment]{#w-sediment} | Mud and sand that settle at the bottom of rivers, lakes and seas. |
+| [Combined table]{#w-combined} | The table in which the study collected published amino-acid measurements from many laboratories. |
+| [Share]{#w-share} | The amount of one amino acid as a percentage of all the amino acids in the same sample. |
+| [Evenness]{#w-evenness} | A number between 0 and 1 that says how evenly the amounts in a sample are spread. Near 1: similar shares. Near 0: a few molecules dominate. |
+| [Uncertainty]{#w-uncertainty} | The range within which the true value probably lies. |
+| [Nearest-neighbour sorting]{#w-nn} | A computer method that gives each sample the group of the samples most similar to it. |
+| [Normalised MCC]{#w-mcc} | MCC stands for Matthews correlation coefficient. The displayed score is 50 plus 50 times the absolute value of MCC. A raw MCC of zero gives 50%. |
+| [Chance level]{#w-chance} | The average score obtained by shuffling the group labels and repeating the scoring on the same data. |
+| [Contamination]{#w-contamination} | Unwanted material added by people, equipment or the environment. Here: material from Earth that entered a meteorite. |
+| [Samples held out of the neighbour vote]{#w-unseen} | Each sample is sorted using its other neighbours. The map still includes that sample. |
+| [Blank]{#w-blank} | A sample without the real material, processed in the same way, to show what the laboratory adds. |
+| [Cutoff]{#w-threshold} | The minimum share of the total that an entry must reach to count in this re-analysis. |
+| [Upper limit]{#w-upper} | A bound on the amount as defined by the original study. |
+
+## Check the evidence
+
+Results about the published study come from the paper by Yoffe et al. (2026), in its arXiv version 2 (DOI [10.48550/arXiv.2511.00525](https://doi.org/10.48550/arXiv.2511.00525)), which is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Claims about the paper were checked against that version on 10 December 2026, and again on 14 December 2026. The journal version was not available to us. Results of our own tests, the small table in Section 1 and the three figures come from the Casebook's re-analysis of the study's open data [@yoffe2026data]. Our scripts are not yet published on this site. General explanations, such as the bags of sweets, are teaching examples. [Download the full claim table (CSV)](claims.csv).
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where |
+|---|---|---|---|
+| MD-001 | New biosignature from the statistical organisation of a mixture; needs only relative amounts | Reported | Abstract |
+| MD-013 | Data and code openly available | Reported | Data availability |
+| MD-002 | 69 samples: 30 abiotic, 11 mixed, 28 biotic | Reported | Released data file; SI Table 1 of the preprint labels one meteorite differently |
+| MD-003 | What the three groups contain | Reported | Results |
+| MD-117 | 26 meteorites, Bennu and Ryugu, and 2 laboratory samples among the abiotic samples; 9 of 11 mixed samples are meteorites | Derived | Data file (sample labels) |
+| MD-118 | Small part of the combined table, as shares | Derived | Data file |
+| MD-004 | Evenness E(q) = (D_q − 1)/(S − 1) | Reported | Methods, Eqs 1–2 |
+| MD-005 | Uncertainty by random draws within each value's uncertainty; pairwise comparison | Reported | Methods |
+| MD-006 | Sorting by nearest neighbours on a two-dimensional map; normalised MCC | Reported | Fig. 2 caption |
+| MD-119 | Score compared with scores under shuffled labels | Reported | Fig. 2 caption |
+| MD-007 | Biotic amino-acid samples more diverse; groups separate | Reported | Abstract; Fig. 2 |
+| MD-101 | Calculation repeats (89.7–94.1%) | Derived | Casebook re-analysis |
+| MD-008 | Contaminated meteorites fall with biotic samples | Reported | Results |
+| MD-009 | Fatty acids: abiotic more even | Reported | Results; Fig. 3 |
+| MD-011 | Authors: a shared imprint of biological organisation | Authors' interpretation | Results |
+| MD-110 | Unseen samples: 86% vs 90%; chance about 62% | Derived | Casebook re-analysis |
+| MD-102 | A zero means several different things | Derived | Source tables |
+| MD-012 | No test of detection limits found in the paper | Not reported | Paper and SI |
+| MD-116 | Smallest reported share: under 0.1% (abiotic) vs about 1% (biotic) | Derived | Data file |
+| MD-105 | Threshold acts mainly on abiotic samples (226 vs 30) | Derived | Casebook re-analysis |
+| MD-103 | 1% and 2% thresholds: 79% and 74% on unseen samples, still above chance | Derived | Casebook re-analysis |
+| MD-104 | 5% cutoff: three-group score near the shuffled-label benchmark | Derived | Casebook re-analysis |
+| MD-107 | Abiotic non-detects at their source limits: three-group score changes by 1 point or less | Derived | Casebook re-analysis |
+| MD-106 | Longer amino-acid lists in abiotic studies; same six amino acids: 72% on unseen samples | Derived | Casebook re-analysis |
+| MD-108 | Compound-specific errors change little | Derived | Casebook re-analysis |
+| MD-109 | Larger uncertainties: pairs clearly different 89% → 59% | Derived | Casebook re-analysis |
+| MD-010 | Fatty acids compared on a common short-chain window | Reported | SI Section 3 |
+| MD-014 | Authors note limited chain-length overlap between biotic and abiotic fatty-acid data, and advise caution | Reported | SI Section 3 |
+| MD-112 | Fatty acids: abiotic short chains, biotic long chains | Derived | Data file |
+| MD-113 | Fatty acids, unseen samples: 80% vs chance about 72% | Derived | Casebook re-analysis |
+| MD-114 | Fatty acids, 5% threshold: 74% | Derived | Casebook re-analysis |
+| MD-201 | Amino-acid separation real; size depends on counting | Our reading | — |
+| MD-202 | Fatty acids: origin and chain length not separable | Our reading | — |
+| MD-203 | A diversity pattern belongs to the table as well as the samples | Our reading | — |
+| MD-301 | Biotic samples with long amino-acid lists and deep reporting | Proposed test | — |
+| MD-302 | Fatty acids on the same chain lengths in both groups | Proposed test | — |
+
+</details>
+
+**About the figures and the sources.** The three figures and the small table in Section 1 are not copied from the paper. We made them ourselves, from the data that Yoffe et al. released on Zenodo [@yoffe2026data]. That release is published under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). In simple words, this licence lets anyone copy, share and change the data, also on a website like this one, on three conditions: name the authors and the source, link to the licence, and say what was changed. Each caption does all three: it names the source, links the licence and says that the Casebook made it. Our use of the data does not mean that the authors support this page.
+
+The paper itself has two versions with different licences. The journal version is published under the publisher's own licence, which does not allow reuse without permission. Version 2 of the arXiv preprint is published under CC BY 4.0, so this page takes the paper's results from that version, in our own words, with a citation. In any case, the Casebook does not copy, crop or redraw figures from papers, even when a licence would allow it. So this page shows no figure, table or passage from the paper. The model in "Try it yourself" uses made-up numbers. It is not drawn from the data of the paper.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

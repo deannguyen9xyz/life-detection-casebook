@@ -1,0 +1,245 @@
+---
+title: "Rock dating"
+subtitle: "How scientists find the age of a rock, and what that age tells us"
+resources:
+  - rock-dating-claims.csv
+---
+
+## In one sentence {#summary}
+
+**Rock dating** finds the age of a rock in two ways: by working out which rocks are older and which are younger, and by reading natural "clocks" made by radioactive atoms inside some minerals.
+
+Used in the Casebook: [Pointed shapes in 3.7-billion-year-old rocks](../cases/isua-stromatolites/index.qmd) (the Isua case).
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## Two kinds of age {#two-ages}
+
+Geologists ask two different questions about age:
+
+- **Which is older?** This is the **relative age**. It puts rocks and events in order, without numbers.
+- **How many years old?** This is the **age in years**. It needs a clock that has been running inside the rock.
+
+Both are needed. The order of events tells scientists *which* rock to date, and *what* the date means.
+
+## Older or younger: three simple rules {#rules}
+
+![Three rules for telling older from younger rock. Layers 1 to 4 were laid down one on top of another. A dark band of igneous rock, called a dyke, cuts through layers 1 to 3 but not layer 4. A pebble of another rock lies inside layer 2. Below, the order of events that follows from the rules. Own drawing.](figures/rd_relative_rules.svg){fig-alt="Drawing of four rock layers, numbered 1 at the bottom to 4 at the top. A grey dyke cuts through layers 1, 2 and 3 and stops at the base of layer 4. A purple pebble sits inside layer 2. Text beside it explains three rules. Below, coloured boxes show the order from older to younger: layer 1, layer 2, layer 3, dyke, layer 4." width="100%"}
+
+1. **Layers.** Sediment settles on top of what is already there. So in layers that were not later turned over, the lower layers are older than the layers above them.
+2. **Cutting.** A rock or a crack that cuts across other rocks must be younger than the rocks it cuts. You cannot cut through something that is not there yet.
+3. **Pieces inside.** A piece of one rock inside another rock must be older than the rock around it.
+
+These rules give an order, but no numbers. They also have limits. In rocks that were strongly folded, the layers can even be upside down, so geologists first check which way was "up".
+
+In the Isua case, rule 2 is the important one: younger igneous rocks cut through the carbonate rocks, so the carbonate rocks are older than those igneous rocks (see [Back to Isua](#isua)).
+
+## Radioactive clocks {#clocks}
+
+Some atoms are **radioactive**. Over time, they change by themselves into atoms of another element. The original atom is called the **parent**, and the new atom is called the **daughter**.
+
+Each kind of radioactive atom changes at its own fixed rate. This rate is given as a **half-life**: the time in which half of the parent atoms change into daughter atoms. After one half-life, half of the parent atoms are left. After two half-lives, a quarter is left, and so on.
+
+So the amounts of parent and daughter atoms in a mineral work like a clock. To read it, scientists measure how much of each there is, and calculate how long the clock has been running [@newman1997].
+
+Two clocks matter most for very old rocks. Both are made by uranium, which changes slowly into lead [@newman1997]:
+
+| Parent | Daughter | Half-life |
+|---|---|---|
+| Uranium-238 | Lead-206 | 4.5 billion years |
+| Uranium-235 | Lead-207 | 704 million years |
+
+### Try it yourself: a radioactive clock
+
+::: {.whatif}
+*Teaching model. The half-life of uranium-238 is real (4.5 billion years); the number of atoms is made up. The model assumes that the mineral started with no lead, and that no atoms came in or went out.*
+
+A mineral starts with 1,000 atoms of uranium-238. Move the slider to let time pass, and watch the uranium (parent) turn into lead (daughter).
+
+```{=html}
+<div class="whatif-widget" id="clock-model">
+  <label for="timeIn" class="whatif-label">Time since the mineral formed: <strong><span id="timeOut">3.7</span> billion years</strong></label>
+  <input type="range" id="timeIn" min="0" max="9" step="0.1" value="3.7" aria-describedby="clockResult">
+  <div class="whatif-result" id="clockResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="ratioOut">0.77</div>
+    <div class="whatif-caption">lead atoms for each uranium atom left<br><span id="clockMsg"></span></div>
+  </div>
+  <svg id="clockChart" viewBox="0 0 460 230" width="100%" style="max-width:460px" role="img" aria-label="Uranium and lead atoms over time"></svg>
+  <table class="whatif-table">
+    <thead><tr><th></th><th>Atoms</th></tr></thead>
+    <tbody>
+      <tr><td>Uranium-238 left (parent)</td><td id="tP">566</td></tr>
+      <tr><td>Lead-206 made (daughter)</td><td id="tD">434</td></tr>
+    </tbody>
+  </table>
+</div>
+<script>
+(function () {
+  var HALF = 4.5, N0 = 1000, TMAX = 9;
+  var LEFT = 46, RIGHT = 450, TOP = 14, BASE = 186;
+  var ORANGE = "#e8601c", BLUE = "#257de0", INK = "#191919", INK2 = "#666666", GRID = "#e5e5e5";
+  function parent(t) { return N0 * Math.pow(0.5, t / HALF); }
+  function x(t) { return LEFT + (RIGHT - LEFT) * t / TMAX; }
+  function y(n) { return BASE - (BASE - TOP) * n / N0; }
+  function curve(f) {
+    var d = "";
+    for (var i = 0; i <= 180; i++) { var t = TMAX * i / 180; d += (i ? " L" : "M") + x(t).toFixed(1) + "," + y(f(t)).toFixed(1); }
+    return d;
+  }
+  function render(t) {
+    var P = parent(t), D = N0 - P, r = D / P;
+    var back = HALF * Math.log(1 + r) / Math.log(2);
+    document.getElementById("timeOut").textContent = t.toFixed(1);
+    document.getElementById("timeIn").setAttribute("aria-valuetext", t.toFixed(1) + " billion years");
+    document.getElementById("ratioOut").textContent = r.toFixed(2);
+    document.getElementById("tP").textContent = Math.round(P);
+    document.getElementById("tD").textContent = Math.round(D);
+    document.getElementById("clockMsg").textContent = t === 0
+      ? "The clock has just started: no lead yet."
+      : "Reading the clock backwards: a ratio of " + r.toFixed(2) + " means an age of " + back.toFixed(1) + " billion years.";
+    var svg = "";
+    [0, 500, 1000].forEach(function (n) {
+      svg += '<line x1="' + LEFT + '" x2="' + RIGHT + '" y1="' + y(n) + '" y2="' + y(n) + '" stroke="' + (n === 0 ? INK2 : GRID) + '"/>';
+      svg += '<text x="' + (LEFT - 6) + '" y="' + (y(n) + 4) + '" font-size="12" text-anchor="end" fill="' + INK2 + '">' + n + '</text>';
+    });
+    [0, 4.5, 9].forEach(function (k) {
+      svg += '<text x="' + x(k) + '" y="' + (BASE + 18) + '" font-size="12" text-anchor="middle" fill="' + INK2 + '">' + k + '</text>';
+    });
+    svg += '<text x="' + RIGHT + '" y="' + (BASE + 36) + '" font-size="12" text-anchor="end" fill="' + INK2 + '">billion years</text>';
+    svg += '<line x1="' + x(4.5) + '" x2="' + x(4.5) + '" y1="' + TOP + '" y2="' + BASE + '" stroke="' + GRID + '" stroke-dasharray="4 4"/>';
+    svg += '<text x="' + (x(4.5) + 4) + '" y="' + (TOP + 10) + '" font-size="11" fill="' + INK2 + '">one half-life</text>';
+    svg += '<path d="' + curve(parent) + '" fill="none" stroke="' + ORANGE + '" stroke-width="2.4"/>';
+    svg += '<path d="' + curve(function (s) { return N0 - parent(s); }) + '" fill="none" stroke="' + BLUE + '" stroke-width="2.4"/>';
+    svg += '<line x1="' + x(t) + '" x2="' + x(t) + '" y1="' + TOP + '" y2="' + BASE + '" stroke="' + INK + '" stroke-width="1.2"/>';
+    svg += '<circle cx="' + x(t) + '" cy="' + y(P) + '" r="5" fill="' + ORANGE + '"/>';
+    svg += '<circle cx="' + x(t) + '" cy="' + y(D) + '" r="5" fill="' + BLUE + '"/>';
+    svg += '<text x="' + (x(0.5) + 6) + '" y="' + (y(parent(0.5)) - 6) + '" font-size="12" fill="#c1480a">uranium-238 (parent)</text>';
+    svg += '<text x="' + (x(6.0) + 6) + '" y="' + (y(N0 - parent(6.0)) + 18) + '" font-size="12" fill="#1d6fcc">lead-206 (daughter)</text>';
+    var chart = document.getElementById("clockChart");
+    chart.innerHTML = svg;
+    chart.setAttribute("aria-label", "After " + t.toFixed(1) + " billion years: " + Math.round(P) + " uranium atoms left and " + Math.round(D) + " lead atoms made.");
+  }
+  var s = document.getElementById("timeIn");
+  s.addEventListener("input", function () { render(parseFloat(s.value)); });
+  render(parseFloat(s.value));
+})();
+</script>
+```
+
+**What to notice:** the uranium never runs out completely, it only halves again and again. Each age gives one ratio of lead to uranium, so a measured ratio can be turned back into an age. That only works if the two assumptions above hold.
+:::
+
+## Uranium and lead in zircon {#zircon}
+
+For the oldest rocks, the most used clock is uranium and lead in a mineral called **zircon**. Zircon is a good clock for several reasons [@chellemichou2023, sec. 5.1]:
+
+- it is common in many rocks;
+- it is very hard to break down, by water or by wear;
+- it takes in uranium when it grows, but almost no lead, so nearly all the lead inside it was made by the clock;
+- uranium and lead move only very slowly inside the crystal.
+
+**Two clocks in one crystal.** Zircon carries both uranium clocks from the table above. Uranium-238 makes lead-206, and uranium-235 makes lead-207, each at its own rate. So one crystal gives two dates that do not depend on each other. If nothing was added or lost, the two dates agree. Such a date is called **concordant** [@chellemichou2023, sec. 2.1–2.2].
+
+If the two dates disagree, the date is **discordant**. Possible reasons include lead lost from the crystal, lead that was there from the start, or a measurement that mixed parts of the crystal of different ages [@chellemichou2023, sec. 2.3]. So the two clocks check each other. In the same way, scientists often date one rock with two or more methods, to confirm the result [@newman1997].
+
+**How the clocks are read.** The atoms are counted with a [mass spectrometer](mass-spectrometry.qmd), which tells the uranium and lead [isotopes](mass-spectrometry.qmd#isotopes) apart by their mass. There are three main ways [@chellemichou2023, sec. 3]:
+
+| Method | How it works | Strength | Weakness |
+|---|---|---|---|
+| Laser ablation ICP-MS | A laser removes a tiny spot of the crystal | Fast; many spots | Less precise |
+| Ion microprobe (SIMS) | A beam of ions removes an even smaller spot | Can date very thin zones and tiny grains | Interfering signals are harder to correct |
+| ID-TIMS | Whole crystals are dissolved and measured | The most precise | Slow; cannot separate zones inside one crystal |
+
+Every date comes with an **uncertainty**, written as "±". It says how far the true value could be from the measured one.
+
+## A date is not yet an age {#date-age}
+
+![A zircon crystal with an old core and a thin, younger rim. A measuring spot on the core gives the date when the crystal first grew. A spot on the rim gives a younger date, from a later event, for example when the rock was heated again. Own drawing; not to scale.](figures/rd_zircon.svg){fig-alt="Drawing of a long six-sided crystal with an inner core outlined by a dashed line and a thin outer rim. Orange dots for uranium atoms and blue dots for lead atoms are scattered inside. A green circle on the core and a purple circle on the rim mark two measuring spots, with text explaining each." width="100%"}
+
+A number from a clock is called a **date**. It becomes the **age** of an event only after scientists have worked out *which* event set the clock going [@chellemichou2023, sec. 4.1]. For this, they use what they see in the field and under the microscope.
+
+For example, a zircon can grow in a magma, and then, much later, grow a thin new rim when the rock is heated again. A spot on the core and a spot on the rim then give two different dates. Both can be correct. They date two different events.
+
+## Rocks that cannot be dated directly {#bracketing}
+
+Igneous rocks, which form from molten rock, can often be dated directly. Most sedimentary rocks, such as limestone, cannot. Instead, their age is **bracketed** by dating igneous rocks nearby [@newman1997].
+
+![How dated igneous rocks bracket the age of a carbonate layer. A lava layer below the carbonate gives a maximum age: the carbonate is not older. A dyke that cuts the carbonate gives a minimum age: the carbonate is not younger. The carbonate formed in the window between the two dates. A shape inside the carbonate may have formed later. Own drawing.](figures/rd_bracketing.svg){fig-alt="Drawing of a blue carbonate layer above a red lava layer, with a small pointed shape inside the carbonate. A grey dyke cuts both layers. Below, a time arrow from older to younger, with a line for the date of the lava, a line for the date of the dyke, and a green window between them labelled the carbonate formed in this window." width="100%"}
+
+- An igneous layer **below** the sediment is older, so its date is a **maximum age**: the sediment cannot be older.
+- An igneous rock that **cuts** the sediment is younger (rule 2), so its date is a **minimum age**: the sediment cannot be younger.
+
+The window between the two dates is the age of the **layer**. It is not automatically the age of every feature inside the layer.
+
+## Back to Isua {#isua}
+
+In the Isua case, the carbonate rocks with the pointed shapes cannot be dated directly. But igneous rocks that are 3.7 billion years old cut through them. By rule 2, this gives a **minimum age** for the host rocks: they are at least 3.7 billion years old. It does not give the age of the shapes [@bell2026, sec. 3.2].
+
+The rocks also have a long history after they formed. A summary of earlier work describes the Isua belt as 3.8 to 3.7 billion years old, and reports two later periods of metamorphism that heated the whole belt: one 3.7 to 3.6 billion years ago, and one 2.8 to 2.6 billion years ago. Strong strain linked to these events hides the original structures in many places [@boyd2024, Introduction].
+
+Our reading: if the shapes are stromatolites, they formed on the seafloor, when the sediment was laid down. If they formed by deformation, they could be much younger than the rock, from one of the later events. The age of the rock is the same in both cases. So rock dating sets the frame for the debate, but it cannot decide it. That is why the case turns on the shape of the structures in three dimensions.
+
+## What rock dating can tell you, and what it cannot {#limits}
+
+What it can tell you:
+
+- The order of rocks and events, from the three rules.
+- When a mineral grew, from a radioactive clock, with its uncertainty.
+- A minimum and a maximum age for rocks that cannot be dated directly.
+
+What it cannot tell you on its own:
+
+- Which event a date belongs to. That needs field and microscope evidence.
+- The age of a shape or a fossil-like feature inside a rock. The rock and the feature can have different ages.
+- Whether life made anything in the rock.
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Relative age | Whether a rock or event is older or younger than another, without a number of years. |
+| Igneous rock | Rock that formed from molten rock. |
+| Sedimentary rock | Rock made from sediment that was buried and became hard. |
+| Dyke | A sheet of igneous rock that cuts across other rocks. |
+| Radioactive | Describes an atom that changes by itself into an atom of another element. |
+| Parent and daughter | The radioactive atom, and the atom it changes into. |
+| Half-life | The time in which half of the parent atoms change into daughter atoms. |
+| Isotopes | Atoms of the same element with slightly different masses, such as uranium-238 and uranium-235. [More](isotope-analysis.qmd#idea) |
+| Zircon | A hard mineral that is often used to date rocks. |
+| Concordant, discordant | Two clocks in one crystal that agree, or disagree. |
+| Date and age | A date is the number from a clock. It becomes an age once it is linked to a known event. |
+| Maximum and minimum age | The oldest and the youngest that a rock can be. |
+| Metamorphism | Changes in a rock caused by heat and pressure, without melting. |
+| Uncertainty (±) | How far the true value could be from the measured one. |
+
+## Check the evidence
+
+All facts on this page come from four sources that anyone can read free of charge: a publication of the US Geological Survey (USGS), a book chapter by Chelle-Michou and Schaltegger (2023), a paper by Boyd et al. (2024) and a review by Bell and Fournier (2026). The three rules, the halving of atoms in each half-life and the growth of new zircon rims are standard background in geology. The table below lists each claim and where to find it. All claims were checked against these public sources on 11 December 2026. [Download the full claim table (CSV)](rock-dating-claims.csv).
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where |
+|---|---|---|---|
+| RD-001 | Parent atoms change into daughter atoms at a fixed rate, given as a half-life; the age comes from the amounts of both | Reported | USGS (Newman 1997), Radiometric Time Scale |
+| RD-002 | Half-lives: uranium-238 to lead-206, 4.5 billion years; uranium-235 to lead-207, 704 million years | Reported | USGS (Newman 1997), Radiometric Time Scale |
+| RD-003 | Igneous rocks can be dated directly; sedimentary rocks are bracketed by igneous rocks nearby | Reported | USGS (Newman 1997), Radiometric Time Scale |
+| RD-004 | Two or more methods are often used on one rock to confirm a result | Reported | USGS (Newman 1997), Radiometric Time Scale |
+| RD-005 | Why zircon is used | Reported | Chelle-Michou & Schaltegger 2023, Section 5.1 |
+| RD-006 | Two uranium clocks in one crystal; agreement is called concordant | Reported | Chelle-Michou & Schaltegger 2023, Sections 2.1–2.2 |
+| RD-007 | Reasons for discordant dates | Reported | Chelle-Michou & Schaltegger 2023, Section 2.3 |
+| RD-008 | Three measuring methods and their strengths and weaknesses | Reported | Chelle-Michou & Schaltegger 2023, Section 3 |
+| RD-009 | A date becomes an age only after it is linked to an event | Reported | Chelle-Michou & Schaltegger 2023, Section 4.1 |
+| RD-010 | Isua host rocks are cut by 3.7-billion-year-old igneous rocks: a minimum age for the rocks, not for the shapes | Reported | Bell & Fournier 2026, Section 3.2 |
+| RD-011 | Isua belt 3.8–3.7 billion years old; metamorphism 3.7–3.6 and 2.8–2.6 billion years ago | Reported | Boyd et al. 2024, Introduction |
+| RD-012 | Strain hides the original structures in many places | Reported | Boyd et al. 2024, Introduction |
+| RD-013 | Rock dating sets the frame for the Isua debate but cannot decide it | Our reading | — |
+
+</details>
+
+**About the figures and the sources.** The three drawings on this page are not copied from any source. We drew them ourselves, and their shapes are made up. In the teaching model, only the half-life is real; the numbers of atoms are made up. The USGS publication is in the public domain in the United States, which means that anyone may use it; USGS asks only to be named as the source. The chapter by Chelle-Michou and Schaltegger and the paper by Boyd et al. are published under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Bell and Fournier (2026) use [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), which allows reuse for non-commercial purposes only. This page reports facts from all four in our own words, with a citation each time, and shows none of their figures, tables or text. Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

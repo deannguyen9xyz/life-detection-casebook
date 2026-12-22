@@ -1,0 +1,391 @@
+---
+title: "K2-18 b and DMS"
+subtitle: "One planet, one set of data, different answers"
+resources:
+  - claims.csv
+---
+
+::: {.short-answer}
+**Short answer.** The data do not settle it yet. [Read why](#answer).
+:::
+
+
+## The question
+
+Dimethyl sulfide, or **DMS**, is a small molecule made of carbon, hydrogen and sulfur. A related gas, dimethyl disulfide (**DMDS**), has two sulfur atoms. The scientists who reported them on K2-18 b write that on Earth, both gases are made only by living things, mainly by life in the sea [@madhusudhan2025, Sec. 4.2]. For this reason, finding them on another planet would draw great attention.
+
+K2-18 b is a planet that circles a small, cool red star. It is larger than Earth: its radius is 2.61 ± 0.09 times that of Earth, and its mass is 8.63 ± 1.35 times that of Earth. It orbits in the habitable zone of its star [@madhusudhan2025, Sec. 1]. The habitable zone is the range of distances from a star at which a planet could, under the right conditions, have liquid water on its surface.
+
+Several teams have studied the same observations of this planet, and their answers differ:
+
+- In 2025, Madhusudhan and colleagues reported signs of DMS or DMDS in data from the James Webb Space Telescope (JWST), at about 3σ (sigma). This is a way of writing how strongly the data favour one model over another [@madhusudhan2025, Sec. 3.2].
+- Other teams analysed the same data again. One concluded that the evidence for DMS or DMDS is not statistically significant [@luque2025, Abstract]. Another concluded that K2-18 b does not meet the standards of evidence for life [@stevenson2025, Abstract].
+
+So the question for this page is: **is there DMS on K2-18 b?** And how can one set of data give different answers?
+
+This page answers the question in four steps:
+
+1. The planet and the observations.
+2. What the scientists did.
+3. What they found.
+4. What the results mean, and what they do not mean.
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## 1. The planet and the observations {#observations}
+
+### Starlight through the edge of the air
+
+K2-18 b passes in front of its star once in each orbit, about every 33 days [@madhusudhan2025, Sec. 2.1]. During this **transit**, a little starlight passes through the edge of the planet's air on its way to the telescope. Gases in the air absorb some wavelengths of this light more than others. By measuring how much light is blocked at each wavelength, astronomers build a **transmission spectrum** of the air.
+
+This is the same idea as the orbiter in the [Mars methane case](../mars-methane/index.qmd), which looks at the Sun through the air of Mars. Here, the lamp is another star, and the planet is very far away, so the signal is tiny.
+
+::: {.techlink}
+**How does a telescope read a planet's air in starlight?** See [Transmission spectroscopy](../../techniques/transmission-spectroscopy.qmd), with drawings of a transit and a teaching model of how small the signal is.
+:::
+
+### The first look, in 2023
+
+JWST first observed K2-18 b with two instruments for near-infrared light, called NIRISS and NIRSpec. Together they covered wavelengths from about 0.9 to 5.2 micrometres. In 2023, Madhusudhan and colleagues reported methane at 5σ and carbon dioxide at 3σ. They added that the spectrum also suggests potential signs of DMS. The abstract gives no σ value for DMS [@madhusudhan2023, Abstract].
+
+Whether K2-18 b has an ocean is a separate debate. The 2023 paper describes it as a possible ocean world with an atmosphere rich in hydrogen [@madhusudhan2023, Abstract]. Other studies also test other kinds of planet, such as a small planet rich in gas, called a mini-Neptune [@schmidt2025, Sec. 5]. This page does not discuss that question.
+
+### The new look, in 2024
+
+On 25 and 26 April 2024, JWST watched one more transit with a third instrument, the Mid-Infrared Instrument (MIRI). The observation lasted 5.85 hours, of which 2.68 hours were in transit. It covered wavelengths from about 5 to 12 micrometres. The team left out the data below 5.6 micrometres [@madhusudhan2025, Sec. 2–2.1 and Appendix A.4].
+
+The 2025 claim rests on this **one MIRI transit**. Every other team in Section 3 analysed this same transit, except one team that added new near-infrared transits.
+
+::: {.techlink}
+**What are NIRISS, NIRSpec and MIRI?** See [the telescope: JWST](../../techniques/transmission-spectroscopy.qmd#jwst).
+:::
+
+## 2. What the scientists did {#methods}
+
+To get from telescope images to a statement about a gas, the scientists take three steps. At each step they make choices. Section 3 shows why these choices matter.
+
+**Step 1: Turn the images into a spectrum.** The raw data are images on a detector. A computer program, called a **pipeline**, turns them into a spectrum. This is called **data reduction**. The 2025 team used two independent pipelines, called JExoRES and JexoPipe [@madhusudhan2025, Sec. 2.1–2.2].
+
+Neighbouring wavelengths are then added together into **bins**, so that each point of the spectrum has a smaller error bar. The team used one bin size as its main choice, and also tested wider bins [@madhusudhan2025, Sec. 2.1–2.2].
+
+**Step 2: Fit model atmospheres.** A computer tries many model atmospheres and finds the ones that best match the spectrum. This is called a **retrieval**. Before it starts, the scientists decide which gases the models may contain. The 2025 team's main model contains four gases: DMS, DMDS, methane and carbon dioxide. It has 16 free parameters, such as the amount of each gas and the temperature [@madhusudhan2025, Sec. 3.1].
+
+::: {.techlink}
+**What is a retrieval?** See [Reading the spectrum: retrieval](../../techniques/transmission-spectroscopy.qmd#retrieval).
+:::
+
+**Step 3: Compare two models.** A retrieval does not say on its own whether a gas is there. To decide, the scientists compare two models and ask which one explains the data better, after allowing for the extra freedom of the larger model. The 2025 team made two main comparisons [@madhusudhan2025, Sec. 3.1–3.2]:
+
+- the four-gas model against a **flat line**, a spectrum with no features at all;
+- the four-gas model with DMS and DMDS against the same model without them.
+
+The result of each comparison is a number called a **Bayes factor**, which the team then turned into σ. Such a comparison is relative: it only says how well one model fits compared with another [@welbanks2025, Introduction].
+
+**Our reading.** Every σ value in this case belongs to one pair of models. Before two σ values can be compared, we need to know which two models each one compares.
+
+::: {.techlink}
+**What does a σ value mean, and why can two of them not always be compared?** See [How sure? Sigma and significance](../../concepts/how-sure-sigma-and-significance.qmd), with a teaching model of chance results when many places are searched.
+:::
+
+## 3. What they found {#found}
+
+### The 2025 claim {#claim}
+
+The 2025 team reported two main results from the MIRI transit:
+
+- The four-gas model explains the spectrum better than a flat line, at 3.4σ. Depending on the ranges allowed for the model's parameters, the value lies between 3.4σ and 3.8σ [@madhusudhan2025, Sec. 3.1].
+- The model with DMS and DMDS explains it better than the same model without them, at 3.2σ. Other tests of the same choice gave 2.9σ to 3.4σ [@madhusudhan2025, Sec. 3.2 and Table 2].
+
+From the fit, the team inferred about 10 parts per million by volume (ppmv) of DMS, DMDS or both, within 1σ [@madhusudhan2025, Sec. 4].
+
+The authors also stated the limits of their result. They called about 3σ the low end of what is usually required, and wrote that more observations are needed [@madhusudhan2025, Sec. 4.3]. They also noted that laboratory measurements of how DMS and DMDS absorb light were made in air like Earth's, at about room temperature and normal pressure [@madhusudhan2025, Sec. 4.1 and Appendix B].
+
+The paper shows its MIRI spectrum in Figure 2. Look at the measured points with their error bars, and at the shaded bands around the fitted model, which show its 1σ and 2σ ranges. [Published article](https://doi.org/10.3847/2041-8213/adc1c8)
+
+### Is there any feature at all? {#features}
+
+Taylor asked a simpler question first: does the MIRI spectrum contain any features, whatever gas made them? Taylor fitted simple bump shapes that are not tied to any gas. In 5 of 6 tests, a flat line was preferred. The best alternative reached about 2σ, which Taylor calls weak evidence [@taylor2025, Sec. 3 and Fig. 1].
+
+Taylor also argues that comparing a model with 16 parameters against a flat line with 1 parameter is not a like-for-like comparison. The result then depends on the **prior ranges**: the ranges of values that the scientists allow for each parameter before the fit [@taylor2025, Sec. 1].
+
+The claiming team notes that some of these bump shapes, the dips below the spectrum, are not physical. It adds that such a test is still useful as an independent check for features [@picaciamarra2026, Sec. 1].
+
+### Which molecule? {#molecule}
+
+Welbanks and colleagues started from a model with only methane and carbon dioxide. They then added one other molecule at a time. Of 90 molecules, 59 were favoured at 2σ or more in the MIRI data from one of the two pipelines. The top one was propyne, a hydrocarbon, at about 3.1σ [@welbanks2025, K2-18 b case study and Methods]. When hydrocarbons such as propyne were allowed in the model, the support for DMS or DMDS disappeared [@welbanks2025, Methods]. The claiming team notes that this study used only the MIRI data, and tests such candidates against the near-infrared data as well [@picaciamarra2026, Sec. 1].
+
+Figure 1 of the paper by Welbanks and colleagues shows how fast the number of possible models grows as more molecules are considered. It also shows that a detection depends on the model it is compared with. [Freely readable paper (arXiv, version 3)](https://arxiv.org/abs/2504.21788v3)
+
+The claiming team also searched widely. In 2026, they tested 661 molecules, each added alone to methane and carbon dioxide [@picaciamarra2026, Sec. 3.2.1–3.2.2]. In the MIRI data, several molecules passed their test. Chloroethane scored higher than DMS with both pipelines [@picaciamarra2026, Sec. 4.1 and Table 1]. Taking all the data together, the team concludes that only DMS passes consistently, while a few other gases give comparable fits [@picaciamarra2026, Abstract]. A later study by the same team compared the MIRI spectra of 10 planets. It found three molecules that passed in all five versions of the K2-18 b spectrum: DMS, diethyl sulfide and chloroethane [@binet2026, Sec. 4.2.2].
+
+### How are the data cut? {#binning}
+
+Stevenson and colleagues looked closely at the MIRI detector. Before binning, neighbouring channels jump up and down by about three times their error bars [@stevenson2025, Sec. 2.1.1 and Fig. 3].
+
+They then grouped the data into bins of 8 detector rows, and moved the start of the bins by one row at a time. This is like cutting the same loaf of bread into slices, starting a little further along each time. It gave 8 versions of the same spectrum, and a retrieval on each version gave a different answer:
+
+- 3 versions were flat;
+- 4 favoured chloroethane;
+- 1 favoured DMS or DMDS.
+
+None gave a detection above 3σ [@stevenson2025, Sec. 3.2 and Fig. 5]. When the near-infrared data were added, the 8 versions agreed with each other [@stevenson2025, Sec. 3.2 and Fig. 8]. The authors report that the large MIRI features do not fit well with the smaller features in the near-infrared data. They conclude that the MIRI features are most likely the result of **red noise**: noise in which neighbouring points do not vary independently, so that it can look like a feature [@stevenson2025, Abstract and Sec. 5].
+
+Figure 5 of their paper shows the results for the 8 positions of the bins. [Published article](https://doi.org/10.3847/1538-3881/ae0338)
+
+### Try it yourself: same data, different bins
+
+::: {.whatif}
+*Teaching model with made-up numbers. It does not use the K2-18 b data and does not recalculate any result from the papers.*
+
+The grey dots are 64 made-up measurements of a spectrum with **no gas feature at all**: the true spectrum is flat. Each measurement has an error bar of 100 ppm. Neighbouring measurements do not vary independently, as with red noise. The blue points group the measurements into bins of 8. The shaded band marks where a gas might absorb.
+
+Move the slider to change where the first bin starts. The measurements never change.
+
+```{=html}
+<div class="whatif-widget" id="bin-model">
+  <label for="binShift" class="whatif-label">Start of the first bin: <strong>measurement <span id="binShiftOut">1</span></strong></label>
+  <input type="range" id="binShift" min="0" max="7" step="1" value="0" aria-describedby="binResult">
+  <div class="whatif-result" id="binResult" aria-live="polite" aria-atomic="true">
+    <div class="whatif-number" id="binBumpOut">0.0</div>
+    <div class="whatif-caption">error bars: height of the highest bin in the shaded band, above the average of the other bins<br><span id="binMsgOut"></span></div>
+  </div>
+  <svg id="binChart" viewBox="0 0 320 232" width="100%" style="max-width:480px" role="img" aria-label="Made-up spectrum with grey measurements and blue bins"></svg>
+</div>
+<script>
+(function () {
+  var X = [15,43,188,82,-23,-89,136,30,98,114,30,50,63,-37,-142,-162,-167,-108,-236,-183,6,43,86,-92,134,1,145,219,92,-44,72,116,-53,-92,19,-107,-196,-74,-46,35,35,33,205,225,102,107,134,130,-55,195,-118,-170,10,54,-108,112,130,-112,-193,-248,78,-221,-237,-53];
+  var N = X.length, B = 8, ERR = 100, BERR = ERR / Math.sqrt(B);
+  var WLO = 26, WHI = 40;                                  /* shaded band, in measurement numbers */
+  var L = 40, R = 312, T = 12, BOT = 160, YMAX = 300;
+  var BLUE = "#257de0", ORANGE = "#e8601c", INK = "#191919", INK2 = "#5e5e5e", GREY = "#b4b4b4";
+  function xp(i) { return L + (i + 0.5) / N * (R - L); }
+  function yp(v) { return T + (YMAX - v) / (2 * YMAX) * (BOT - T); }
+  function render(shift) {
+    var bins = [];
+    for (var s = shift; s + B <= N; s += B) {
+      var sum = 0; for (var k = s; k < s + B; k++) sum += X[k];
+      bins.push({ c: s + (B - 1) / 2, v: sum / B });
+    }
+    var inside = bins.filter(function (b) { return b.c >= WLO && b.c <= WHI; });
+    var outside = bins.filter(function (b) { return b.c < WLO || b.c > WHI; });
+    var top = Math.max.apply(null, inside.map(function (b) { return b.v; }));
+    var base = outside.reduce(function (a, b) { return a + b.v; }, 0) / outside.length;
+    var h = (top - base) / BERR;
+    var msg = h < 0 ? "No bump: the band sits a little lower than the other bins."
+      : h < 1 ? "No bump: the band looks flat within the error bars."
+      : h < 2 ? "A small bump, one to two error bars high: hard to tell from scatter."
+      : "A bump more than two error bars high. Seen alone, this cut might suggest a gas.";
+    document.getElementById("binShiftOut").textContent = shift + 1;
+    document.getElementById("binShift").setAttribute("aria-valuetext", "measurement " + (shift + 1));
+    document.getElementById("binBumpOut").textContent = h.toFixed(1).replace("-", "\u2212");
+    document.getElementById("binMsgOut").textContent = msg + " The data are the same every time.";
+    var g = "";
+    g += '<rect x="' + xp(WLO - 0.5) + '" y="' + T + '" width="' + (xp(WHI + 0.5) - xp(WLO - 0.5)) + '" height="' + (BOT - T) + '" fill="' + ORANGE + '" fill-opacity="0.13"/>';
+    g += '<line x1="' + L + '" y1="' + yp(0) + '" x2="' + R + '" y2="' + yp(0) + '" stroke="' + INK2 + '" stroke-dasharray="3 3"/>';
+    g += '<line x1="' + L + '" y1="' + T + '" x2="' + L + '" y2="' + BOT + '" stroke="' + INK2 + '"/>';
+    [-300, 0, 300].forEach(function (v) { g += '<text x="' + (L - 4) + '" y="' + (yp(v) + 4) + '" font-size="12" text-anchor="end" fill="' + INK2 + '">' + v + '</text>'; });
+    g += '<text x="10" y="' + ((T + BOT) / 2) + '" font-size="12" fill="' + INK2 + '" text-anchor="middle" transform="rotate(-90 10 ' + ((T + BOT) / 2) + ')">Depth (ppm, made-up)</text>';
+    g += '<text x="' + ((L + R) / 2) + '" y="' + (BOT + 16) + '" font-size="12" fill="' + INK2 + '" text-anchor="middle">Wavelength (measurements 1 to 64)</text>';
+    for (var i = 0; i < N; i++) g += '<circle cx="' + xp(i) + '" cy="' + yp(X[i]) + '" r="1.8" fill="' + GREY + '"/>';
+    bins.forEach(function (b) {
+      var x = xp(b.c);
+      g += '<line x1="' + x + '" y1="' + yp(b.v + BERR) + '" x2="' + x + '" y2="' + yp(b.v - BERR) + '" stroke="' + BLUE + '" stroke-width="1.5"/>';
+      g += '<circle cx="' + x + '" cy="' + yp(b.v) + '" r="3.6" fill="' + BLUE + '"><title>Bin of measurements ' + Math.round(b.c - 2.5) + ' to ' + Math.round(b.c + 4.5) + ': ' + Math.round(b.v) + ' ppm</title></circle>';
+    });
+    g += '<text x="' + L + '" y="' + (BOT + 32) + '" font-size="12" fill="' + INK2 + '">Grey: single measurements.</text>';
+    g += '<text x="' + L + '" y="' + (BOT + 47) + '" font-size="12" fill="' + INK2 + '">Blue: bins of 8, with error bars.</text>';
+    g += '<text x="' + L + '" y="' + (BOT + 62) + '" font-size="12" fill="' + INK2 + '">Orange band: where a gas might absorb.</text>';
+    var chart = document.getElementById("binChart");
+    chart.innerHTML = g;
+    chart.setAttribute("aria-label", "Made-up flat spectrum. With the first bin starting at measurement " + (shift + 1) + ", the highest bin in the shaded band is " + h.toFixed(1) + " error bars above the other bins.");
+  }
+  var slider = document.getElementById("binShift");
+  slider.addEventListener("input", function () { render(parseInt(slider.value, 10)); });
+  render(parseInt(slider.value, 10));
+})();
+</script>
+```
+
+**What to notice:** the same flat data can show no bump, a small bump or a bump of more than two error bars, depending only on where the bins start. The error bars of the bins assume that neighbouring measurements vary independently; with red noise they do not, so the bins can look more certain than they are. This model does not show that the K2-18 b features are noise. It shows why Stevenson and colleagues tested every bin position, not only one.
+:::
+
+::: {.techlink}
+**Another processing choice.** In the [Venus phosphine case](../venus-phosphine/index.qmd#baseline), whether a faint radio line stands out depends on how the smooth level under it is drawn. That case has its own teaching model, [Draw the baseline](../venus-phosphine/index.qmd#draw-baseline).
+:::
+
+### All three instruments together {#joint}
+
+Luque and colleagues fitted the NIRISS, NIRSpec and MIRI data together, from 0.6 to 12 micrometres, with data from several pipelines [@luque2025, Abstract]. The evidence for DMS or DMDS depended on the pipeline. With one pipeline (JExoRES) there was none; with another (exoTEDRF) the two gases were only weakly favoured [@luque2025, Sec. 4]. They concluded that there is no statistical significance for DMS or DMDS in the atmosphere of K2-18 b [@luque2025, Abstract].
+
+Figure 2 of their paper shows the joint spectrum from 0.6 to 12 micrometres, with five models. [Published article](https://doi.org/10.1051/0004-6361/202555580)
+
+### The near-infrared data {#near-infrared}
+
+The 2023 near-infrared data have also been analysed again:
+
+- **Many ways of handling the data.** Schmidt and colleagues tried 60 ways of handling the data and ran more than 250 retrievals. They confirmed methane. DMS reached at best 2.2σ, which they call weak evidence at best, and only with one pipeline and fairly wide bins [@schmidt2025, Sec. 4.2.1].
+- **An offset between instruments.** NIRISS and NIRSpec are separate instruments, so their spectra may sit slightly higher or lower than each other. Many analyses allow for this with an **offset**. In the claiming team's 2026 search, DMS passed in the near-infrared data, but only when no offset was assumed. With one offset, no molecule passed [@picaciamarra2026, Sec. 4.3 and Table 2].
+- **A spot on the star.** During the NIRISS transit, the planet passed over a star spot. Correcting for it shifts the whole spectrum by less than one error bar. Even so, the authors report that this shift affects what they infer about the planet's air [@fernandezrodriguez2026, Sec. 4.1–4.2 and 7.1]. Across 12 versions of the spectrum, DMS appeared only as hints in simplified set-ups, and it vanished in the most complete models [@fernandezrodriguez2026, Abstract and Sec. 7.2].
+- **New data.** A team added four NIRSpec transits to the earlier data. With a separate offset allowed for each detector, they see no strong case for DMS; a weak sign appears in only some of their analyses [@hu2025, Abstract].
+
+::: {.techlink}
+**How can a spot on the star change a planet's spectrum?** See [what transmission spectroscopy cannot tell you](../../techniques/transmission-spectroscopy.qmd#limits).
+:::
+
+### Putting the analyses side by side {#side-by-side}
+
+![Seven choices between the telescope data and an answer. At each step, the teams in this case made different choices, and a different path can lead to a different answer. Own drawing; it shows no data.](figures/k2b_chain_of_choices.svg){fig-alt="A column of seven boxes joined by arrows, ending in an answer box. 1 Data: which observations. 2 Pipeline: which program makes the spectrum. 3 Bins: how wide, and where the first starts. 4 Joining instruments: an offset or not. 5 Molecules allowed: a few gases or hundreds. 6 Models compared: against a flat line, or with and without one gas. 7 Writing the strength: which table turns a Bayes factor into sigma, or none. Answer: is there DMS?" width="100%"}
+
+| Team | Data | Main choice | What they found for DMS |
+|---|---|---|---|
+| Madhusudhan et al. 2025 (claiming team) | MIRI | Four-gas model; two pipelines | Model with DMS and DMDS preferred at 3.2σ over the same model without them |
+| Taylor 2025 | MIRI | Bump shapes not tied to any gas | No gas tested; a flat line preferred in 5 of 6 tests |
+| Welbanks et al. | MIRI | 90 molecules, one at a time | 59 of 90 favoured at 2σ or more (one pipeline); DMS and DMDS lose support when hydrocarbons are allowed |
+| Pica-Ciamarra et al. 2026 (claiming team) | MIRI and near-infrared | 661 molecules, one at a time | Chloroethane above DMS in MIRI; DMS passes in the near-infrared only with no offset |
+| Binet et al. 2026 (claiming team) | MIRI, 10 planets | One molecule at a time | DMS one of three molecules that pass in all five versions of the spectrum |
+| Stevenson et al. 2025 | MIRI | 8 positions of the bins | 1 of 8 versions favours DMS or DMDS; none above 3σ |
+| Luque et al. 2025 | All three instruments | Joint fit; several pipelines | From none to weak, depending on the pipeline |
+| Schmidt et al. 2025 | Near-infrared | 60 ways of handling the data | At best 2.2σ, with one pipeline only |
+| Fernández-Rodríguez et al. 2026 | Near-infrared | 12 versions; star-spot correction | Hints only in simplified set-ups |
+| Hu et al. 2025 | Four new NIRSpec transits | New data | No strong case; a weak sign in some analyses |
+
+: The analyses of K2-18 b described on this page, as of December 2026. "Claiming team" marks papers by the team that reported DMS in 2025. Each result belongs to its own comparison; the sections above give the conditions.
+
+The teams also write the strength of their evidence in different ways. Many use a widely used table that turns a Bayes factor of 3 into 2σ [@luque2025, Sec. 3]. Others use a table that gives values about 1σ lower [@fernandezrodriguez2026, Sec. 5]. One team gives no σ at all. Its authors explain that writing a Bayes factor of 3 as 2σ would be misleading, because the two do not mean the same chance of a false alarm [@luque2025, Sec. 3].
+
+## 4. So, is there DMS on K2-18 b? {#answer}
+
+**The data do not settle it yet.** The teams agree on some points and still disagree on others.
+
+### What the evidence shows, and what it does not show
+
+What the evidence shows:
+
+- In the 2025 team's own analysis, a model with DMS and DMDS explains the MIRI spectrum better than the same model without them [@madhusudhan2025, Sec. 3.2].
+- Several other molecules can explain the same MIRI spectrum as well as DMS, or better [@welbanks2025, K2-18 b case study; @picaciamarra2026, Sec. 4.1–4.2].
+- The answer changes with the choices made in handling the data: the pipeline, the position of the bins and the offset between instruments [@luque2025, Sec. 4; @stevenson2025, Sec. 3.2; @picaciamarra2026, Sec. 4.3].
+
+What the evidence does not show:
+
+- That DMS is the gas behind the MIRI features. Other molecules fit as well or better.
+- That the MIRI features come from the planet rather than from the detector. This is still debated.
+- Anything about life. Even if DMS were there, its source would still have to be tested.
+
+**Our reading.** The σ values in this case do not measure the same thing. One compares a four-gas model with a flat line. Another compares a model with and without DMS. Others compare one added molecule with methane and carbon dioxide alone. They also use different tables to turn Bayes factors into σ. So a 3.2σ and a 2.2σ from different teams cannot simply be ranked.
+
+**Our reading.** The teams mostly disagree because of the choices they made, not because they had different data.
+
+### Where the teams agree, and where they do not
+
+As of December 2026, the claiming team and the other teams agree on three points:
+
+- The MIRI spectrum allows several candidate molecules, not only DMS [@picaciamarra2026, Sec. 4.1–4.2; @binet2026, Sec. 4.2.2; @welbanks2025, K2-18 b case study].
+- The evidence for any single molecule is at most weak to moderate. The claiming team itself calls its newest results "hints" [@binet2026, Abstract and Sec. 5].
+- More observations are needed [@madhusudhan2025, Sec. 4.3; @binet2026, Abstract; @luque2025, Abstract].
+
+They still disagree on two points:
+
+- **Are the MIRI features real?** The claiming team argues that similar features in several planets make pure noise unlikely [@binet2026, Sec. 2.2.4 and 5]. Stevenson and colleagues attribute the features to red noise [@stevenson2025, Abstract and Sec. 5].
+- **Is DMS the preferred molecule?** The claiming team finds DMS to be the only candidate that passes consistently in all the data. In the near-infrared data, this holds only if no offset between the instruments is assumed [@picaciamarra2026, Abstract and Sec. 4.3]. The other teams find no preference for DMS [@schmidt2025, Sec. 4.2.1; @fernandezrodriguez2026, Sec. 7.2; @luque2025, Abstract].
+
+### Who is right?
+
+The published papers do not settle this, and this page does not choose a winner. When we checked (14 December 2026), the newest paper from the claiming team, from September 2026, still described the molecular evidence as hints [@binet2026, Abstract]. We found no new JWST observation of K2-18 b beyond those described here. This page will be updated when new results appear.
+
+### What could change the answer?
+
+- **More MIRI transits.** The two sides estimate very different numbers, because they ask different questions:
+  - The 2025 team estimates that one to three more MIRI transits, about 8 to 24 hours of observing, could raise the result to 4σ to 5σ [@madhusudhan2025, Sec. 4.3].
+  - Luque and colleagues estimate that about 25 more MIRI transits (26 ± 13 in their simulations) would be needed to reject a flat line at 3σ in favour of DMS and DMDS features. Their estimate takes as true the DMS and DMDS model fitted to the data from all three instruments. They note that about three transits can be observed each year [@luque2025, Abstract and Sec. 4.2].
+- **A list of molecules fixed in advance.** The claiming team itself names the testing of many molecules, one at a time, as a problem that future work should measure. It also argues that finding the same molecule in several datasets and with several programs makes a real signal more likely [@picaciamarra2026, Sec. 6.1].
+
+**Our reading.** The first estimate assumes that the MIRI features are real, at the size fitted to the MIRI data alone. The second assumes a smaller signal and asks a different question. The two numbers should not be compared without these conditions. Deciding before an analysis which molecules will be tested, and how the many tests will be counted, would make a future result easier to judge.
+
+### What does this say about life? {#biology}
+
+**Nothing yet.** First, a gas must be shown to be really there, and to be the gas that the data point to. This case has not yet passed these first two steps.
+
+Even then, the source would still be open. The 2025 authors write that on Earth, DMS and DMDS come only from life. In the same section, they note that laboratory experiments have made both gases without life, from mixtures of hydrogen sulfide and methane exposed to ultraviolet light or electric sparks. They argue that such sources are unlikely to explain the amounts they inferred, and they state that these non-living routes need more laboratory and theoretical work [@madhusudhan2025, Sec. 4.2–4.3].
+
+See [the four steps from a signal to life](../../concepts/signal-identity-source-biology.qmd#steps): for K2-18 b, the first step, the signal, is still open.
+
+::: {.techlink}
+**What else could make a signal look like a gas?** See [Look-alikes and misses](../../concepts/look-alikes-and-misses.qmd#signal).
+:::
+
+## What this case teaches
+
+- The same data can give different answers when the choices in handling them differ. Ask which choices were made.
+- A σ value always compares two models. Ask which two, and how the number was converted.
+- Testing many molecules makes a chance match more likely.
+- Read the authors' own caveats as part of the result.
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| DMS, DMDS | Dimethyl sulfide and dimethyl disulfide, two small molecules made of carbon, hydrogen and sulfur. |
+| Habitable zone | The range of distances from a star at which a planet could, under the right conditions, have liquid water on its surface. |
+| Transit | The passage of a planet in front of its star, as seen from the telescope. [More](../../techniques/transmission-spectroscopy.qmd#idea) |
+| Transmission spectrum | How much starlight is blocked at each wavelength during a transit. [More](../../techniques/transmission-spectroscopy.qmd#spectrum) |
+| Micrometre | One millionth of a metre. Infrared light has wavelengths of about one micrometre and longer. |
+| JWST | The James Webb Space Telescope. [More](../../techniques/transmission-spectroscopy.qmd#jwst) |
+| NIRISS, NIRSpec, MIRI | Three JWST instruments: two for near-infrared light and one for mid-infrared light. |
+| ppm, ppmv | Parts per million. ppmv means parts per million by volume: how many molecules of a gas there are in every million molecules of air. |
+| Pipeline, data reduction | A computer program that turns raw detector images into a spectrum, and the process of doing so. |
+| Bin | A group of neighbouring wavelengths added together into one point of the spectrum. |
+| Retrieval | Fitting many model atmospheres to a spectrum to find the ones that match best. [More](../../techniques/transmission-spectroscopy.qmd#retrieval) |
+| Model | A calculation that predicts what the spectrum should look like under stated conditions. |
+| Flat line | A model spectrum with no features at all. |
+| Prior range | The range of values allowed for a parameter before the fit. |
+| Bayes factor | A number that says how much better one model explains the data than another. [More](../../concepts/how-sure-sigma-and-significance.qmd#models) |
+| σ (sigma) | On this page, a way of writing a Bayes factor on the scale used for measurement errors. Different tables give different values for the same Bayes factor. [More](../../concepts/how-sure-sigma-and-significance.qmd#models) |
+| Offset | A shift up or down between the spectra of two instruments, allowed for in the fit. |
+| Red noise | Noise in which neighbouring points do not vary independently, so that it can look like a feature. |
+| Star spot | A cooler, darker patch on the surface of a star. |
+| Hydrocarbon | A molecule made only of carbon and hydrogen, such as propyne. |
+| Chloroethane | A small molecule made of carbon, hydrogen and chlorine, one of the other candidates tested. |
+
+## Check the evidence
+
+All results and numbers on this page come from eleven papers about K2-18 b, listed in the references. Ten of them can be reused under a licence called CC BY 4.0, one of them in its arXiv version. The study by Hu et al. (2025) is used only through its abstract, without numbers. General explanations, such as what a transit, a bin or an offset is, are standard background in astronomy. All claims were checked against the papers, and all licences against the publishers' records, on 14 December 2026. A newer version of the Hu et al. preprint, dated 15 December 2026, has a changed summary; this page follows it (checked on 22 December 2026). [Download the full claim table (CSV)](claims.csv).
+
+Two notes on the sources:
+
+- The paper by Welbanks et al. was published in *Nature Astronomy* (doi:10.1038/s41550-025-02730-4). This page uses its freely licensed arXiv version 3, whose title was revised to match the published version.
+- The σ values on this page are given exactly as each team states them. They are not converted to one common scale.
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where in the paper |
+|---|---|---|---|
+| K2B-043 | On Earth, DMS and DMDS are made only by life, mainly in the sea (the authors' statement) | Authors' statement | Madhusudhan et al. 2025, Sec. 4.2 |
+| K2B-042 | Radius 2.61 ± 0.09 and mass 8.63 ± 1.35 times Earth's; habitable zone; orbit about 33 days | Reported | Madhusudhan et al. 2025, Sec. 1, 2.1 |
+| K2B-001, K2B-002 | 2023: NIRISS and NIRSpec, about 0.9–5.2 µm; methane 5σ, carbon dioxide 3σ; potential signs of DMS | Reported | Madhusudhan et al. 2023, Abstract |
+| K2B-045, K2B-046 | Possible ocean world; other studies also test a mini-Neptune | Reported | Madhusudhan et al. 2023, Abstract; Schmidt et al. 2025, Sec. 5 |
+| K2B-003 to K2B-005 | One MIRI transit, 25–26 April 2024; two pipelines; four-gas model with 16 parameters | Reported | Madhusudhan et al. 2025, Sec. 2–3.1, Appendix A.4 |
+| K2B-006 to K2B-008 | 3.4σ against a flat line (3.4σ–3.8σ); 3.2σ with against without DMS and DMDS (2.9σ–3.4σ); about 10 ppmv | Reported | Madhusudhan et al. 2025, Sec. 3.1–4, Table 2 |
+| K2B-010, K2B-011 | The authors' caveats; one to three more transits for 4σ–5σ; laboratory data for Earth-like air near room conditions | Authors' statement | Madhusudhan et al. 2025, Sec. 4.1, 4.3, Appendix B |
+| K2B-012, K2B-013 | Flat line preferred in 5 of 6 tests; the comparison is not like-for-like | Reported; author's argument | Taylor 2025, Sec. 1–4, Fig. 1 |
+| K2B-047 | The claiming team's notes on Taylor (dips not physical, test still useful) and on Welbanks et al. (MIRI only) | Authors' argument | Pica-Ciamarra et al. 2026, Sec. 1 |
+| K2B-014, K2B-015 | 59 of 90 molecules at 2σ or more (one pipeline only); propyne top at about 3.1σ; DMS and DMDS lose support when hydrocarbons are allowed | Reported | Welbanks et al., arXiv v3, "A Case Study: The MIRI/LRS Transmission Spectrum of K2-18b" and Methods, "Alternative Simplified Models" |
+| K2B-028, K2B-029, K2B-048 | 661 molecules; chloroethane above DMS in MIRI (ln B 3.1 and 4.0 against 2.2 and 2.5); only DMS passes consistently, a few other gases give comparable fits | Reported; authors' conclusion | Pica-Ciamarra et al. 2026, Abstract, Sec. 3.2.1–4.1, Table 1 |
+| K2B-030, K2B-031 | Near-infrared: DMS passes (ln B 2.8–3.0) only with no offset; with one offset, none passes (DMS 0.4–0.8); many tests named as a problem, and repeated passes argued to favour a real signal | Reported; authors' statement | Pica-Ciamarra et al. 2026, Sec. 4.3, 6.1, Table 2 |
+| K2B-035, K2B-036 | 10-planet survey; three molecules pass in all five K2-18 b spectra; "hints"; pure noise unlikely | Reported; authors' argument | Binet et al. 2026, Abstract, Sec. 2.2.4, 4.2.1–4.2.2, 5, Table 4 |
+| K2B-021 to K2B-024 | Neighbouring channels differ by 663 ppm, about 3.1 times the error; 8 bin positions give 3 flat, 4 chloroethane, 1 DMS or DMDS; red noise | Reported; authors' assessment | Stevenson et al. 2025, Abstract, Sec. 2.1.1, 3.2, 5, Figs. 3, 5 and 8 |
+| K2B-017 to K2B-020 | Joint fit; none or weak evidence, depending on the pipeline; no statistical significance; about 25 more transits; no σ conversion | Reported; authors' statement | Luque et al. 2025, Abstract, Sec. 3, 4, 4.2 |
+| K2B-025 | Methane confirmed; DMS at best 2.2σ (Bayes factor 3.9), weak evidence at best, with one pipeline at fairly low resolution | Reported | Schmidt et al. 2025, Abstract, Sec. 4.2.1 |
+| K2B-032 to K2B-034 | Star-spot shift of about +15 ppm (or +24 ppm) against error bars of about 70 ppm; DMS hints only in simplified set-ups; the lower σ table | Reported | Fernández-Rodríguez et al. 2026, Abstract, Sec. 4.1–4.2, 5, 7.1–7.2 |
+| K2B-027 | Four new NIRSpec transits; no strong case for DMS, a weak sign in some analyses | Reported | Hu et al. 2025, Abstract only |
+| K2B-044 | DMS and DMDS made without life in laboratories; non-living routes need more work | Authors' statement | Madhusudhan et al. 2025, Sec. 4.2–4.3 |
+| K2B-038 to K2B-041 | The σ values compare different things; the disagreement comes from choices; agreement and disagreement as of December 2026; the two transit estimates answer different questions | Our reading | — |
+
+</details>
+
+**About the figures and the sources.** The drawing on this page is not copied from any source; we drew it ourselves, and it shows no data. In the teaching model, all numbers are made up. This page shows no figures from the papers. It names the figures to look at, says what they show, and links to the papers. Ten of the papers can be reused under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). In simple words, this licence lets anyone reuse the content, also on a website like this one, if the authors and the paper are named, the licence is linked, and any changes are stated. This page reports facts and numbers from these papers in our own words, with a citation each time, and shows none of their figures, tables or text. The study by Hu et al. (2025) is a preprint without an open licence, so this page uses only its abstract, in our own words and without numbers. Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

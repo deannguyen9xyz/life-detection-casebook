@@ -1,0 +1,127 @@
+---
+title: "Mass spectrometry"
+subtitle: "How scientists weigh single molecules"
+---
+
+## In one sentence {#summary}
+
+A **mass spectrometer** measures the mass of molecules very precisely, by giving them an electric charge and sorting them by mass.
+
+Used in the Casebook: [Bennu amino acids](../cases/bennu-amino-acids/index.qmd), [Enceladus phosphate](../cases/enceladus-phosphate/index.qmd#grain-measurements), [Venus phosphine](../cases/venus-phosphine/index.qmd#pioneer) and [rock dating](rock-dating.qmd#zircon).
+
+Difficult words are explained in the list [at the end of the page](#words).
+
+## The idea: weighing molecules one by one {#idea}
+
+Molecules are far too small to put on a balance. But a molecule with an electric charge can be moved by electric and magnetic forces. Light molecules move more easily than heavy ones. A mass spectrometer uses this difference to sort molecules by their mass.
+
+## Inside the instrument {#instrument}
+
+![The main parts of a mass spectrometer. The ion source gives each molecule an electric charge. The mass analyser sorts the charged molecules by mass. The detector counts them. The result is a mass spectrum with one line for each mass. Own drawing.](figures/ms_instrument.svg){fig-alt="Diagram of three boxes in a row: ion source with three charged coloured balls, mass analyser in which three dotted paths separate, and detector. An arrow leads down to a graph with three vertical lines of different heights." width="100%"}
+
+1. **Ion source.** Each molecule gets an electric charge. A molecule with a charge is called an **ion**.
+2. **Mass analyser.** It sorts the ions by mass. More exactly, it sorts them by their mass divided by their charge, written **m/z**. For an ion with a single charge, m/z is simply its mass.
+3. **Detector.** It counts how many ions arrive at each m/z.
+4. **Mass spectrum.** The result: a graph with one line, or narrow peak, for each mass.
+
+There are several kinds of mass analyser. They work in different ways, but they all sort ions by m/z.
+
+## Exact mass: why decimals matter {#exact-mass}
+
+Atoms do not have whole-number masses. A carbon-12 atom has a mass of exactly 12 by definition. But a hydrogen atom has a mass of about 1.0078, a nitrogen atom about 14.0031, and an oxygen atom about 15.9949. So two molecules made of different atoms can have almost the same mass, but not exactly the same.
+
+A simple example is two gases in air: carbon monoxide (CO) and nitrogen (N₂). Rounded to whole numbers, both have a mass of 28. With the decimals, CO has a mass of 27.9949 and N₂ a mass of 28.0061.
+
+![Carbon monoxide and nitrogen in a mass spectrum. Top: an instrument with low resolution shows one broad peak near 28. Bottom: an instrument with high resolution shows two separate peaks, at 27.995 for CO and 28.006 for N₂. The masses are calculated from standard atomic masses; the peak shapes are made up. Own drawing.](figures/ms_resolution.svg){fig-alt="Two graphs of mass from 27.97 to 28.03. Top: one wide peak centred near 28.00. Bottom: two narrow peaks, labelled CO at 27.995 and N2 at 28.006." width="100%"}
+
+An instrument that can separate such close masses is called a **high-resolution mass spectrometer**. With it, scientists can check whether a peak has exactly the mass expected for a molecule, not just roughly the right mass.
+
+**An example from Venus.** Phosphine (PH₃) and hydrogen sulfide (H₂S) both have a mass of 34, rounded to whole numbers. With the decimals, PH₃ has a mass of 33.9972 and H₂S a mass of 33.9877 (our calculation from standard atomic masses). In 1978, a mass spectrometer on the Pioneer Venus probe measured the air inside the clouds of Venus. Mogul and colleagues re-examined its data. They write that the instrument could not separate the two gases, and that this would need a finer instrument. They fitted the peak as a mixture, about 82% phosphine and 18% hydrogen sulfide at 51.3 km [@mogul2021, Sec. 2.2]. See [the probe inside the clouds](../cases/venus-phosphine/index.qmd#pioneer) on the Venus page.
+
+### How close is close enough? Parts per million {#ppm}
+
+The difference between a measured mass and the expected mass is often given in **parts per million (ppm)**. A difference of 1 ppm is one millionth of the mass.
+
+In the Bennu study, the amino acids were identified by comparing their retention time and their exact mass with standards measured on the same day [@glavin2025, Extended Data fig. 2]. The paper's supplement gives the rule for the high-resolution instrument: the measured mass had to lie within 3 ppm of the expected mass, and the glow of the label (fluorescence) had to match the standard as well [@glavin2025, Supplementary Information, "LC-FD/HRMS analyses"]. A second mass spectrometer used in the study, of a different kind, allowed up to 10 ppm [@glavin2025, Supplementary Information, "LC-FD/ToF-MS analyses"]. The caption of the paper's Extended Data Figure 2 gives a 5 ppm mass accuracy for the mass chromatograms it shows [@glavin2025, Extended Data fig. 2].
+
+For glycine with its label, the expected m/z is 337.08527 [@glavin2025, fig. 3a]. Our arithmetic: 3 millionths of 337.08527 is about 0.0010. So a mass within 3 ppm lies between about 337.0843 and 337.0863.
+
+## Isotopes: the same element, slightly different masses {#isotopes}
+
+Atoms of the same element do not all have the same mass. Most carbon atoms are **carbon-12**, but about 1 in 100 is **carbon-13**, which is about one mass unit heavier. These versions of an element are called **isotopes**.
+
+So a mass spectrum shows not one line for each molecule, but a small group of lines. The largest line, called **M**, comes from molecules in which every carbon atom is carbon-12. A smaller line, **M + 1**, comes mostly from molecules that contain one carbon-13 atom.
+
+![The isotope lines of a made-up molecule with ten carbon atoms. M: all carbon atoms are carbon-12. M + 1: one heavy atom, mostly carbon-13; this line is about 11% as tall as M. M + 2: two heavy atoms; very small. Own drawing.](figures/ms_isotopes.svg){fig-alt="Graph with three vertical lines. A tall line M, a short line M plus 1 about one tenth as tall, and a very small line M plus 2." width="100%"}
+
+**Why isotopes matter for life detection.** The mix of isotopes in a molecule can depend on where and how the molecule formed. Molecules made in space can have a different mix from molecules made on Earth. So measuring the isotopes of a molecule can help to show whether it came from the sample or from contamination on Earth. Special instruments, called **isotope-ratio mass spectrometers**, measure these small differences very precisely. See [Isotope analysis](isotope-analysis.qmd) for how they work and what they can show.
+
+In the Bennu study, the authors state that isotope measurements of valine are needed to find out where the extra L-valine came from [@glavin2025, Results]. See Section 4 of the [Bennu case](../cases/bennu-amino-acids/index.qmd).
+
+## Why chromatography and mass spectrometry work together {#together}
+
+A mass spectrometer cannot tell apart molecules that have the same atoms arranged in a different way. They have exactly the same mass.
+
+![Valine and isovaline are made of the same atoms, so they have the same mass. Left: a mass spectrometer alone shows both on one line. Right: chromatography first separates them in time; the mass spectrometer then measures the same mass at two different times. The mass is calculated from standard atomic masses; the times are made up. Own drawing.](figures/lcms_together.svg){fig-alt="Two panels. Left, titled mass spectrometer only: one vertical line at mass 117.079, coloured blue and orange, labelled both on one line; cannot tell them apart. Right, titled chromatography first: a chromatogram with two peaks labelled valine and isovaline; time and mass together." width="100%"}
+
+Valine and isovaline are an example. Both are amino acids made of five carbon atoms, eleven hydrogen atoms, one nitrogen atom and two oxygen atoms. Both appear in the Bennu case. The L and D forms of one amino acid also have exactly the same mass.
+
+So scientists often connect a [liquid chromatography](chromatography.qmd) instrument to a mass spectrometer. The column separates molecules in time; the mass spectrometer measures the mass of whatever comes out at each moment. This combination is written **LC-MS**. A peak then has to pass two independent checks, time and mass, as in the Bennu study.
+
+## What mass spectrometry can tell you, and what it cannot {#limits}
+
+What it can tell you:
+
+- The mass of a molecule, very precisely. With high resolution, this often narrows down which atoms the molecule contains.
+- With a standard, how much of a molecule there is.
+- With isotope measurements, clues to where a molecule formed.
+
+What it cannot tell you on its own:
+
+- How the atoms are arranged. Molecules with the same atoms have the same mass. For this, it needs help from [chromatography](chromatography.qmd) or other methods.
+- Whether a molecule came from the sample or from the laboratory. A [blank](chromatography.qmd#standards) is still needed.
+- Whether the size of the signal is right. Salts and other material in the sample can weaken or strengthen it (see [matrix effects](../concepts/matrix-effects.qmd#four-ways)).
+- Whether life made the molecule.
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Mass spectrometer | An instrument that measures the mass of molecules very precisely. |
+| Ion | A molecule or atom with an electric charge. |
+| m/z | Mass divided by charge. For an ion with one charge, it is the mass. |
+| Mass spectrum | A graph of how many ions arrive at each m/z. |
+| High resolution | The ability to separate two very close masses. |
+| Exact mass | The mass of a molecule calculated with the decimals of each atom's mass. |
+| ppm | Parts per million. A match within 3 ppm means the measured mass differs from the expected mass by less than 3 millionths of it. |
+| Isotopes | Atoms of the same element with slightly different masses. |
+| Carbon-12, carbon-13 | The two stable isotopes of carbon. Carbon-13 is about one mass unit heavier. |
+| LC-MS | Liquid chromatography connected to a mass spectrometer. |
+
+## Check the evidence
+
+The facts about the Bennu study come from Glavin et al. (2025). They are the same claims as in the [Bennu case](../cases/bennu-amino-acids/index.qmd), where they were checked against the published paper on 8 December 2026, and against its Supplementary Information on 12 December 2026. The facts about the Pioneer Venus probe come from Mogul et al. (2021); they repeat a claim from the [Venus phosphine case](../cases/venus-phosphine/index.qmd#pioneer), checked against the paper on 21 December 2026. The exact masses are our own calculations from standard atomic masses (C = 12 exactly, H = 1.007825, N = 14.003074, O = 15.994915, P = 30.973762, S = 31.972071). The other explanations on this page are standard background in analytical chemistry.
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where |
+|---|---|---|---|
+| BEN-003 | Bennu amino acids measured with a high-resolution mass spectrometer, after an OPA/NAC label | Reported | Glavin et al. 2025, Fig. 3; Extended Data Fig. 2 |
+| BEN-004 | Identification by retention time and exact mass compared with standards; mass chromatograms at 5 ppm | Reported | Glavin et al. 2025, Extended Data Fig. 2 |
+| BEN-021 | High-resolution instrument: fluorescence as a third check, mass within 3 ppm; second instrument: up to 10 ppm | Reported | Glavin et al. 2025, Supplementary Information |
+| BEN-005 | Labelled glycine tracked at m/z 337.08527 | Reported | Glavin et al. 2025, Fig. 3a |
+| — | 3 ppm of 337.08527 is about 0.0010 | Derived (our arithmetic) | — |
+| VEN-073 | Pioneer Venus probe: PH₃ and H₂S could not be separated at mass 34; peak fitted as about 82% PH₃ and 18% H₂S at 51.3 km | Reported | Mogul et al. 2021, Sec. 2.2 |
+| — | Exact masses of CO (27.9949), N₂ (28.0061), valine/isovaline (117.0790), PH₃ (33.9972) and H₂S (33.9877) | Derived (our calculation) | — |
+| BEN-011 | Isotope measurements of valine are needed to find the source of the extra L-valine | Proposed test (authors) | Glavin et al. 2025, Results |
+| — | Ions and m/z; resolution; ppm; isotopes and the M + 1 line; LC-MS | Background | — |
+
+</details>
+
+**About the figures and the sources.** The drawings on this page are not copied from a paper. We drew them ourselves. The peak shapes are made up; the masses are our own calculations. Glavin et al. (2025) is published under a licence called [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Mogul et al. (2021) is published under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), which allows reuse for non-commercial purposes. This page reports facts from these papers in our own words, with a citation each time, but it does not show any of their figures. Our use of the papers does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

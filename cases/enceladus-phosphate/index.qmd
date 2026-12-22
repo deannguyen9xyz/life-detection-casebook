@@ -1,0 +1,349 @@
+---
+title: "Phosphate in Enceladus’s ice grains"
+subtitle: "How much can a grain of ice tell us about an ocean?"
+resources:
+  - claims.csv
+---
+
+::: {.short-answer}
+**Short answer.** The finding shows that a nutrient needed by known life is available. Whether anything lives in the ocean remains open. [Read why](#so-is-this-a-sign-of-life).
+:::
+
+
+```{=html}
+<style>
+  #quarto-document-content table,
+  #quarto-document-content .csl-entry {
+    overflow-wrap: anywhere;
+  }
+  .ep-range { white-space: nowrap; }
+</style>
+```
+
+## The question
+
+Enceladus is an icy moon of Saturn. Beneath its ice lies an ocean. Water vapour and grains of ice spray into space from cracks near the moon’s south pole. Some grains escape into orbit around Saturn and feed its E ring [@postberg2023phosphate, Introduction].
+
+The Cassini spacecraft recorded signals from some of those grains. Years later, scientists used the signals to look for phosphate, a chemical form of phosphorus. All known life needs phosphorus. **How did the team go from a few ice grains to an estimate of phosphate in the ocean?** [@postberg2023phosphate, Introduction; @randolphflagg2023phosphate, Abstract].
+
+The [word list](#words) explains the measurement terms used below.
+
+## 1. The sample came from Saturn’s E ring
+
+Cassini encountered the grains while travelling through Saturn’s E ring. The team focused on grains that gave strong signals from sodium salts. The paper calls these salt-rich grains **Type 3**. The team used this group because earlier work linked such grains to droplets from Enceladus’s ocean [@postberg2023phosphate, Introduction and Methods, CDA dataset].
+
+![How an ice grain travels from Enceladus towards Cassini. The arrows follow grains from the buried ocean to the plume and then to Saturn’s E ring. Own drawing based on the sampling description in Postberg et al. (2023).](figures/from-ocean-to-cassini.svg){fig-alt="Three connected stages. Underground ocean on Enceladus, a plume that sprays icy grains, and Saturn’s E ring, where Cassini encountered the grains." width="100%"}
+
+## 2. What the scientists did {#grain-measurements}
+
+**Record what each grain leaves behind.** When a grain struck the instrument’s metal target at high speed, it produced positively charged particles called *ions*. Cassini’s Cosmic Dust Analyzer timed how long the ions took to reach a detector. An ion’s travel time depends on its mass and charge. The resulting record, called a *mass spectrum*, shows peaks where the instrument picked up strong ion signals [@postberg2023phosphate, Introduction and Fig. 1].
+
+::: {.techlink}
+**How does the instrument sort the ions?** See [Mass spectrometry](../../techniques/mass-spectrometry.qmd#idea).
+:::
+
+**Compare the pattern with known salts.** The scientists searched databases for compounds that could give the same set of peaks. In the laboratory, they aimed a laser at solutions containing known salts. This produced ions they could measure and compare with Cassini’s pattern [@postberg2023phosphate, Methods, Identification of sodium phosphates and LILBID experiments simulating CDA spectra].
+
+**Check what the instrument may have added.** The team chose early Cassini records to minimise salt left on the target from deep passes through the plume. The authors also traced two peaks in their combined spectrum to material on the target [@postberg2023phosphate, Fig. 1 and Methods, CDA dataset].
+
+## 3. What they found
+
+### Three peaks that fit sodium phosphates {#phosphate-peak-pattern}
+
+Nine grains gave the same three extra peaks, at **125, 165 and 187 u**. The letter *u* stands for a unit used to express the masses of atoms and ions. A mixture of sodium phosphates gave the closest match in the lab [@postberg2023phosphate, Results and Figs. 1–2].
+
+**How to read Figures 1 and 2.** [Figure 1 in the paper](https://doi.org/10.1038/s41586-023-05987-9) combines the records from the nine grains. The horizontal axis shows the ions’ travel time. The labels give the masses assigned to the peaks. Look for the three marked phosphate-related peaks. Figure 2 shows the laboratory mixture. The peak marked **187 u** is higher than the one marked **165 u** in the Cassini spectrum. Yet the mixture that matched the pattern contained more of the salt linked to the **165 u** peak. The comparison shows why the team needed known mixtures to interpret peak heights [@postberg2023phosphate, Figs. 1–2 and Results].
+
+::: {.techlink}
+**Why compare mixtures?** Other substances in a sample can affect the signals used to identify a compound. See [Matrix effects](../../concepts/matrix-effects.qmd#checks).
+:::
+
+### From nine grains to the water that feeds the plume {#ocean-estimate}
+
+The team had **962** salt-rich grain records. The instrument could start recording in two ways. All nine phosphate-rich records started when the instrument detected the electric charge from the impact. The authors suspected that the other recording mode could hide a sodium signal they used to recognise salt-rich grains. The authors therefore used the **345** salt-rich records that started the same way as their comparison group. It included all nine phosphate-rich records [@postberg2023phosphate, Methods, CDA dataset and Extended Data Tables 1–2].
+
+The laboratory comparison gave the team an estimate of the phosphate concentration in the nine phosphate-rich grains. The other records in the group showed no detectable phosphate. Small amounts could still have been present in those grains. The authors treated the whole group as a stand-in for the water feeding the plume. They combined the concentration in the phosphate-rich grains with how common those grains were in the group. That gave an estimate of **[0.8–21]{.ep-range} millimoles per litre (mM)** of total dissolved phosphate in that water [@postberg2023phosphate, Results, ocean estimate].
+
+```{=html}
+<section class="whatif ep-grain-model" aria-labelledby="ep-grain-title">
+  <style>
+    .ep-grain-model {
+      --ink: #1b2840;
+      --muted: #43536b;
+      --rich: #4c388b;
+      --pale: #eee8ff;
+      box-sizing: border-box;
+      max-width: 42rem;
+      margin-inline: auto;
+      padding: clamp(1rem, 4vw, 1.65rem);
+      border: 1px solid #cbd4e3;
+      border-radius: 0.9rem;
+      background: #fff;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .ep-grain-model h3 {
+      margin: 0 0 0.45rem;
+      line-height: 1.18;
+      font-size: clamp(1.35rem, 5vw, 1.8rem);
+      letter-spacing: -0.02em;
+    }
+    .ep-grain-model p { margin: 0.5rem 0 0; }
+    .ep-grain-model [hidden] { display: none; }
+    .ep-grain-model .ep-assumption { color: var(--muted); }
+    .ep-grain-model .ep-control { margin-top: 1.15rem; }
+    .ep-grain-model label { display: block; font-weight: 650; }
+    .ep-grain-model .ep-controls {
+      display: flex;
+      gap: 0.7rem;
+      align-items: center;
+    }
+    .ep-grain-model input[type="range"] {
+      box-sizing: border-box;
+      flex: 1;
+      min-width: 0;
+      margin: 0;
+      height: 44px;
+      accent-color: var(--rich);
+    }
+    .ep-grain-model button {
+      min-height: 44px;
+      padding: 0.3rem 0.65rem;
+      border: 1px solid #8794ab;
+      border-radius: 0.4rem;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+      cursor: pointer;
+    }
+    .ep-grain-model :focus-visible { outline: 3px solid #6949b1; outline-offset: 3px; }
+    .ep-grain-model figure { margin: 0.65rem 0 0; }
+    .ep-grain-model svg {
+      display: block;
+      width: 100%;
+      max-width: 29rem;
+      margin-inline: auto;
+      border: 1px solid #d5deed;
+      border-radius: 0.55rem;
+      background: #f5f7fc;
+    }
+    .ep-grain-model .ep-grain circle { fill: white; stroke: #667893; stroke-width: 1.4; }
+    .ep-grain-model .ep-grain .ep-dot { fill: none; stroke: none; }
+    .ep-grain-model .ep-grain.is-rich circle { fill: var(--rich); stroke: var(--rich); }
+    .ep-grain-model .ep-grain.is-rich .ep-dot { fill: #fff; stroke: none; }
+    .ep-grain-model figcaption {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1rem;
+      margin-top: 0.45rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .ep-grain-model .ep-key {
+      display: inline-block;
+      width: 0.68rem;
+      height: 0.68rem;
+      margin-right: 0.28rem;
+      border: 1px solid #667893;
+      border-radius: 50%;
+      background: white;
+      vertical-align: 0.01em;
+    }
+    .ep-grain-model .ep-key-rich {
+      border-color: var(--rich);
+      background: radial-gradient(circle, #fff 22%, var(--rich) 26%);
+    }
+    .ep-grain-model .ep-result {
+      margin-top: 0.85rem;
+      padding: 0.65rem 0.8rem;
+      border-radius: 0.5rem;
+      background: var(--pale);
+    }
+    .ep-grain-model output { display: block; font-size: 1.13rem; font-weight: 700; }
+    .ep-grain-model .ep-equation { display: block; color: var(--muted); }
+  </style>
+
+  <h3 id="ep-grain-title">How does the mix of grains change the average?</h3>
+  <p class="ep-assumption"><em>Teaching model. All numbers are made up. Each of the 20 grains represents the same volume of water.</em></p>
+
+  <div class="ep-control" hidden>
+    <label for="ep-rich-grains">Change the number of phosphate-rich grains <span aria-hidden="true">(<span data-count>4</span> of 20)</span></label>
+    <div class="ep-controls">
+      <input id="ep-rich-grains" type="range" min="0" max="20" value="4" step="1" autocomplete="off">
+      <button type="button" data-reset>Reset</button>
+    </div>
+  </div>
+
+  <figure hidden>
+    <svg viewBox="0 0 300 68" aria-hidden="true" focusable="false">
+      <g data-grain-grid></g>
+    </svg>
+    <figcaption>
+      <span><span class="ep-key ep-key-rich" aria-hidden="true"></span>Phosphate-rich: 10 units</span>
+      <span><span class="ep-key" aria-hidden="true"></span>Other grains: 0 units</span>
+    </figcaption>
+  </figure>
+
+  <p data-example>In the starting example, 4 grains contribute 10 units each and the other 16 contribute zero. Spreading 40 units across all 20 grains gives 2 units per grain.</p>
+
+  <div class="ep-result">
+    <output for="ep-rich-grains" aria-live="polite" aria-atomic="true" data-average>Average: 2 units per grain</output>
+    <span class="ep-equation" data-equation>(4 × 10 + 16 × 0) ÷ 20 = 2</span>
+  </div>
+
+  <p><strong>What to notice:</strong> The amount in each phosphate-rich grain stays the same. The average changes because the share of phosphate-rich grains changes. To use the average as a source-water estimate, the group of grains must represent the source water.</p>
+
+  <script>
+    (() => {
+      const model = document.currentScript.closest('.ep-grain-model');
+      const slider = model.querySelector('input[type="range"]');
+      const reset = model.querySelector('[data-reset]');
+      const count = model.querySelector('[data-count]');
+      const average = model.querySelector('[data-average]');
+      const equation = model.querySelector('[data-equation]');
+      const grid = model.querySelector('[data-grain-grid]');
+      const total = Number(slider.max);
+      const richUnits = 10;
+      const otherUnits = 0;
+      const createSvg = (name) => document.createElementNS('http://www.w3.org/2000/svg', name);
+
+      const grains = Array.from({ length: total }, (_, index) => {
+        const grain = createSvg('g');
+        const x = 15 + (index % 10) * 30;
+        const y = 19 + Math.floor(index / 10) * 30;
+        grain.setAttribute('class', 'ep-grain');
+        grain.setAttribute('transform', 'translate(' + x + ' ' + y + ')');
+
+        const shell = createSvg('circle');
+        shell.setAttribute('r', '9');
+        const dot = createSvg('circle');
+        dot.setAttribute('r', '2.7');
+        dot.setAttribute('class', 'ep-dot');
+        grain.append(shell, dot);
+        grid.append(grain);
+        return grain;
+      });
+
+      function render() {
+        const rich = Number(slider.value);
+        const other = total - rich;
+        const mean = (rich * richUnits + other * otherUnits) / total;
+        grains.forEach((grain, index) => {
+          grain.classList.toggle('is-rich', index < rich);
+        });
+        count.textContent = rich;
+        slider.setAttribute('aria-valuetext', rich + ' of ' + total + ' grains are phosphate-rich');
+        average.textContent = 'Average: ' + mean + ' ' + (mean === 1 ? 'unit' : 'units') + ' per grain';
+        equation.textContent = '(' + rich + ' × ' + richUnits + ' + ' + other + ' × ' + otherUnits + ') ÷ ' + total + ' = ' + mean;
+      }
+
+      slider.addEventListener('input', render);
+      reset.addEventListener('click', () => {
+        slider.value = slider.defaultValue;
+        render();
+      });
+      render();
+      model.querySelector('.ep-control').hidden = false;
+      model.querySelector('figure').hidden = false;
+      model.querySelector('[data-example]').hidden = true;
+    })();
+  </script>
+</section>
+```
+
+A later study helps explain why the grains might differ from one another. In models of two salty solutions, a phosphate salt formed crystals before the carbonate and chloride salts. The authors suggested that salts can end up in different grains as droplets freeze. This is one way grains from the same water could have different compositions [@klenner2025freezing, Introduction and Sections 3.3–4].
+
+### What a missing peak tells us {#phosphite-upper-limit}
+
+The team also looked for *phosphite*, a different form of phosphorus. The phosphite peak at **149 u** appeared in the laboratory phosphate mixture at **5 mM** phosphite and above. That peak did not appear in the Cassini spectra. Under those comparison conditions, the authors inferred a **5 mM upper limit** for phosphite in the analysed phosphate-rich grains [@postberg2023phosphate, Results and Extended Data Fig. 3].
+
+::: {.techlink}
+**What does an upper limit cover?** See the [Enceladus example in Detection limits, upper limits and blanks](../../concepts/detection-limits-upper-limits-and-blanks.qmd#enceladus-phosphite).
+:::
+
+## 4. So, is this a sign of life? {#so-is-this-a-sign-of-life}
+
+**The finding shows that a nutrient needed by known life is available. Whether anything lives in the ocean remains open.** [@postberg2023phosphate, Abstract and Discussion; @randolphflagg2023phosphate, Abstract].
+
+See [what finding a nutrient tells us](../../concepts/what-life-needs-and-leaves-behind.qmd#nutrient) for how this evidence compares with ozone and molecular mixtures.
+
+**What could supply the phosphate?** Before the detection, Hao and colleagues used a chemical model to predict that the ocean could contain plenty of dissolved phosphorus. The detection team later ran experiments with powdered meteorite as a stand-in for rock inside Enceladus. Those experiments and the team’s calculations showed how alkaline water rich in dissolved carbonate salts could pick up phosphate from rock. This gives a possible source that requires no living organisms [@hao2022phosphorus, Abstract; @postberg2023phosphate, Hydrothermal experiments and Discussion].
+
+See [how far the evidence reaches](../../concepts/signal-identity-source-biology.qmd#enceladus-phosphate).
+
+::: {.techlink}
+**How was the signal checked, and what can a test that finds nothing still miss?** See [Look-alikes and misses](../../concepts/look-alikes-and-misses.qmd#identity).
+:::
+
+### How could we test the ocean estimate?
+
+**Our reading.** Repeated phosphate measurements on freshly ejected grains would help test the ocean estimate. If the share of phosphate-rich grains varied between collections, researchers could check whether it tracked changes in the plume, the way the drops froze, or how the instrument recorded them [@postberg2023phosphate, Methods, CDA dataset; @klenner2025freezing, Sections 3.3–4].
+
+## What this case teaches
+
+- Compare the whole pattern with a known sample. Peak heights can respond differently to how much of each salt is present.
+- When using small samples to estimate something larger, identify which samples enter the average and why they represent the source.
+- A missing peak can set a bound under the conditions tested.
+
+## Words used on this page {#words}
+
+| Word | Meaning |
+|---|---|
+| Plume | A spray of gas and particles. Here it contains ice grains and water vapour from Enceladus. |
+| E ring | The ring around Saturn that Enceladus supplies with ice grains. |
+| Ion | An atom, molecule or group of particles with an electric charge. |
+| Mass spectrum | A record of ion signals. Where a peak falls depends on the ion’s mass and electric charge. |
+| Alkaline | On the basic side of the pH scale. |
+| Phosphate and phosphite | Different chemical forms of phosphorus. Each can give a different pattern of peaks. |
+| u | The unified atomic mass unit, used here to express the masses associated with the peaks. |
+| mM | Millimoles per litre, a unit for how much of a substance is dissolved in a given volume. |
+| Upper limit | An estimated bound on how much could be present under the measurement conditions. |
+
+## Check the evidence
+
+The claims were checked against the published papers on 12 December 2026. The grain counts, spectra, ocean estimate and phosphite bound come from Postberg et al. (2023). [Download the full claim table (CSV)](claims.csv).
+
+<details>
+<summary>Show the claim table</summary>
+
+| ID | Claim | Type | Where in the paper |
+|---|---|---|---|
+| EP-001 | Enceladus is an icy moon of Saturn with a liquid-water ocean below its ice shell. | Background | [Postberg et al. (2023), Introduction, opening paragraphs](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-002 | Ice grains from Enceladus’s south-polar plume escape into orbit around Saturn and feed the E ring. | Background | [Postberg et al. (2023), Introduction, paragraph beginning with the description of the CDA](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-003 | The phosphate study examined Cassini Cosmic Dust Analyzer records of grains encountered in Saturn’s E ring. | Reported | [Postberg et al. (2023), Introduction, final paragraph](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Methods, CDA dataset, first paragraph](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-004 | High-speed impacts of individual grains on a rhodium target produced positive ions. The instrument recorded the ions’ time of flight. | Reported | [Postberg et al. (2023), Introduction, paragraph beginning with the description of the CDA](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-006 | The selected early Cassini periods yielded 7,353 E-ring grain spectra, and the authors classified 962 spectra as salt-rich Type 3. | Reported | [Postberg et al. (2023), Methods, CDA dataset, first two paragraphs](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Extended Data Table 1](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-007 | The 345 impact-charge-triggered Type 3 spectra formed the comparison group. This group included all nine phosphate-rich spectra. | Reported | [Postberg et al. (2023), Results, first paragraph](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Methods, CDA dataset, paragraphs on trigger modes and reference set](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Extended Data Tables 1 and 2](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-008 | The authors suspected that the alternative trigger could make phosphate-rich spectra harder to classify as Type 3 because the triggering sodium-ion signal could be missing. | Interpretation | [Postberg et al. (2023), Methods, CDA dataset, paragraphs discussing impact and ion triggers](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-009 | The three phosphate-associated peaks appeared in nine individual spectra. Figure 1 combines the nine baseline-corrected spectra. Its horizontal axis shows ion travel time, and the peak labels give the assigned masses. | Reported | [Postberg et al. (2023), Fig. 1 caption](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Methods, Theoretical considerations regarding the observed characteristic pattern of phosphate ions, first paragraph](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-010 | The investigators chose early observations to minimise salt carry-over on the impact target. They attributed two early peaks to contamination on that target. | Reported | [Postberg et al. (2023), Methods, CDA dataset, first paragraph](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Fig. 1 caption](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-011 | The extra peaks were assigned masses of 125, 165 and 187 u in the salt-rich spectra. The familiar sodium-salt peaks were at 23 and 63 u. | Reported | [Postberg et al. (2023), Results, first paragraph](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Fig. 1 caption](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-012 | The authors compared the pattern with database spectra and reproduced the main features using a laser experiment with a mixture of sodium phosphates. | Reported | [Postberg et al. (2023), Methods, Identification of sodium phosphates](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Methods, LILBID experiments simulating CDA spectra](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Fig. 2](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-013 | The 187 u peak was higher than the 165 u peak, while the laboratory mixtures that best reproduced the pattern indicated that monohydrogen phosphate predominated in the analysed grains. | Interpretation | [Postberg et al. (2023), Results, second paragraph](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Figs. 1 and 2 captions](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-015 | The laboratory phosphate mixture showed a phosphite marker at 149 u when disodium phosphite reached 5 mM or higher. That marker was absent from the Cassini spectra used for the comparison. | Reported | [Postberg et al. (2023), Results, paragraph beginning with phosphite discussion](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Methods, LILBID experiments simulating CDA spectra](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Extended Data Fig. 3](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-016 | The authors inferred a 5 mM upper limit for phosphite in the analysed phosphate-rich grains under the analogue conditions. | Interpretation | [Postberg et al. (2023), Results, phosphite paragraph](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Methods, LILBID experiments simulating CDA spectra, phosphite paragraph](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Extended Data Fig. 3](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-017 | The authors estimated 0.05–0.60 M total dissolved phosphate for the phosphate-rich grain subtype from the lab analogue. | Interpretation | [Postberg et al. (2023), Results, paragraph beginning with the averaging assumption](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Methods, LILBID experiments simulating CDA spectra](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-018 | The authors describe the comparable set’s other 336 Type 3 spectra as lacking detectable phosphate and give a value below 5 µM in the averaging paragraph. | Reported | [Postberg et al. (2023), Results, paragraph beginning with the averaging assumption](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-019 | The reported fraction of phosphate-rich grains in the comparison set was 2.6 ± 0.9% by number, with standard error from counting statistics. | Reported | [Postberg et al. (2023), Results, paragraph beginning with the averaging assumption](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Methods, CDA dataset](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-020 | The authors assumed that the salt-rich grains emitted by the plume best represent its source water. The calculation used the phosphate-rich grains’ concentration and their share by number in the trigger-matched group. | Interpretation | [Postberg et al. (2023), Results, paragraph beginning with the averaging assumption](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Methods, CDA dataset, final paragraph](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-021 | The study inferred 0.8–21 mM total dissolved phosphate for the ocean water feeding the plume. | Interpretation | [Postberg et al. (2023), Results, paragraph beginning with the averaging assumption](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Discussion, opening paragraph](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-024 | Experiments with powdered carbonaceous chondrite and geochemical modelling support a route in which alkaline, carbonate-rich water interacting with rock can supply dissolved phosphate. | Interpretation | [Postberg et al. (2023), Abstract](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Hydrothermal experiments, opening paragraph](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Geochemical modelling](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Discussion](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-025 | Before the detection, Hao and colleagues used modelling informed by Cassini data to predict relatively abundant dissolved phosphorus in Enceladus’s ocean. | Reported | [Hao et al. (2022), Abstract and Significance](https://doi.org/10.1073/pnas.2201388119) |
+| EP-026 | In models of two salty solutions, phosphate salt precipitated before carbonate and chloride salts. The authors suggest that freezing could help explain differences among emitted grains. | Interpretation | [Klenner et al. (2025), Introduction, first paragraphs](https://doi.org/10.3847/PSJ/adb305)<br>[Klenner et al. (2025), Section 3.3, mineral assemblages](https://doi.org/10.3847/PSJ/adb305)<br>[Klenner et al. (2025), Section 4, discussion of grain formation](https://doi.org/10.3847/PSJ/adb305) |
+| EP-027 | Phosphorus is a nutrient required by all known life. | Background | [Randolph-Flagg et al. (2023), Abstract, opening sentence](https://doi.org/10.1038/s41467-023-37770-9) |
+| EP-028 | Our reading: The result addresses the availability of a nutrient needed by known life. The question of whether Enceladus hosts life remains open. | Interpretation | [Postberg et al. (2023), Abstract](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Discussion](https://doi.org/10.1038/s41586-023-05987-9)<br>[Randolph-Flagg et al. (2023), Abstract](https://doi.org/10.1038/s41467-023-37770-9) |
+| EP-032 | A mass spectrum shows signals produced by ions sorted by their mass-to-charge ratio. | Background | [Postberg et al. (2023), Introduction, paragraph beginning with the description of the CDA](https://doi.org/10.1038/s41586-023-05987-9) |
+| EP-033 | Repeated phosphate measurements on freshly ejected grains, with an explicit sampling design, could help test whether the original grain-based estimate represents the plume source water. | Proposed test | [Postberg et al. (2023), Results, paragraph beginning with the averaging assumption](https://doi.org/10.1038/s41586-023-05987-9)<br>[Postberg et al. (2023), Methods, CDA dataset](https://doi.org/10.1038/s41586-023-05987-9)<br>[Klenner et al. (2025), Introduction and Section 3.3](https://doi.org/10.3847/PSJ/adb305) |
+
+</details>
+
+**About the figures and the sources.** Postberg et al., Klenner et al. and Randolph-Flagg et al. are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [@postberg2023phosphate; @klenner2025freezing; @randolphflagg2023phosphate]. Hao et al. is available under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). The text paraphrases its qualitative prediction [@hao2022phosphorus].
+
+The sample-path drawing is the Casebook’s own schematic. Figures 1 and 2 and Extended Data Figure 3 refer to the figures in the original paper [@postberg2023phosphate]. The teaching model uses invented numbers.
+
+Our use of these sources does not mean that their authors support this page.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::
