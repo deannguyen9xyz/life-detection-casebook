@@ -3,7 +3,19 @@ title: "Cases"
 toc: false
 ---
 
-Each case follows one published measurement from the sample to the conclusion, in plain language. Every case answers six questions:
+Each case follows one published measurement from the sample to the conclusion, in plain language.
+
+## Available cases
+
+::: {.gallery-note}
+The drawings are sketches of each kind of measurement. They are not data.
+:::
+
+{{< include /_gallery.qmd >}}
+
+## Six questions in every case
+
+Every case answers six questions:
 
 1. What was measured?
 2. Is the signal real?
@@ -13,16 +25,3 @@ Each case follows one published measurement from the sample to the conclusion, i
 6. What does it say about life?
 
 The six questions follow [four steps from a measurement to a claim about life](../concepts/signal-identity-source-biology.qmd): signal, identity, source and biology.
-
-## Available cases
-
-| Case | Question |
-|---|---|
-| [Bennu amino acids](bennu-amino-acids/index.qmd) | Did scientists find a sign of life in samples from an asteroid? |
-| [Methane on Mars](mars-methane/index.qmd) | Can the rover and the orbiter both be right about methane on Mars? |
-| [Molecular diversity](molecular-diversity/index.qmd) | Can the mix of molecules in a sample tell life from non-life? |
-| [Pointed shapes at Isua](isua-stromatolites/index.qmd) | Did microbes build small shapes in 3.7-billion-year-old rocks, or did the rock bend? |
-| [Phosphate in Enceladus’s ice grains](enceladus-phosphate/index.qmd) | How much can a grain of ice tell us about an ocean? |
-| [Ozone in Earth’s reflected light](earth-as-an-exoplanet/index.qmd) | What could the same signal tell us on another planet? |
-| [K2-18 b and DMS](k2-18b-dms/index.qmd) | One planet, one set of data, different answers: is there DMS on K2-18 b? |
-| [Phosphine on Venus](venus-phosphine/index.qmd) | One faint line: is there phosphine on Venus? |
