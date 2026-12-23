@@ -17,7 +17,7 @@ Methane is a small, simple gas. On Earth, living things such as microbes make mo
 Two spacecraft have searched for methane on Mars, and their results seem to disagree:
 
 - The **Curiosity rover** measures the air near the ground inside Gale crater. At night, it reports a small amount of methane [@webster2021].
-- The **Trace Gas Orbiter** circles Mars and looks through the atmosphere from above. It found no methane [@montmessin2021].
+- The **Trace Gas Orbiter** circles Mars and looks through the atmosphere from above. It did not detect methane in its observations [@montmessin2021].
 
 So the question for this page is: **can both results be right?** And if they can, what would have to be true?
 

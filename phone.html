@@ -12,6 +12,8 @@
     var label = document.createElement('summary');
     label.textContent = 'On this page';
     var list = toc.cloneNode(true);
+    list.className = '';
+    list.querySelectorAll('ul').forEach(function (u) { u.className = ''; });
     list.querySelectorAll('[id]').forEach(function (el) { el.removeAttribute('id'); });
     list.querySelectorAll('a').forEach(function (a) { a.className = ''; a.removeAttribute('data-scroll-target'); });
     box.appendChild(label);
@@ -20,6 +22,19 @@
     after.insertAdjacentElement('afterend', box);
     box.addEventListener('click', function (e) { if (e.target.closest('a')) box.open = false; });
   }
+
+  // One offset for the fixed header: styles.css sets scroll-padding-top.
+  // The theme's own correction would add the height of the header a second time.
+  window.addEventListener('hashchange', function (e) { e.stopImmediatePropagation(); }, true);
+
+  // Tables that turn into stacked blocks on a phone keep their meaning for screen readers.
+  main.querySelectorAll('.stack-table table').forEach(function (t) {
+    t.setAttribute('role', 'table');
+    t.querySelectorAll('thead, tbody').forEach(function (g) { g.setAttribute('role', 'rowgroup'); });
+    t.querySelectorAll('tr').forEach(function (r) { r.setAttribute('role', 'row'); });
+    t.querySelectorAll('th').forEach(function (c) { c.setAttribute('role', 'columnheader'); });
+    t.querySelectorAll('td').forEach(function (c) { c.setAttribute('role', 'cell'); });
+  });
 
   // Wide tables scroll inside their own box, not the whole page.
   var boxes = [];

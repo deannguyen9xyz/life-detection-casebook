@@ -19,7 +19,12 @@ table { font-size: 0.95rem; }
 .techlink p { margin: 0; }
 
 /* Long web addresses in the reference list break on narrow screens */
-.csl-entry a { overflow-wrap: anywhere; }
+.csl-entry, .csl-entry a { overflow-wrap: anywhere; }
+
+/* A jump to a heading stops below the fixed header */
+html { scroll-padding-top: 5.4rem; }
+/* the theme adds an empty block above the target as well; one offset is enough */
+section:target::before { content: none !important; }
 
 /* Links inside the text are underlined, so that colour is not the only cue. */
 main p a, main li a, main td a, main figcaption a, main caption a, main .citation a { text-decoration: underline; }
@@ -45,7 +50,7 @@ a:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px 
 .phone-toc { display: none; }
 .fig-hint { display: none; }
 .table-scroll, .fig-scroll { max-width: 100%; overflow-x: auto; }
-@media (max-width: 991.98px) {
+@media (max-width: 767.98px) {
   .phone-toc { display: block; margin: 0 0 1.4rem; padding: .6rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
   .phone-toc summary { font-weight: 700; cursor: pointer; color: var(--ink); }
   .phone-toc ul { margin: .6rem 0 .2rem; padding-left: 1.15rem; }
@@ -59,7 +64,19 @@ a:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px 
 }
 @media (max-width: 575.98px) {
   .navbar-title { font-size: 1.05rem; }
+  .navbar .navbar-container { flex-wrap: wrap; }
   .navbar .navbar-brand-container { max-width: none; }
+}
+/* very narrow phones: menu, name and search stay on one line */
+@media (max-width: 359.98px) {
+  #title-block-header .title { font-size: 1.95rem; }
+  .whatif { padding: .8rem .8rem; }
+  .whatif-table { font-size: .85rem; }
+  .whatif-table th, .whatif-table td { padding: .2rem .35rem; }
+  .navbar-title { font-size: .95rem; }
+  .navbar .navbar-container { padding-left: .25rem; padding-right: .25rem; }
+  .navbar .navbar-brand-container { margin: 0 !important; min-width: 0; }
+  .navbar .navbar-brand { margin-right: 0; }
 }
 
 /* list pages: on a phone, show each table row as a short block, so that no column is cut off */
@@ -79,6 +96,8 @@ a:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px 
 .hero { padding: 2.6rem 0 .6rem; }
 .hero h1 { font-size: clamp(2rem, 4.6vw, 3.35rem); line-height: 1.08; font-weight: 700; max-width: 30ch; margin: 0 0 1rem; color: var(--ink); }
 .hero p { max-width: 66ch; font-size: 1.18rem; margin: 0; }
+.hero .start { margin-top: .8rem; }
+.hero .start a { font-weight: 600; }
 
 /* ---------- Look B: chart paper ---------- */
 @font-face { font-family: "Bitter"; src: url("fonts/Bitter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -104,13 +123,44 @@ ul.gallery { list-style: none; margin: 0; padding: 0; display: grid; grid-templa
 .sketch text { font-size: 14px; }
 .tile { position: relative; display: flex; flex-direction: column; }
 .sketch { display: block; width: 100%; height: auto; border: 1px solid #b9d2c4; font-family: "Source Sans 3", sans-serif; }
-.tile h3 { margin: .85rem 0 .4rem; font-size: 1.15rem; line-height: 1.3; font-weight: 600; }
-.tile h3 a { color: var(--ink); text-decoration: none; }
+.tile h3 { margin: .1rem 0 .4rem; font-size: 1.15rem; line-height: 1.3; font-weight: 600; }
+.tile h3 a { color: var(--ink); text-decoration: underline; text-decoration-color: #8fb5a6; text-decoration-thickness: 1px; text-underline-offset: .18em; }
 /* no section-link icon after a tile question: it added an empty line */
 .tile .anchorjs-link { display: none; }
 .tile h3 a::after { content: ""; position: absolute; inset: 0; }
-.tile:hover h3 a { color: var(--accent); text-decoration: underline; }
+.tile:hover h3 a { color: var(--accent); text-decoration-color: currentColor; }
 .tile:hover .sketch, .tile:focus-within .sketch { border-color: var(--ink); box-shadow: 0 0 0 2px var(--ink); }
 .tile .ans { margin: 0 0 .35rem; font-size: .98rem; line-height: 1.45; }
-.tile .name { margin: 0; font-size: .95rem; font-weight: 600; color: var(--accent); }
+.tile .name { margin: .7rem 0 0; font-size: .95rem; color: var(--muted); }
 .tile h3 a { font-weight: inherit; }
+
+
+/* boxes that hold the longer exchanges between teams */
+details.more { margin: 1rem 0 1.5rem; padding: .55rem 1rem; border: 1px solid var(--rule); border-left: 4px solid #8fb5a6; }
+main details.more > summary { font-weight: 600; color: var(--ink); cursor: pointer; }
+details.more[open] > summary { margin-bottom: .7rem; }
+details.more > :last-child { margin-bottom: .3rem; }
+
+/* the table of studies: stacked blocks up to a small tablet, study and finding first */
+@media (max-width: 767.98px) {
+  .studies table, .studies tbody, .studies tr, .studies td, .studies caption { display: block; width: 100%; }
+  .studies .table-scroll > table.many { min-width: 0; }
+  .studies colgroup { display: none; }
+  .studies thead { position: absolute; left: -999em; }
+  .studies caption { text-align: left; }
+  .studies tr { padding: .85rem 0; border-bottom: 1px solid var(--rule); }
+  .studies td { border: 0; padding: .15rem 0; }
+  .studies td:first-child { font-weight: 700; font-size: 1.08rem; }
+  .studies td:nth-child(3)::before { content: "Data: "; color: var(--muted); }
+  .studies.stack-table td:nth-child(3)::before { content: "Data: "; }
+  .studies td:nth-child(4)::before { content: "Height: "; color: var(--muted); }
+  .studies td:nth-child(5)::before { content: "Kind of result: "; color: var(--muted); }
+}
+
+/* enlarged drawing: the words sit under the drawing and never on top of it */
+.glightbox-container .gslide-image img { max-height: 68vh; }
+.glightbox-container .gslide-description.description-bottom { max-height: 26vh; overflow-y: auto; font-size: .98rem; }
+.glightbox-container .gslide-description .gdesc-inner { padding: .7rem 1rem; }
+.glightbox-mobile .glightbox-container .gslide-description { position: static; background: #fff; max-height: 34vh; padding: 0; }
+.glightbox-mobile .glightbox-container .gslide-desc, .glightbox-mobile .glightbox-container .gslide-title { color: #243230; }
+.glightbox-mobile .glightbox-container .gslide-image img { max-height: 56vh; }

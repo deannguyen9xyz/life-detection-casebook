@@ -6,9 +6,9 @@ This page explains how the cases are built and checked, and what the labels on e
 
 ## How a claim gets onto the site
 
-Every scientific statement on a case page goes through the same steps. One of them, the reader test, is still to come.
+Every scientific statement on a case page has a source. A claim about a measurement goes through all the steps below. One of them, the reader test, is still to come.
 
-1. **Primary source.** The claim comes from a peer-reviewed paper, its supplementary information, a published dataset or mission documentation. News articles and reviews can point to a source, but they do not support a claim on their own.
+1. **Primary source.** A claim about a measurement comes from the study itself: a paper, its supplementary information, a published dataset or mission documentation. Some papers are read in the authors' freely readable version, and the case says so. Background, such as what the air of a planet is made of, can come from a review or from a page of a space agency or an observatory. A conference abstract can show that a result was announced, and the case then says that the result has not yet appeared in a peer-reviewed paper. News articles can point to a source, but they do not support a claim on their own.
 2. **Exact location.** The claim records where in the source it comes from: a figure panel, a table or a section.
 3. **Source check.** The cited passage is read in context, and the wording, numbers, units and conditions are checked against it. A claim that the source does not fully support is either rewritten so that its limits are explicit, or left out.
 4. **Reader test.** A reader test by a scientist from outside the field is planned. It has not yet been done. The reader will answer three questions: what was measured, what the strongest conclusion is and what would go beyond it, and where in the paper the conclusion can be checked. Each case states the review it actually received.
@@ -49,7 +49,11 @@ Some cases include a small interactive model, such as a slider, to show one idea
 
 Substantive changes are logged here with the date, the case and claim identifiers, what changed, why, and the source. Corrections to the Casebook are kept separate from later changes in the published literature, such as an author correction or a reanalysis. Spelling and formatting fixes are not logged.
 
-No corrections have been made yet.
+**23 December 2026, Phosphine on Venus:**
+
+- **The SOFIA upper limit (VEN-070).** The page said that the SOFIA study gives no height, which was wrong. The study gives an upper limit for a range of heights above the clouds. The page now says so, and explains that this site leaves the numbers out under its reuse rules. Source: Cordiner et al. (2022), Abstract.
+- **The phosphine line (VEN-003).** The page said that phosphine absorbs radio waves at one exact frequency, which was wrong. It now says that the team looked for one of several phosphine lines. Sources: Greaves et al. (2020), Results; Cordiner et al. (2022), Abstract.
+- **"Our reading" of the upper limits.** The page said that the claim and the limits can all be true only if phosphine changes with time or with height. This was too strong, and it left out differences in place. The page now says that differences in when, where and at what height the studies looked could help to explain the results.
 
 ## Licences
 

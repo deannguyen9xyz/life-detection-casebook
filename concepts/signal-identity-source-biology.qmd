@@ -76,9 +76,9 @@ Our reading is that the measurements support identification of phosphate and an 
 
 ### Earth as an exoplanet: from an ultraviolet dip to ozone {#earth-as-an-exoplanet}
 
-LCROSS measured reflected light from part of Earth’s visible disk. The authors report that the spectra show absorption by ozone, and that a model of Earth matched the measurements within the uncertainty of the calibration. They also warn that a detection of this ozone band could be a false positive [@robinson2014lcross, Abstract].
+LCROSS measured reflected light from part of Earth’s visible disk. The authors report that the spectra show absorption by ozone, and that a model of Earth matched the measurements within the uncertainty of the calibration [@robinson2014lcross, Abstract].
 
-Our reading is that the Earth observation supports the identity of the gas. Earth works like an answer key, because we know that it has life. Even so, the authors conclude that this band alone would not show life on another planet [@robinson2014lcross, Conclusions]. On an unfamiliar planet, its source would still need testing. Models show that ozone could be detectable on some lifeless planets [@domagalgoldman2014ozone, Abstract]. See the [Earth ozone case](../cases/earth-as-an-exoplanet/index.qmd#biology).
+Our reading is that the Earth observation supports the identity of the gas. Earth works like an answer key, because we know that it has life. Even so, the authors warn that a detection of this band could be a false positive, and conclude that the band alone would not show life on another planet [@robinson2014lcross, Abstract and Conclusions]. On an unfamiliar planet, its source would still need testing. Models show that ozone could be detectable on some lifeless planets [@domagalgoldman2014ozone, Abstract]. See the [Earth ozone case](../cases/earth-as-an-exoplanet/index.qmd#biology).
 
 ### K2-18 b: the signal is still open {#k2-18b-dms}
 

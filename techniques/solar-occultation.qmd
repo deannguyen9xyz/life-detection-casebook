@@ -7,7 +7,7 @@ subtitle: "How an orbiter looks for a gas by watching the Sun rise and set"
 
 In **solar occultation**, a spacecraft measures sunlight that has passed sideways through a planet's atmosphere at sunrise or sunset, and looks for the absorption lines of gases in that light.
 
-Used in the Casebook: [Methane on Mars](../cases/mars-methane/index.qmd), in the instrument ACS on the Trace Gas Orbiter. It uses the same idea as [laser absorption spectroscopy](laser-absorption-spectroscopy.qmd), with the Sun as the light source. Astronomers use the same idea for planets around other stars: the star is the lamp, and the planet passes in front of it. See [transmission spectroscopy](transmission-spectroscopy.qmd).
+Used in the Casebook: [Methane on Mars](../cases/mars-methane/index.qmd), in the instrument ACS on the Trace Gas Orbiter, and [Phosphine on Venus](../cases/venus-phosphine/index.qmd#heights), in the instrument SOIR on Venus Express. The method uses the same idea as [laser absorption spectroscopy](laser-absorption-spectroscopy.qmd), with the Sun as the light source. Astronomers use the same idea for planets around other stars: the star is the lamp, and the planet passes in front of it. See [transmission spectroscopy](transmission-spectroscopy.qmd).
 
 Difficult words are explained in the list [at the end of the page](#words).
 

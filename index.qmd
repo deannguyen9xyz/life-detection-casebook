@@ -8,7 +8,8 @@ page-layout: custom
 <div class="home">
 <header class="hero">
 <h1>How far can a measurement take us toward a claim about life?</h1>
-<p>The search for life beyond Earth depends on measurements: a peak in a chromatogram, a gas in an atmosphere, a structure in an ancient rock. This site asks one question about each of them. When does a chemical or physical measurement support a biological explanation, and how do the limits of that measurement change the conclusion?</p>
+<p>The search for life beyond Earth depends on measurements, such as a gas in an atmosphere or a shape in an ancient rock. When does a measurement support a biological explanation, and how do its limits change the conclusion?</p>
+<p class="start">New here? You could start with the shortest case: <a href="/cases/earth-as-an-exoplanet/index.html">ozone on Earth</a>.</p>
 </header>
 <section aria-labelledby="cases-title">
 <h2 id="cases-title">Eight cases</h2>
@@ -26,7 +27,7 @@ page-layout: custom
 
 ## Why the limits matter
 
-A measurement rarely answers that question on its own. A signal may come from the instrument or from sample handling rather than from the sample. A compound that organisms make may also form without life. A non-detection rules out only what the method could detect, at the place and time it looked. Blanks, reference standards, detection limits and observation windows therefore decide how far a result can be taken.
+A measurement rarely answers these questions on its own. A signal may come from the instrument or from sample handling rather than from the sample. A compound that organisms make may also form without life. A non-detection rules out only what the method could detect, at the place and time it looked. Blanks, reference standards, detection limits and observation windows therefore decide how far a result can be taken.
 
 These are routine questions in analytical chemistry. The Casebook applies them to published life-detection measurements.
 

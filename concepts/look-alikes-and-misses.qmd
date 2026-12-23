@@ -9,7 +9,7 @@ Every test that looks for a sign of life can go wrong in two ways. It can say "y
 
 - A sample from the asteroid Bennu contained more L-valine than D-valine. But L-valine also appeared in the procedural blank, so the extra L-valine may have come from the laboratory [@glavin2025, Results and fig. 3d].
 - On Mars, one team concludes that the methane reported by the rover may come from the rover itself [@viscardy2025, Sections 3.4 and 7].
-- Also on Mars, the orbiter found no methane, but it could rarely look close to the ground [@montmessin2021, Section 3.2].
+- Also on Mars, the orbiter did not detect methane, but it could rarely look close to the ground [@montmessin2021, Section 3.2].
 
 This page calls the first kind of error a **look-alike** and the second a **miss**. It sorts the look-alikes in the cases by the step of the [chain from a signal to life](signal-identity-source-biology.qmd#steps) where they act. It then explains why "not found" is not the same as "not there".
 

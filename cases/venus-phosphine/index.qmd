@@ -46,7 +46,7 @@ The team that reported phosphine notes that scientists have long wondered whethe
 
 ### One line, two radio telescopes
 
-A phosphine molecule absorbs radio waves at one exact frequency, 266.9445 GHz, which is a wavelength of about 1.1 mm [@greaves2020arxiv, Results]. The lower air and clouds of Venus glow at these wavelengths. Phosphine higher up would take out a little of that glow, and the telescope would see a narrow dip. The team calculates that the glow at this wavelength comes from about 53–61 km above the surface, so the gas it measured must lie at or above that height [@greaves2020arxiv, Results].
+The team looked for one absorption line of phosphine, centred at 266.9445 GHz, which is a wavelength of about 1.1 mm [@greaves2020arxiv, Results]. Phosphine also has lines at other frequencies; another team searched for some of them later (see [Section 3](#heights)). The lower air and clouds of Venus glow at these wavelengths. Phosphine higher up would take out a little of that glow, and the telescope would see a narrow dip. The team calculates that the glow at this wavelength comes from about 53–61 km above the surface, so the gas it measured must lie at or above that height [@greaves2020arxiv, Results].
 
 The team used two very different radio telescopes:
 
@@ -59,9 +59,9 @@ The team used two very different radio telescopes:
 
 ### Where each measurement looks
 
-Later, other teams looked for phosphine with other instruments. They used an infrared telescope, a spacecraft in orbit around Venus, a telescope on an aircraft, and the old data of a probe that fell through the clouds in 1978. These measurements looked at different heights, in different years. The drawing below shows, for each one, the heights that its source gives.
+Later, other teams looked for phosphine with other instruments. They used an infrared telescope, a spacecraft in orbit around Venus, a telescope on an aircraft, and the old data of a probe that fell through the clouds in 1978. These measurements looked at different heights, in different years. The drawing below shows the heights that their sources give. One study, from the aircraft, appears only in a note, for the reason given under the drawing.
 
-![Where each measurement looks. Each column shows the heights that its source gives, and what was found. The grey words under each name say what that height means. The studies were made at different times and places, and not all of them measured phosphine. The two radio columns show different heights: where the background glow forms, and where the narrow centre of the line forms. The SOFIA study gives no height, so it appears in a note below the drawing, not on the height axis. Own drawing; heights from the open sources named in "Check the evidence".](figures/ven_where_each_looks.svg){fig-alt="Drawing with a height axis from 45 to 115 kilometres and a band of cloud at the bottom whose top fades between 62 and 72 kilometres. Six columns, each with a note saying what its height means. Pioneer Venus probe, 1978: a dot at 51.3 kilometres, the height the probe sampled; phosphine among the molecules assigned. JCMT 2017 and ALMA 2019, claiming team: a bar at 53 to 61 kilometres with a dashed arrow upwards; this is the height of the background glow, and the gas lies at or above it; phosphine line reported. Same line, another model, Lincowski et al.: an arrow from 80 kilometres upwards, where the centre of the line forms; sulfur dioxide can explain it. Infrared IRTF 2015: a bar at 60 to 70 kilometres, the heights the method senses; no phosphine line. Venus Express, measurements of 2006 to 2010: a bar at 60 to 95 kilometres, the heights with limits below 20 ppb under one gas model; no phosphine, lowest limits. JCMT-Venus 2022 to 2023: a bar at 80 to 110 kilometres, the heights where gases were measured; sulfur dioxide and water measured. A dashed note below the drawing: SOFIA, airborne telescope, no height shown because the open sources give none; no phosphine according to Cordiner et al., a candidate in the claiming team's re-analysis." width="100%"}
+![Where each measurement looks. Each column shows the heights that its source gives, and what was found. The grey words under each name say what that height means. The studies were made at different times and places, and not all of them measured phosphine. The two radio columns show different heights: where the background glow forms, and where the narrow centre of the line forms. The SOFIA study gives its upper limit for a range of heights above the clouds, worked out with a model. Under this site's reuse rules, we report that study without its numbers, so it appears in a note below the drawing, not on the height axis. Own drawing; heights from the open sources named in "Check the evidence".](figures/ven_where_each_looks.svg){fig-alt="Drawing with a height axis from 45 to 115 kilometres and a band of cloud at the bottom whose top fades between 62 and 72 kilometres. Six columns, each with a note saying what its height means. Pioneer Venus probe, 1978: a dot at 51.3 kilometres, the height the probe sampled; phosphine among the molecules assigned. JCMT 2017 and ALMA 2019, claiming team: a bar at 53 to 61 kilometres with a dashed arrow upwards; this is the height of the background glow, and the gas lies at or above it; phosphine line reported. Same line, another model, Lincowski et al.: an arrow from 80 kilometres upwards, where the centre of the line forms; sulfur dioxide can explain it. Infrared IRTF 2015: a bar at 60 to 70 kilometres, the heights the method senses; no phosphine line. Venus Express, measurements of 2006 to 2010: a bar at 60 to 95 kilometres, the heights with limits below 20 ppb under one gas model; no phosphine, lowest limits. JCMT-Venus 2022 to 2023: a bar at 80 to 110 kilometres, the heights where gases were measured; sulfur dioxide and water measured. A dashed note below the drawing: SOFIA, airborne telescope, looked above the clouds, with the height range left out under this site's reuse rules; no phosphine according to Cordiner et al., a candidate in the claiming team's re-analysis." width="100%"}
 
 **Our reading.** The drawing shows two things to keep in mind for the rest of this page. First, a "no" at one height does not answer the question at another height. Second, the two heights given for the radio line answer different questions. The 53–61 km of the team that reported phosphine is where the background glow forms, so the gas must lie at or above it [@greaves2020arxiv, Results]. Lincowski and colleagues calculate where the narrow centre of the line forms: at 80 km or higher [@lincowski2021, Sec. 3.2]. Both can be true in the same air. Where the gas sits, and which gas it is, are part of the debate.
 
@@ -108,6 +108,16 @@ These numbers answer different questions, and they cannot be compared directly.
 
 ## 3. What they found {#found}
 
+### In short: three open disputes {#disputes}
+
+**Our reading.** This section has many numbers. Behind them are three disputes:
+
+1. **Is the line real?** Whether the dip stands out depends on how the data are processed [@greaves2020addendum, Supplementary Information; @akins2021, Sec. 4].
+2. **Phosphine or sulfur dioxide?** Sulfur dioxide can explain at least a small part of the line. The teams disagree about how much [@greaves2022, Abstract; @lincowski2021, Sec. 3.1].
+3. **How do the upper limits fit in?** Instruments that looked at other heights, at other times, found no phosphine. Each limit applies under its own conditions [@encrenaz2020, Sect. 4; @trompet2021, Sec. 5].
+
+The text below gives the main points. The longer exchanges between the teams are in boxes that you can open if you would like the details.
+
 ### The 2020 claim {#claim}
 
 In the JCMT data, the team found a dip at the phosphine frequency. Over the whole planet, the dip stood 4.3 times above the noise: a signal-to-noise ratio of 4.3. Depending on how wide a range around the line was left out when the ripples were fitted, the ratio ranged from 3.0 to 6.7 [@greaves2020arxiv, Table 1 and Results]. The ALMA data also showed a dip, but the ALMA numbers of this first analysis were later replaced (see the next section).
@@ -122,12 +132,17 @@ Soon after the paper appeared, the authors told the journal about an error in th
 
 The ALMA data were processed again, in work led by the ESO ALMA Regional Centre, which corrected several calibration steps. Pairs of dishes less than 33 metres apart were again left out [@greaves2020reply, Sec. 2]. The team that reported phosphine writes that its first ALMA analysis is superseded, and that the phosphine seen by ALMA is much fainter than first reported [@greaves2020reply, Sec. 2].
 
-The team then published new ALMA results in two versions, with different calibrations and assumptions, so their numbers should not be mixed:
+The team then published new ALMA results in two versions, in November 2020 and in April 2021. It reports a line in both [@greaves2020reply, Sec. 2; @greaves2021reply, Supplementary Information]. The two versions use different calibrations and assumptions, so their numbers should not be mixed.
+
+<details class="more">
+<summary>The numbers in the two new ALMA versions</summary>
 
 - **November 2020.** For the whole planet, the line stood 4.8σ above the noise, added up over 8 km/s on each side of the line. This gives about 1–4 ppb of phosphine. The lower value assumes that the gas sits in small patches a few arcseconds across, which the interferometer records fully. The higher value adds a correction for the signal lost by the interferometer, and assumes that the gas is spread as smoothly as the planet's glow [@greaves2020reply, Sec. 2].
 - **April 2021.** The team tried three ways of calibrating. The line remained in each. Each value was measured over a different part of the planet and in a different way. The team gives 5.4σ over the whole planet, 4.8σ in a belt within 15° of the equator, and 4.5σ in the single channel at the centre of the line [@greaves2021reply, Supplementary Information and Fig. 1]. From the whole-planet spectrum, and assuming the same fraction of the air at every height, the team found about 7 ppb. It notes that this value holds for gas spread over areas up to about 30% of the planet's width. Signal on larger scales may be lost, because only about 22% of the planet's glow is measured by the long antenna spacings it used [@greaves2021reply, Abundances]. The team also writes that the signal across the whole planet probably cannot be detected in the observatory's own re-processed data [@greaves2021reply, Fig. 2 discussion].
 
 Figure 3 of the November 2020 paper shows the re-processed spectrum of the whole planet, with a model for 1 ppb of phosphine. [Freely readable paper (arXiv, version 2)](https://arxiv.org/abs/2011.08176v2)
+
+</details>
 
 Akins and colleagues analysed the ALMA data independently. With the first calibration, they found a feature at the phosphine frequency in the narrow-band data. With the revised calibration, the feature disappeared, and it did not appear in the wide-band data with either calibration. They conclude that the detection of phosphine is undermined [@akins2021, Sec. 3.1, 4 and Conclusions]. Figure 1 of their paper shows the whole-planet ALMA spectra before and after the revised calibration. [Freely readable paper (arXiv)](https://arxiv.org/abs/2101.09831)
 
@@ -140,13 +155,18 @@ Two teams re-analysed the data and questioned the high-order polynomials (Sectio
 - **ALMA.** Snellen and colleagues followed the original processing steps. They report that the high-order polynomial could produce false features, and that the same method made other strong lines appear near the phosphine frequency. They find no statistical evidence for phosphine in these data [@snellen2020].
 - **JCMT.** Thompson fitted the JCMT data with polynomials of low and higher order and tested the results by resampling the data. He reports that neither method gives a statistically significant line, and that the polynomial fitting produced false detections [@thompson2021venus].
 
-The team that reported phosphine answered in three ways [@greaves2020addendum]:
+The team that reported phosphine answered in three ways. It gave a rule for how many bends the curve should have, it tested its method at other frequencies, and it tried another kind of baseline. From the test and a set of criteria, it estimates that a feature made by the instrument has less than about a 1% chance of passing all its tests [@greaves2020addendum, Testing for fake lines and Fig. 1].
+
+<details class="more">
+<summary>The three answers in detail</summary>
 
 - **A rule.** A polynomial with more bends than the ripples have peaks and troughs can create false lines. One with too few bends leaves large leftovers, which make a real line look weaker [@greaves2020addendum, Supplementary Information, point 1].
 - **A test.** The team ran the same processing at 95 test frequencies: 56 lines of other molecules taken from a catalogue, and 39 frequencies close to those lines. Only three gave a dip at the expected place. The team also set criteria for a real line. From the test and these criteria, it estimates that a feature made by the instrument has less than about a 1% chance of passing all its tests [@greaves2020addendum, Testing for fake lines and Fig. 1].
 - **Another baseline.** The team modelled the ripples as a sum of regular waves (a Fourier method) instead of a polynomial. It then added a model line for 20 ppb to this baseline. Against the uncertainty of the baseline, the model line would stand 4.8σ deep. Measured against the spread of the ripples, the definition used by Snellen and colleagues, it would be only about 3σ. These values describe the model line, not the measured dip. For the measured JCMT spectrum, the team writes that up to about 7σ was reached by adding up the signal over the whole line. It calls the Fourier approach a demonstration that changes the data as little as possible [@greaves2020addendum, Fourier section and Fig. 2].
 
 Figure 2 of the Addendum shows the JCMT baseline rebuilt from six regular waves, with a 20 ppb phosphine model added for comparison. [Freely readable paper (arXiv)](https://arxiv.org/abs/2012.05844)
+
+</details>
 
 **Our reading.** Under a rippled baseline, "the noise" can be measured in more than one way, and each way gives a different σ for the same line depth. The teams do not only disagree about the line; they also disagree about how to measure how far it stands out. See [How sure? Sigma and significance](../../concepts/how-sure-sigma-and-significance.qmd#error-bars).
 
@@ -268,17 +288,28 @@ Other teams asked whether the line could come from sulfur dioxide (SO₂), a gas
 
 - **Villanueva and colleagues** analysed both sets of data independently. They write that the phosphine and SO₂ lines lie too close together to be separated with the spectral detail of either telescope. They also find that the features are too broad, and that their own limits on phosphine above the clouds disagree with the claim [@villanueva2021, abstract of the arXiv version].
 - **Lincowski and colleagues** modelled where in the air the JCMT line forms. They calculate that the centre of the line forms at 80 km or higher, above the clouds [@lincowski2021, Sec. 3.2 and Fig. 4]. In their model, SO₂ alone, rising from 30 ppb at 78 km to 400 ± 150 ppb at 100 km, reproduces the JCMT line without phosphine [@lincowski2021, Sec. 2 and 3.1]. They add that keeping 20 ppb of phosphine at 82–96 km would need a very large source of it [@lincowski2021, Sec. 4].
-- **On ALMA, two teams.** Lincowski and colleagues and Akins and colleagues both find that ALMA, with the dishes it used, loses most of a line spread over the whole planet. Lincowski and colleagues estimate a loss of about 95% at the centre of the line [@lincowski2021, Sec. 3.3]. Akins and colleagues find that model SO₂ lines lost more than 90% of their signal [@akins2021, Sec. 3.2]. So the missing SO₂ line in the ALMA data does not show that SO₂ was low [@akins2021, Sec. 4]. The team that reported phosphine compared the re-processed ALMA feature with a model for about 1 ppb of phosphine [@greaves2020reply, Sec. 2 and Fig. 3]. Lincowski and colleagues add that SO₂ whose line was mostly lost in this way could also explain the feature [@lincowski2021, Sec. 4 and Fig. 5]. Akins and colleagues note that a water line was seen in the same data, which goes against this picture. They argue that a low amount of water can still fit it [@akins2021, Sec. 4].
+
+<details class="more">
+<summary>Why ALMA could have missed the sulfur dioxide</summary>
+
+Lincowski and colleagues and Akins and colleagues both find that ALMA, with the dishes it used, loses most of a line spread over the whole planet. Lincowski and colleagues estimate a loss of about 95% at the centre of the line [@lincowski2021, Sec. 3.3]. Akins and colleagues find that model SO₂ lines lost more than 90% of their signal [@akins2021, Sec. 3.2]. So the missing SO₂ line in the ALMA data does not show that SO₂ was low [@akins2021, Sec. 4]. The team that reported phosphine compared the re-processed ALMA feature with a model for about 1 ppb of phosphine [@greaves2020reply, Sec. 2 and Fig. 3]. Lincowski and colleagues add that SO₂ whose line was mostly lost in this way could also explain the feature [@lincowski2021, Sec. 4 and Fig. 5]. Akins and colleagues note that a water line was seen in the same data, which goes against this picture. They argue that a low amount of water can still fit it [@akins2021, Sec. 4].
+
+</details>
 
 The critics also state limits of their own conclusions. Lincowski and colleagues write that phosphine in the clouds is not ruled out, because these observations cannot reach the heights of the cloud decks. They note that SO₂ on Venus changes strongly over time, and recommend observations with a single dish that measure SO₂ at the same time [@lincowski2021, Sec. 4].
 
-The team that reported phosphine answered:
+The team that reported phosphine answered that SO₂ makes only a small part of the line. In a 2022 paper, it calculates that SO₂ could make about 10% (9–11%) of the JCMT line [@greaves2022, Abstract and Sec. 4.1]. For the ALMA line it gives a smaller share, under conditions that are listed in the box below.
+
+<details class="more">
+<summary>The team's answers in detail</summary>
 
 - **The JCMT line is not SO₂.** To fit the whole JCMT line, SO₂ would need about 150 ppb. The team writes that this would lie more than 6σ above a large set of earlier millimetre measurements of SO₂ on Venus. It adds that the JCMT line is much wider than observed SO₂ lines [@greaves2020reply, Sec. G].
 - **Why Villanueva and colleagues found nothing.** The team writes that they included parts of the planet with strong ripples and kept all pairs of dishes, which made the noise about 2.5 times larger [@greaves2021reply, Response and Fig. 2]. It adds that its own analysis finds less than 10 ppb of SO₂ at the time of the ALMA observations. This analysis used only pairs of dishes more than 33 metres apart [@greaves2021reply, Supplementary material S3]. Lincowski and colleagues and Akins and colleagues argue, as above, that ALMA could not have seen SO₂ spread across the planet.
-- **SO₂ makes only a small part of the line.** In a 2022 paper, the team measured an SO₂ line that JCMT saw on 6 June 2017, and set a limit on SO₂ for ALMA. From these, SO₂ could make about 10% (9–11%) of the JCMT line and less than 2% of the ALMA line [@greaves2022, Abstract and Sec. 4.1–4.2]. The ALMA values come from a selected 49% of the planet's disc, without latitudes above 40°. The ALMA limit on SO₂ assumes that the gas lies at about 80 km or higher. The team notes that this limit could be higher after a correction for the signal lost by the interferometer [@greaves2022, Sec. 4.2]. After removing 10% for SO₂, the team gives the JCMT line at about 6.0σ; the ALMA line, at 7.7σ, is hardly affected [@greaves2022, Sec. 4.1, 4.2 and 5.1]. The team also tested the SO₂-only model of Lincowski and colleagues. It calculates that this model would make the SO₂ line that JCMT measured at 346.6 GHz about ten times deeper than observed [@greaves2022, Sec. 5.2].
+- **How the small share was worked out.** In the 2022 paper, the team measured an SO₂ line that JCMT saw on 6 June 2017, and set a limit on SO₂ for ALMA. From these, SO₂ could make about 10% (9–11%) of the JCMT line and less than 2% of the ALMA line [@greaves2022, Abstract and Sec. 4.1–4.2]. The ALMA values come from a selected 49% of the planet's disc, without latitudes above 40°. The ALMA limit on SO₂ assumes that the gas lies at about 80 km or higher. The team notes that this limit could be higher after a correction for the signal lost by the interferometer [@greaves2022, Sec. 4.2]. After removing 10% for SO₂, the team gives the JCMT line at about 6.0σ; the ALMA line, at 7.7σ, is hardly affected [@greaves2022, Sec. 4.1, 4.2 and 5.1]. The team also tested the SO₂-only model of Lincowski and colleagues. It calculates that this model would make the SO₂ line that JCMT measured at 346.6 GHz about ten times deeper than observed [@greaves2022, Sec. 5.2].
 
-The team also states limits of its own result. In the same paper, it writes that its result assumes that the line comes from phosphine, and not from a molecule that is not in any catalogue. It adds that phosphine high in the air should be quickly destroyed by sunlight, unless it rises much faster than expected, which remains a problem [@greaves2022, Sec. 1 and 5.2].
+</details>
+
+The team also states limits of its own result. In the 2022 paper, it writes that its result assumes that the line comes from phosphine, and not from a molecule that is not in any catalogue. It adds that phosphine high in the air should be quickly destroyed by sunlight, unless it rises much faster than expected, which remains a problem [@greaves2022, Sec. 1 and 5.2].
 
 **Our reading.** The question "phosphine or SO₂?" is tied to the question "at what height?". The two sides use different models of where the line forms, and different estimates of how much SO₂ was present at the time. Because SO₂ on Venus changes over time, measurements of both gases made at the same time would help.
 
@@ -307,19 +338,25 @@ The authors call their limits almost two orders of magnitude below the 20 ppb of
 **What does a detection limit of "3.2 times the uncertainty" mean?** See [When does a weak signal count as detected?](../../concepts/detection-limits-upper-limits-and-blanks.qmd#detection) and [What do the Venus upper limits cover?](../../concepts/detection-limits-upper-limits-and-blanks.qmd#venus-upper-limits). The same method of watching the Sun through the air is explained on [Solar occultation](../../techniques/solar-occultation.qmd).
 :::
 
-**From an aircraft, above the clouds: argument, answer, answer.** SOFIA was a telescope carried on an aircraft, high above most of the water in Earth's air.
+**From an aircraft, above the clouds: argument, answer, answer.** SOFIA was a telescope carried on an aircraft, high above most of the water in Earth's air. Cordiner and colleagues used it to observe other lines of phosphine. They found no phosphine. With a model of the air, they set a strict upper limit for a range of heights above the clouds. They write that the earlier JCMT feature may come from the high-order baseline correction [@cordiner2022, Abstract].
 
-- Cordiner and colleagues used SOFIA to observe other lines of phosphine. They found no phosphine and set a strict upper limit above the clouds. They write that the earlier JCMT feature may come from the high-order baseline correction [@cordiner2022, Abstract].
+The team that reported phosphine processed the same data again and reports a candidate line [@greaves2023comment, Sec. 3]. Cordiner and colleagues replied that the lines in this comment come from artefacts in the data or the analysis, and that their original result stands [@cordiner2023, Abstract]. In this exchange, the critics answered last.
+
+<details class="more">
+<summary>The SOFIA exchange in detail</summary>
+
 - The team that reported phosphine processed the SOFIA data again, in a different way. It left out one calibration step, the one that uses reference loads of known temperature, and removed the ripples with a Fourier method in a single step [@greaves2023comment, Sec. 2]. For one of the lines, it combined (stacked) several spectra and added up the signal over a narrow band around the line. It reports a candidate at 5.7σ. Its model fit gives about 3 ppb; 0.8 ppb, the lower end of the fit's 99% range, is not ruled out [@greaves2023comment, Sec. 3]. For another line, its method did not work, because the ripples differed between the spectra [@greaves2023comment, Sec. 2 and 3].
 - Cordiner and colleagues replied that leaving out the reference loads requires an arbitrary scaling, which leaves artefacts from the receiver. They conclude that the lines in the comment come from artefacts in the data or the analysis, and that their original result stands [@cordiner2023, Abstract].
 
-Under this site's reuse rules, we report only the main points of the papers by Cordiner and colleagues, without their numbers, because their licence does not allow adapted versions. In this exchange, the critics answered last.
+Under this site's reuse rules, we report only the main points of the papers by Cordiner and colleagues, without their numbers, because their licence does not allow adapted versions.
+
+</details>
 
 **How can all of this fit together?** The team that reported phosphine writes that changes over time are now needed to fit all the data. It adds that the data could fit together with less phosphine higher up, combined with changes over time of about a factor of ten [@greaves2020reply, Sec. 2, Conclusion]. In its comment on SOFIA, it proposes a reason. Sunlight destroys phosphine, so low values would come from air moving towards the night side, and high values from air rising into sunlight [@greaves2023comment, Sec. 4 and Fig. 2].
 
 **A test of the day-night idea.** Encrenaz and colleagues observed Venus again with the same infrared telescope in July 2023. Venus was then only 19% lit, and they observed the evening terminator, so most of the disc they saw was on the night side [@encrenaz2024, Sect. 2 and 6.1]. They saw no phosphine line. Assuming the same fraction of the air at every height, their upper limit is 3 ppbv at 3σ for the spectrum added up over the disc. Their map gives the same limit everywhere on the disc [@encrenaz2024, Abstract and Sect. 3]. The authors note that, because most of the disc was on the night side, this disc-wide limit alone does not conflict with the day-night proposal. The map, however, shows no sign of less phosphine towards the sunlit, evening side. They conclude that their study does not support the detection or the proposed daily cycle [@encrenaz2024, Sect. 6.1].
 
-**Our reading.** The claim and the upper limits can all be true only if phosphine changes with time or with height. Each upper limit holds only for its own heights, times and assumptions, and no study measured the same air, at the same time, in the same way as another.
+**Our reading.** If the radio line is phosphine, differences in when, where and at what height the studies looked could help to explain the different results. Each upper limit holds only for its own heights, times, places and assumptions. No study measured the same air, at the same time, in the same way as another.
 
 ### A probe inside the clouds, 1978 {#pioneer}
 
@@ -341,27 +378,29 @@ In a conference abstract of July 2026, the team announces that it has detected p
 
 ### The studies side by side {#side-by-side}
 
-As Section 2 explains, the numbers in this table are of different kinds and cannot be compared directly. Where this site's reuse rules allow only the main points of a paper, the table gives them in words.
+As Section 2 explains, the numbers in this table are of different kinds and cannot be compared directly. Where this site's reuse rules allow only the main points of a paper, the table gives them in words, without numbers.
 
-| Study | Instrument and data | Height, as the source gives it | What was found | Kind of result |
-|---|---|---|---|---|
-| Greaves et al. 2020 | JCMT 2017; ALMA 2019 | Background glow from about 53–61 km; gas at or above it | Line reported. JCMT: signal-to-noise ratio 4.3; about 20 ppb | Signal-to-noise ratio; amount from a model |
-| Greaves et al. 2020–2021 (re-processed ALMA) | ALMA 2019 | — | A weaker line: 4.8σ and about 1–4 ppb (November 2020, arXiv v2); about 7 ppb, with signal on large scales possibly lost (April 2021) | σ; amount from a model |
-| Snellen et al. 2020 | ALMA 2019 | — | No statistical evidence for phosphine | Words only |
-| Thompson 2021 | JCMT 2017 | — | No statistically significant line | Words only |
-| Villanueva et al. 2021 | JCMT 2017; ALMA 2019 | — | Phosphine and SO₂ lines too close to separate; no evidence for phosphine | Words only |
-| Akins et al. 2021 | ALMA 2019 | — | The feature disappears with the revised calibration | Re-analysis |
-| Lincowski et al. 2021 | JCMT 2017 (model) | Centre of the line forms at 80 km or higher | SO₂ alone can explain the line | Model |
-| Greaves et al. 2022 | JCMT 2017; ALMA 2019 | — | SO₂ could make about 10% of the JCMT line and less than 2% of the ALMA line (ALMA: selected 49% of the disc) | σ; share of the line |
-| Encrenaz et al. 2020 | IRTF, infrared, 2015 | A few km above the cloud top (heights the method senses) | No line. Upper limit 5 ppbv (3σ; disc spectrum without its edge and high latitudes; same fraction of the air at every height) | Upper limit |
-| Encrenaz et al. 2024 | IRTF, infrared, July 2023 | — | No line. Upper limit 3 ppbv (3σ; disc spectrum, mostly night side; same fraction of the air at every height); no day-night difference on their map | Upper limit |
-| Trompet et al. 2021 | Venus Express; limits from data of 2006–2010 | About 60–95 km (heights with limits below 20 ppb, one gas model) | No phosphine. Lowest limit 0.2 ppb at 69 km (same fraction of the air up to high altitude) | Detection limit |
-| Cordiner et al. 2022 and 2023 | SOFIA | Above the clouds | No phosphine; a strict upper limit | Words only |
-| Greaves et al. 2023 | SOFIA (processed again) | — | A candidate at 5.7σ in a stacked spectrum; about 3 ppb from the team's model fit | σ; amount from a model |
-| Mogul et al. 2021 | Pioneer Venus probe, 1978 | 51.3 km (where the probe sampled) | Phosphine among the molecules assigned; the authors fitted the unresolved peak at mass 34 as a mixture of phosphine and H₂S | Assignment |
-| Tang et al. 2026 | JCMT-Venus, 2022–2023 | About 80–110 km (heights where gases were measured) | HDO and SO₂ measured; not a phosphine result | Amounts of other gases |
+::: {.stack-table .studies}
+| Study | What was found | Instrument and data | Height, as the source gives it | Kind of result |
+|------|---------------|-------|--------|------|
+| Greaves et al. 2020 | Line reported. JCMT: signal-to-noise ratio 4.3; about 20 ppb | JCMT 2017; ALMA 2019 | Background glow from about 53–61 km; gas at or above it | Signal-to-noise ratio; amount from a model |
+| Greaves et al. 2020–2021 (re-processed ALMA) | A weaker line: 4.8σ and about 1–4 ppb (November 2020, arXiv v2); about 7 ppb, with signal on large scales possibly lost (April 2021) | ALMA 2019 | — | σ; amount from a model |
+| Snellen et al. 2020 | No statistical evidence for phosphine | ALMA 2019 | — | Re-analysis |
+| Thompson 2021 | No statistically significant line | JCMT 2017 | — | Re-analysis |
+| Villanueva et al. 2021 | Phosphine and SO₂ lines too close to separate; no evidence for phosphine | JCMT 2017; ALMA 2019 | — | Re-analysis |
+| Akins et al. 2021 | The feature disappears with the revised calibration | ALMA 2019 | — | Re-analysis |
+| Lincowski et al. 2021 | SO₂ alone can explain the line | JCMT 2017 (model) | Centre of the line forms at 80 km or higher | Model |
+| Greaves et al. 2022 | SO₂ could make about 10% of the JCMT line and less than 2% of the ALMA line (ALMA: selected 49% of the disc) | JCMT 2017; ALMA 2019 | — | σ; share of the line |
+| Encrenaz et al. 2020 | No line. Upper limit 5 ppbv (3σ; disc spectrum without its edge and high latitudes; same fraction of the air at every height) | IRTF, infrared, 2015 | A few km above the cloud top (heights the method senses) | Upper limit |
+| Encrenaz et al. 2024 | No line. Upper limit 3 ppbv (3σ; disc spectrum, mostly night side; same fraction of the air at every height); no day-night difference on their map | IRTF, infrared, July 2023 | — | Upper limit |
+| Trompet et al. 2021 | No phosphine. Lowest limit 0.2 ppb at 69 km (same fraction of the air up to high altitude) | Venus Express; limits from data of 2006–2010 | About 60–95 km (heights with limits below 20 ppb, one gas model) | Detection limit |
+| Cordiner et al. 2022 and 2023 | No phosphine; a strict upper limit | SOFIA | A range above the clouds, from a model (numbers left out) | Upper limit |
+| Greaves et al. 2023 | A candidate at 5.7σ in a stacked spectrum; about 3 ppb from the team's model fit | SOFIA (processed again) | — | σ; amount from a model |
+| Mogul et al. 2021 | Phosphine among the molecules assigned; the authors fitted the unresolved peak at mass 34 as a mixture of phosphine and H₂S | Pioneer Venus probe, 1978 | 51.3 km (where the probe sampled) | Assignment |
+| Tang et al. 2026 | HDO and SO₂ measured; not a phosphine result | JCMT-Venus, 2022–2023 | About 80–110 km (heights where gases were measured) | Amounts of other gases |
 
-: The studies in this case. Sources: the papers named in each row, as cited in the text above. "Words only" means that, under this site's reuse rules, only the main points or conclusions of the paper are reported here.
+: The studies in this case. Sources: the papers named in each row, as cited in the text above. A dash means that this page gives no height for the study.
+:::
 
 ## 4. So, is there phosphine on Venus? {#answer}
 
@@ -488,7 +527,7 @@ Three notes on the sources:
 | VEN-062 to VEN-065 | IRTF, 28 March 2015; few km above the cloud top; 5 ppbv (3σ, disc spectrum without edge and high latitudes); another line needed | Reported; authors' statement | Encrenaz et al. 2020, Abstract, Sect. 2–4 |
 | VEN-083, VEN-084 | IRTF, July 2023, 19% lit, mostly night side; 3 ppbv (3σ) on the disc and everywhere on the map; no day-night difference; detection and daily cycle not supported | Reported; authors' conclusion | Encrenaz et al. 2024, Abstract, Sect. 2, 3, 6.1 |
 | VEN-066 to VEN-068 | Venus Express (instrument active 2006–2014; limits below 20 ppb from data of 2006–2010); limits with two assumptions; other times and places | Reported; authors' statement | Trompet et al. 2021, Abstract, Sec. 2–5, Appendix F |
-| VEN-070, VEN-071 | SOFIA: no phosphine; strict upper limit; reply on the calibration loads | Authors' conclusions (main points only) | Cordiner et al. 2022 and 2023, abstracts |
+| VEN-070, VEN-071 | SOFIA: no phosphine; strict upper limit from a model, for a range of heights above the clouds; reply on the calibration loads | Authors' conclusions (main points only) | Cordiner et al. 2022 and 2023, abstracts |
 | VEN-035 to VEN-038 | SOFIA processed again: 5.7σ in a stacked spectrum; about 3 ppb from a model fit, 0.8 ppb not ruled out; method failed for one line; sunlight proposal | Reported; authors' proposal | Greaves et al. 2023, Sec. 2–4, Fig. 2 (arXiv v2) |
 | VEN-072 to VEN-074 | Pioneer Venus probe at 51.3 km; phosphine among the assignments; the fit's split of the unresolved mass-34 signal (about 82% and 18%); some assignments tentative | Reported | Mogul et al. 2021, Abstract, Sec. 1.1, 2.2 |
 | VEN-047, VEN-076, VEN-077 | JCMT-Venus programme; HDO and SO₂ at about 80–110 km; phosphine re-detection announced without a numerical result | Reported; announcement | Clements, arXiv, Sec. 3; Tang et al. 2026, Abstract and Sec. 6; Tang et al., EPSC 2026 abstract |
