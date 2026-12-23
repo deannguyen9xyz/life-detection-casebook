@@ -102,7 +102,7 @@ A member of the team that reported phosphine writes that the discovery papers ne
 - Stopping at an early step is not a negative result. It shows where the next measurement is needed.
 - When a possible sign of life is rejected, ask at which step. Removing one piece of evidence is not the same as showing that there was no life.
 
-Before using a result to make a claim about life, ask:
+Before using a result to make a claim about life, it helps to ask:
 
 1. Is the signal clearly above the noise and the blank?
 2. How was it identified, and could something else give the same signal?

@@ -180,16 +180,16 @@ The authors also looked at how the methane values changed during each run. In th
 
 Our reading: if a leak explains all of the signal, the rover's readings would tell us nothing about the air of Mars, and there would be no conflict with the orbiter.
 
-Notice what kind of question this is. It is about **contamination**: methane added by the instrument. It is not about which natural process on Mars could make methane. These are two different questions, and this case keeps them apart.
+It is worth noticing what kind of question this is. It is about **contamination**: methane added by the instrument. It is not about which natural process on Mars could make methane. These are two different questions, and this case keeps them apart.
 
 ### Try it yourself: a big store and a small leak
 
 ::: {.whatif}
 *Teaching model with made-up numbers. It does not recalculate any result from the papers, and it does not show that a leak happened.*
 
-Imagine that the instrument reads **0.5 units** of methane in the sample cell, like a night reading. Next to the cell, the chamber holds **500 units**, a thousand times more.
+Let us imagine that the instrument reads **0.5 units** of methane in the sample cell, like a night reading. Next to the cell, the chamber holds **500 units**, a thousand times more.
 
-Move the slider to choose what share of the chamber's methane leaks into the cell during a measurement. The reading stays the same. The model shows how much of it would then come from the leak, and how much from Mars air.
+You can move the slider to choose what share of the chamber's methane leaks into the cell during a measurement. The reading stays the same. The model shows how much of it would then come from the leak, and how much from Mars air.
 
 ```{=html}
 <div class="whatif-widget" id="leak-model">
@@ -300,8 +300,8 @@ The [Earth ozone case](../earth-as-an-exoplanet/index.qmd#biology) follows the s
 ## What this case teaches
 
 - A non-detection covers only what the instrument could see: where, when and how high it looked.
-- Before calling two results a contradiction, check that they measured the same thing.
-- Ask whether a signal comes from the sample or from the instrument. Keep that question apart from the question of which process made it.
+- Before calling two results a contradiction, it helps to check that they measured the same thing.
+- It helps to ask whether a signal comes from the sample or from the instrument, and to keep that question apart from the question of which process made it.
 - When giving an upper limit, include the study's uncertainty rule, such as 1σ or 2σ in this case.
 
 ## Words used on this page {#words}

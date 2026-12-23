@@ -56,7 +56,7 @@ The Winchcombe meteorite fell in England on 28 February 2021 [@chan2024, Introdu
 
 : Amounts in parts per billion: the average of three measurements ± one standard error. One part per billion is one gram in a thousand tonnes. "Not found" means not above the detection limit. α‑AIB is α‑aminoisobutyric acid, another amino acid. Selected values from Table 3 of the Winchcombe paper [@chan2024], published under [CC BY](https://creativecommons.org/licenses/by/4.0/). We chose the rows.
 
-Look at β-alanine. A reader who saw only the first column could conclude that the stone has none. The second column shows why that would be too quick.
+Let us look at β-alanine. A reader who saw only the first column could conclude that the stone has none. The second column shows why that would be too quick.
 
 The two portions also had different sizes. The team used 15% of the extract without acid and 80% with acid [@chan2024, "Sample Extraction and Desalting Procedures"]. **Our reading.** A small amount is harder to find in a smaller portion. So the missing β-alanine may have been bound, or there may have been too little of it to see, or both.
 
@@ -75,7 +75,7 @@ A larger case comes from asteroid Ryugu. Parker and colleagues measured two samp
 ::: {.whatif}
 *Teaching model. All numbers are made up. The model assumes that the acid releases all of the bound glycine and destroys none.*
 
-Two rocks contain glycine. Rock A has 30 units of free glycine and 10 units of bound glycine. Rock B has 25 units of free glycine. Move the slider to choose how much bound glycine Rock B has. Then choose how the rocks are measured.
+Two rocks contain glycine. Rock A has 30 units of free glycine and 10 units of bound glycine. Rock B has 25 units of free glycine. You can move the slider to choose how much bound glycine Rock B has, and then choose how the rocks are measured.
 
 ```{=html}
 <div class="whatif-widget" id="ft-model">
@@ -156,7 +156,7 @@ Two rocks contain glycine. Rock A has 30 units of free glycine and 10 units of b
 </script>
 ```
 
-**What to notice:** the rocks never change, only the measurement does. With 45 units of bound glycine in Rock B, the two fair comparisons give opposite answers. Now set the slider to 10. Both fair comparisons say that Rock A has more, but the mixed one says Rock B. A mixed comparison can give an answer that neither fair one supports.
+**What to notice:** the rocks never change, only the measurement does. With 45 units of bound glycine in Rock B, the two fair comparisons give opposite answers. Next, you can try setting the slider to 10. Both fair comparisons say that Rock A has more, but the mixed one says Rock B. A mixed comparison can give an answer that neither fair one supports.
 :::
 
 ## A clue about contamination {#contamination}
@@ -180,7 +180,7 @@ Studies that combine many samples face the same choice. In the study behind the 
 
 ## What this teaches
 
-Before comparing amounts from two samples, ask:
+Before comparing amounts from two samples, it helps to ask:
 
 1. Were both prepared in the same way: free with free, or total with total?
 2. Does the answer stay the same with the other preparation?

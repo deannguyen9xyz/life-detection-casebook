@@ -15,7 +15,7 @@ Difficult words are explained in the list [at the end of the page](#words).
 
 A sample from an asteroid, a rock or a cell contains many kinds of molecule mixed together. To measure one kind, scientists first have to separate it from all the others.
 
-Imagine a race through a long corridor full of people. Some runners stop often to talk, and others hardly stop at all. The runners who stop less reach the end first. If every runner always stops in the same way, each runner reaches the end at their own typical time.
+Let us imagine a race through a long corridor full of people. Some runners stop often to talk, and others hardly stop at all. The runners who stop less reach the end first. If every runner always stops in the same way, each runner reaches the end at their own typical time.
 
 Liquid chromatography works in the same way. A liquid, called the **solvent**, flows through a thin tube called the **column**. The column is packed with tiny particles. As a mixture travels through the column, each kind of molecule sticks to the particles for a short time, lets go, and moves on, again and again. Molecules that stick more travel more slowly. So the kinds of molecule spread apart and leave the column one after another.
 
@@ -64,7 +64,7 @@ If two kinds of molecule come out at almost the same time, their peaks overlap. 
 ::: {.whatif}
 *Teaching model with made-up numbers.*
 
-Two molecules, A and B, are present in equal amounts. Move the slider to change how far apart their retention times are. The thin dashed lines show each molecule on its own. The thick line is what the detector records: the sum of both.
+Two molecules, A and B, are present in equal amounts. You can move the slider to change how far apart their retention times are. The thin dashed lines show each molecule on its own. The thick line is what the detector records: the sum of both.
 
 ```{=html}
 <div class="whatif-widget" id="overlap-model">

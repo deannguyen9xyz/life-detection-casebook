@@ -70,18 +70,18 @@ See [how far the evidence reaches](../../concepts/signal-identity-source-biology
 
 ### What could we check next?
 
-**Check the gas.** Measure light at other wavelengths to see whether other absorption bands fit ozone [@robinson2014lcross, Conclusions].
+**Checking the gas.** We could measure light at other wavelengths to see whether other absorption bands fit ozone [@robinson2014lcross, Conclusions].
 
-**Measure how much.** Measure the band well enough to work out the amount of ozone [@robinson2014lcross, Conclusions].
+**Measuring how much.** We could measure the band well enough to work out the amount of ozone [@robinson2014lcross, Conclusions].
 
-**Check its source.** Look for other gases in the atmosphere and measure the light from the star. Those observations help test whether reactions driven by starlight could explain the ozone on a lifeless planet [@domagalgoldman2014ozone, Abstract; @meadows2018oxygen, Sections 4–5].
+**Checking its source.** We could look for other gases in the atmosphere and measure the light from the star. Those observations help test whether reactions driven by starlight could explain the ozone on a lifeless planet [@domagalgoldman2014ozone, Abstract; @meadows2018oxygen, Sections 4–5].
 
 ## What this case teaches
 
-- Ask which part of the planet supplied the light.
+- It helps to ask which part of the planet supplied the light.
 - A model that matches the data within the calibration uncertainty agrees with them only as far as the calibration allows. Finding a gas is not the same as measuring how much of it there is.
 - Earth works like an answer key, because we know that it has life. Even here, one ozone band would not show life on its own.
-- Once you have identified a gas, ask what could produce it under those conditions.
+- Once a gas is identified, the next question is what could produce it under those conditions.
 
 ## Words used on this page {#words}
 

@@ -13,7 +13,7 @@ On Mars the question takes a different form. The orbiter found no clear sign of 
 
 The Bennu team used heated fused silica, a glass powder, as a control. They put it through the same preparation and analysis steps as the dust. A control prepared this way is called a **procedural blank**. A signal in the blank can point to something introduced during sample preparation or measurement [@iupac2025blank, note 4; @glavin2025, Methods and fig. 3 caption].
 
-Look at panels **a** and **d** of [Figure 3 in the paper](https://doi.org/10.1038/s41550-024-02472-9). Panel a shows a much larger glycine peak in the Bennu extract than in the blank. Panel d shows a clear L-valine peak in the blank. The authors considered laboratory contamination a possible explanation for the excess L-valine in the extract [@glavin2025, fig. 3a and d and amino-acid Results].
+Let us look at panels **a** and **d** of [Figure 3 in the paper](https://doi.org/10.1038/s41550-024-02472-9). Panel a shows a much larger glycine peak in the Bennu extract than in the blank. Panel d shows a clear L-valine peak in the blank. The authors considered laboratory contamination a possible explanation for the excess L-valine in the extract [@glavin2025, fig. 3a and d and amino-acid Results].
 
 The team also measured **standards** containing known amino acids. They compared when the signals appeared and the masses they measured. These checks helped identify the compounds. The origin of the excess L-valine remains open. See [the Bennu case](../cases/bennu-amino-acids/index.qmd#valine-a-puzzle) for the full comparison [@glavin2025, Extended Data fig. 2 caption and amino-acid Results].
 
@@ -41,7 +41,7 @@ The two sets have the same average. Set B has more spread, so a reading of 8 fal
 | **Limit of quantification (LOQ)** | How small an amount the method can estimate with the required quality. |
 | **Reporting limit** | The level the study uses to decide how to report a small result. |
 
-A method can detect a compound at an amount too small to measure with the required precision. A report can give an estimated amount or mark a result as below a limit. Check the reporting rule used in the study [@iupac2025loq; @childress1999reporting, abstract].
+A method can detect a compound at an amount too small to measure with the required precision. A report can give an estimated amount or mark a result as below a limit. It helps to check the reporting rule used in the study [@iupac2025loq; @childress1999reporting, abstract].
 
 A signal can also be weak or missing because the rest of the sample hid or destroyed the substance being measured. See [where matrix effects sit in the chain](matrix-effects.qmd#chain).
 
@@ -75,7 +75,7 @@ A zero in a combined table can hide the way the original result was reported. Th
 
 ## What this teaches
 
-Before using a result to make a claim about life, ask:
+Before using a result to make a claim about life, it helps to ask:
 
 1. What was measured, and which part of the sample or environment did that measurement cover?
 2. What did the blank or the uncertainty estimate reveal about weak signals?

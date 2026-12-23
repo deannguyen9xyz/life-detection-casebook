@@ -100,7 +100,7 @@ From the fit, the team inferred about 10 parts per million by volume (ppmv) of D
 
 The authors also stated the limits of their result. They called about 3σ the low end of what is usually required, and wrote that more observations are needed [@madhusudhan2025, Sec. 4.3]. They also noted that laboratory measurements of how DMS and DMDS absorb light were made in air like Earth's, at about room temperature and normal pressure [@madhusudhan2025, Sec. 4.1 and Appendix B].
 
-The paper shows its MIRI spectrum in Figure 2. Look at the measured points with their error bars, and at the shaded bands around the fitted model, which show its 1σ and 2σ ranges. [Published article](https://doi.org/10.3847/2041-8213/adc1c8)
+The paper shows its MIRI spectrum in Figure 2. It is worth looking at the measured points with their error bars, and at the shaded bands around the fitted model, which show its 1σ and 2σ ranges. [Published article](https://doi.org/10.3847/2041-8213/adc1c8)
 
 ### Is there any feature at all? {#features}
 
@@ -139,7 +139,7 @@ Figure 5 of their paper shows the results for the 8 positions of the bins. [Publ
 
 The grey dots are 64 made-up measurements of a spectrum with **no gas feature at all**: the true spectrum is flat. Each measurement has an error bar of 100 ppm. Neighbouring measurements do not vary independently, as with red noise. The blue points group the measurements into bins of 8. The shaded band marks where a gas might absorb.
 
-Move the slider to change where the first bin starts. The measurements never change.
+You can move the slider to change where the first bin starts. The measurements never change.
 
 ```{=html}
 <div class="whatif-widget" id="bin-model">
@@ -315,10 +315,10 @@ See [the four steps from a signal to life](../../concepts/signal-identity-source
 
 ## What this case teaches
 
-- The same data can give different answers when the choices in handling them differ. Ask which choices were made.
-- A σ value always compares two models. Ask which two, and how the number was converted.
+- The same data can give different answers when the choices in handling them differ. It is worth asking which choices were made.
+- A σ value always compares two models. It helps to ask which two, and how the number was converted.
 - Testing many molecules makes a chance match more likely.
-- Read the authors' own caveats as part of the result.
+- The authors' own caveats are worth reading as part of the result.
 
 ## Words used on this page {#words}
 

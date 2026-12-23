@@ -2,7 +2,7 @@
 
 How far can a measurement take us toward a claim about life?
 
-A small website of worked cases on published life-detection measurements, written in plain English by Vu Nguyen. It is a personal project and is not affiliated with any institution or mission team.
+A small website of worked cases on published life-detection measurements, written in plain English by Vu Nguyen, PhD. It is a personal project and is not affiliated with any institution or mission team.
 
 Site: <https://deannguyen9xyz.github.io/life-detection-casebook/>
 

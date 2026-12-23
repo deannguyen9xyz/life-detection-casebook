@@ -67,7 +67,7 @@ The scientists turned the combined table into a test in four steps [@yoffe2026ar
 
 **Step 1: Turn amounts into shares.** For each sample, the scientists divided the amount of each amino acid by the total of all the amino acids in that sample, as in the table above. Shares do not depend on the units that each laboratory used. So samples from different studies can be put side by side.
 
-**Step 2: Describe each mix with one number.** Imagine two bags of sweets. In the first bag, one kind of sweet fills almost the whole bag, and a few other kinds appear only once or twice. In the second bag, ten kinds of sweet appear in similar numbers. The second bag is more **even**.
+**Step 2: Describe each mix with one number.** Let us imagine two bags of sweets. In the first bag, one kind of sweet fills almost the whole bag, and a few other kinds appear only once or twice. In the second bag, ten kinds of sweet appear in similar numbers. The second bag is more **even**.
 
 The scientists describe each mix with a number called [evenness](#w-evenness). It is close to 1 when all the amino acids in a sample have similar shares, and close to 0 when a few amino acids dominate.
 
@@ -127,7 +127,7 @@ In the calculation, all of these become the same zero. We found no test in the p
 
 ### What happens if we apply the same cutoff to every sample? {#what-if-every-laboratory-had-the-same-detection-threshold}
 
-Laboratories differ in how small an amount they report. In a typical abiotic sample of the combined table, the smallest reported amino acid makes up less than 0.1% of the total. In a typical biotic sample, the smallest reported amino acid makes up about 1%. Remember from Section 2: every amino acid that is counted adds one kind, however small its share.
+Laboratories differ in how small an amount they report. In a typical abiotic sample of the combined table, the smallest reported amino acid makes up less than 0.1% of the total. In a typical biotic sample, the smallest reported amino acid makes up about 1%. As we saw in Section 2, every amino acid that is counted adds one kind, however small its share.
 
 We applied one common [cutoff](#w-threshold) to the compiled table. We left out any amino-acid entry below a set share of its sample's total before filtering, then repeated the calculation. See [what changes when small entries are left out](../../concepts/detection-limits-upper-limits-and-blanks.qmd#diversity-cutoffs).
 
@@ -136,9 +136,9 @@ We applied one common [cutoff](#w-threshold) to the compiled table. We left out 
 ::: {.whatif}
 *Teaching model with made-up numbers. It shows the idea, not the study's result.*
 
-Imagine two mixes of molecules. The **meteorite-like** mix has one large share and many tiny ones. The **cell-like** mix has twelve molecules in similar shares.
+Let us imagine two mixes of molecules. The **meteorite-like** mix has one large share and many tiny ones. The **cell-like** mix has twelve molecules in similar shares.
 
-Move the slider to choose a cutoff. The model removes molecules whose shares fall below it and recalculates the evenness of each mix.
+You can move the slider to choose a cutoff. The model removes molecules whose shares fall below it and recalculates the evenness of each mix.
 
 ```{=html}
 <div class="whatif-widget" id="even-model">

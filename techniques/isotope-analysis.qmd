@@ -69,7 +69,7 @@ This is the idea behind a source test with isotopes. If the sample and the possi
 ::: {.whatif}
 *Teaching model. All numbers are made up. The model assumes that the two sources have known, fixed values, and that each molecule carries the same amount of nitrogen.*
 
-A sample contains molecules from space, with δ¹⁵N = +200‰, and molecules added by contamination on Earth, with δ¹⁵N = 0‰. Move the slider to change how much of the sample came from Earth. Then choose how precise the measurement is.
+A sample contains molecules from space, with δ¹⁵N = +200‰, and molecules added by contamination on Earth, with δ¹⁵N = 0‰. You can move the slider to change how much of the sample came from Earth, and then choose how precise the measurement is.
 
 ```{=html}
 <div class="whatif-widget" id="mix-model">

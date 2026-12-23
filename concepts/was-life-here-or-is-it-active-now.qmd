@@ -40,7 +40,7 @@ Nutman and colleagues interpreted the Isua shapes as **stromatolites**. These la
 
 Allwood and colleagues examined the shapes from different directions and compared them with the layers and folds in the surrounding rock. They argued that the shapes formed long after burial, when the rock was squeezed and stretched [@allwood2018, Abstract; @zawaski2020egu, Abstract].
 
-**Our reading.** To place microbial activity at the time this sediment accumulated, we need evidence that the shapes formed then and that microbes helped build them. Look for fine layers in and around the same shape in cuts made in different directions. How those layers fit together can help test whether the shape grew with the sediment or formed during later deformation. The [Isua case](../cases/isua-stromatolites/index.qmd#so-did-microbes-build-them) shows what the teams looked for [@nutman2016, Abstract; @allwood2018, Abstract; @zawaski2020egu, Abstract].
+**Our reading.** To place microbial activity at the time this sediment accumulated, we need evidence that the shapes formed then and that microbes helped build them. It would help to look for fine layers in and around the same shape in cuts made in different directions. How those layers fit together can help test whether the shape grew with the sediment or formed during later deformation. The [Isua case](../cases/isua-stromatolites/index.qmd#so-did-microbes-build-them) shows what the teams looked for [@nutman2016, Abstract; @allwood2018, Abstract; @zawaski2020egu, Abstract].
 
 ## When was the gas made? {#methane}
 
@@ -50,7 +50,7 @@ Viscardy and colleagues reanalysed the rover data. They proposed that methane mi
 
 **Our reading.** First we would need to show that the signal came from Martian air. If comparable measurements confirmed a rise, we could place an increase in methane near the rover between those observations. Fresh production or release from storage could supply gas. Even with a steady supply, methane could build up near the ground if the air mixes less [@montmessin2021, Section 4; @oehleretiope2017, Sections 3 and 5].
 
-Imagine two patches of ground giving the same methane reading. In one, microbes are making methane and some of it reaches the surface. In the other, methane made long ago escapes from an underground store. Gas is reaching the surface in both examples. To infer that microbes are active now, we need evidence about when the released gas was made and what produced it.
+Let us imagine two patches of ground giving the same methane reading. In one, microbes are making methane and some of it reaches the surface. In the other, methane made long ago escapes from an underground store. Gas is reaching the surface in both examples. To infer that microbes are active now, we need evidence about when the released gas was made and what produced it.
 
 ## What this teaches {#teaches}
 
@@ -72,12 +72,12 @@ Imagine two patches of ground giving the same methane reading. In one, microbes 
       <tr role="row">
         <td role="cell"><strong>Isua.</strong> Shapes in an exposed rock surface.</td>
         <td role="cell">If the shapes grew as sediment accumulated, they date to that time. If they formed when the rock was deformed, they record a later event.</td>
-        <td role="cell">Compare any fine layers inside the shapes with those in the surrounding rock.</td>
+        <td role="cell">Fine layers inside the shapes could be compared with those in the surrounding rock.</td>
       </tr>
       <tr role="row">
         <td role="cell"><strong>Mars.</strong> A reported difference between near-ground readings by day and at night.</td>
         <td role="cell">If confirmed in Martian air, the readings place a local change between observations.</td>
-        <td role="cell">Confirm the signal came from Martian air. Then test what changed the amount of methane.</td>
+        <td role="cell">The signal would first need to be confirmed as coming from Martian air. After that, one could test what changed the amount of methane.</td>
       </tr>
     </tbody>
   </table>

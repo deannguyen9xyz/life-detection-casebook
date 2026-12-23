@@ -81,7 +81,7 @@ To get from a radio telescope to a statement about a gas, the scientists take th
 The higher the order, the more the curve can bend. How many bends it may have is a choice, and Section 3 shows that the teams disagree about it.
 
 ::: {.techlink}
-**What is a baseline, and why does its shape matter?** See [The baseline under a line](../../techniques/radio-spectroscopy.qmd#baseline). Note that radio astronomers also use the word "baseline" for the distance between two dishes; on this page it means only the smooth level under a line.
+**What is a baseline, and why does its shape matter?** See [The baseline under a line](../../techniques/radio-spectroscopy.qmd#baseline). Radio astronomers also use the word "baseline" for the distance between two dishes, but on this page it means only the smooth level under a line.
 :::
 
 **Step 2: Identify the line.** A dip at the right frequency is a clue, not a proof. Other molecules may absorb at almost the same frequency. The nearest line of sulfur dioxide lies only 1.3 km/s away from the phosphine line on the speed scale [@greaves2020arxiv, Results]. Radio astronomers use speed units to show small differences in frequency; this spacing is not a motion of the gas. The width of the phosphine line is also only loosely known, because no one has measured how carbon dioxide widens it [@greaves2020arxiv, Results and Methods].
@@ -155,7 +155,7 @@ Figure 2 of the Addendum shows the JCMT baseline rebuilt from six regular waves,
 ::: {.whatif}
 *Teaching model with made-up numbers. The spectrum contains a slow ripple and noise, and **no line at all**.*
 
-Choose how much the smooth curve may bend. The curve is fitted to the spectrum with the shaded region left out, as in the real analyses, and then subtracted. The model shows whether a dip or a bump is left in the shaded region, measured against the noise.
+You can choose how much the smooth curve may bend. The curve is fitted to the spectrum with the shaded region left out, as in the real analyses, and then subtracted. The model shows whether a dip or a bump is left in the shaded region, measured against the noise.
 
 ```{=html}
 <div class="whatif-widget" id="baseline-model">
@@ -427,11 +427,11 @@ See [the four steps from a signal to life](../../concepts/signal-identity-source
 
 ## What this case teaches
 
-- Whether a faint line stands out can depend on how the smooth level under it is drawn. Ask how the baseline was made, and whether other choices were tested.
-- Two molecules can make lines in almost the same place. Ask what else could make the same signal.
+- Whether a faint line stands out can depend on how the smooth level under it is drawn. It is worth asking how the baseline was made, and whether other choices were tested.
+- Two molecules can make lines in almost the same place. It helps to ask what else could make the same signal.
 - "Not found" covers only the heights, places and times that were measured.
-- Data processing can be wrong and can be corrected. Ask which version of the data a number comes from.
-- An instrument can lose a broad signal. Ask what the instrument could see at all.
+- Data processing can be wrong and can be corrected. It is worth asking which version of the data a number comes from.
+- An instrument can lose a broad signal. It helps to ask what the instrument could see at all.
 
 ## Words used on this page {#words}
 

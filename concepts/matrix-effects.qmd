@@ -29,7 +29,7 @@ A matrix effect is not the same as contamination. Contamination adds something f
 ::: {.whatif}
 *Teaching model. All numbers are made up. The model assumes that the salt weakens the signal by the same share for the molecule already in the sample and for the added spike, and that the signal grows in proportion to the amount.*
 
-A sample contains 10 units of a molecule. The instrument was calibrated with standards made in pure water. Move the slider to add salt to the sample. Then add a **spike**: a known extra amount of the same molecule.
+A sample contains 10 units of a molecule. The instrument was calibrated with standards made in pure water. You can move the slider to add salt to the sample, and then add a **spike**: a known extra amount of the same molecule.
 
 ```{=html}
 <div class="whatif-widget" id="salt-model">
@@ -155,7 +155,7 @@ Matrix effects, contamination and chemistry without life are three different que
 
 ## What this teaches
 
-Before using a measurement in a claim about life, ask:
+Before using a measurement in a claim about life, it helps to ask:
 
 1. What else was in the sample, and could it hide, hold back, change or imitate the analyte?
 2. Was a known amount added and found again?

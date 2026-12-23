@@ -24,7 +24,7 @@ For the most common shape of scatter, the bell-shaped **normal distribution**, t
 
 ## From σ to chance {#chance}
 
-Now turn the question around. Suppose there is **nothing there**: no gas, no particle, only noise. How often would noise alone give a result this far from the middle? That chance is called a **p-value**.
+Now let us turn the question around. Suppose there is **nothing there**: no gas, no particle, only noise. How often would noise alone give a result this far from the middle? That chance is called a **p-value**.
 
 | Distance from the middle | Chance that noise alone goes this far, on either side | About 1 in … |
 |---|---|---|
@@ -47,7 +47,7 @@ A "±" after a number, or a bar on a graph, can mean different things. The Mars 
 - For its averages, the same team gives a **95% confidence interval**: a range that is expected to contain the true value in 95 out of 100 repeated studies [@webster2021, Abstract].
 - The orbiter team found no methane. It gives **upper limits at 1σ and 2σ**: bounds on how much methane could still be present, worked out with one and two times its uncertainty. That uncertainty was first adjusted upwards where the fit was poor. The authors note that, because of this adjustment, their 1σ and 2σ limits correspond to 1.5σ and 3σ in some other studies [@montmessin2021, Section 2.3].
 
-So the same "2" can mean different things. Before two numbers are compared, check which kind of error bar or limit each one uses. See also [when a weak signal counts as detected](detection-limits-upper-limits-and-blanks.qmd#detection) and [what the Mars upper limit covers](detection-limits-upper-limits-and-blanks.qmd#mars-upper-limits).
+So the same "2" can mean different things. Before two numbers are compared, it helps to check which kind of error bar or limit each one uses. See also [when a weak signal counts as detected](detection-limits-upper-limits-and-blanks.qmd#detection) and [what the Mars upper limit covers](detection-limits-upper-limits-and-blanks.qmd#mars-upper-limits).
 
 ## Looking in many places {#many-places}
 
@@ -58,7 +58,7 @@ Noise alone lands more than 2σ above the middle about once in 44 tries (one sid
 ::: {.whatif}
 *Teaching model with made-up numbers. It contains no signal at all, and it does not use data from any case.*
 
-Each dot is one channel, for example one wavelength or one molecule tested. All the values are pure noise, centred on zero, with σ = 1. Choose how many channels to search, and the threshold. A channel counts as a fluke when it lies above the threshold line (one side only).
+Each dot is one channel, for example one wavelength or one molecule tested. All the values are pure noise, centred on zero, with σ = 1. You can choose how many channels to search, and the threshold. A channel counts as a fluke when it lies above the threshold line (one side only).
 
 ```{=html}
 <div class="whatif-widget" id="fluke-model">
@@ -161,7 +161,7 @@ So the same Bayes factor can appear as two σ values about 1σ apart, depending 
 
 ## What this teaches
 
-Before trusting a σ value, ask:
+Before trusting a σ value, it helps to ask:
 
 1. **Compared with what?** Noise, a flat line, or a model without the gas?
 2. **Which rule?** One side or both sides; which table turned a Bayes factor into σ; or is it an upper limit?

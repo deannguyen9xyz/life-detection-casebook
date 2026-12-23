@@ -3,11 +3,11 @@ title: "About"
 toc: false
 ---
 
-Vu Nguyen, researcher in analytical chemistry.
+Vu Nguyen, PhD, researcher in analytical chemistry.
 
 The Casebook is a personal project. It is not affiliated with any institution or mission team.
 
-If you spot a factual error or a published correction relevant to a case, please send the case title and, if available, a link to the source.
+If you notice a factual error, or know of a published correction that concerns one of the cases, I would be very grateful to hear from you. The case title and, if you have it, a link to the source would be a great help.
 
 ## Sources and licences {#sources}
 
@@ -19,7 +19,7 @@ This website is made for education and study. It is not run for profit: it is fr
 - **Figures:** none is copied from a paper, whether the paper is open or not. The drawings and plots were made for this site.
 - **This site's own text and drawings** are shared under CC BY 4.0: you may reuse them for any purpose if you give credit. The code is shared under the MIT licence. Neither licence covers material from other sources.
 
-**Rights holders:** if you think that material here is used wrongly, please contact me (see below). I will check it and, where needed, correct or remove it.
+**Rights holders:** if you feel that any material here is not used as it should be, I would be grateful if you would let me know (see below). I will gladly check it and, where needed, correct or remove it.
 
 ## Contact
 

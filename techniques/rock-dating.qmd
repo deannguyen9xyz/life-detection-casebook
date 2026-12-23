@@ -54,7 +54,7 @@ Two clocks matter most for very old rocks. Both are made by uranium, which chang
 ::: {.whatif}
 *Teaching model. The half-life of uranium-238 is real (4.5 billion years); the number of atoms is made up. The model assumes that the mineral started with no lead, and that no atoms came in or went out.*
 
-A mineral starts with 1,000 atoms of uranium-238. Move the slider to let time pass, and watch the uranium (parent) turn into lead (daughter).
+A mineral starts with 1,000 atoms of uranium-238. You can move the slider to let time pass, and watch the uranium (parent) turn into lead (daughter).
 
 ```{=html}
 <div class="whatif-widget" id="clock-model">

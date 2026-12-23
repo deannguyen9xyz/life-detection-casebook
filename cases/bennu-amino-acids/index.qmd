@@ -62,13 +62,13 @@ You can think of it as a race. Each kind of molecule finishes the race at its ow
 
 ### How to read Figure 3 of the paper
 
-The paper shows these results in its Figure 3. This page does not copy the figure. To follow this section, open the paper in a second window: [Glavin et al. (2025), Figure 3](https://doi.org/10.1038/s41550-024-02472-9). The paper is free to read.
+The paper shows these results in its Figure 3. This page does not copy the figure. To follow this section, you may like to open the paper in a second window: [Glavin et al. (2025), Figure 3](https://doi.org/10.1038/s41550-024-02472-9). The paper is free to read.
 
 This page uses panels a and d of the figure. Each of them has three rows: **Bennu** at the top, the **blank** in the middle and the **standard** at the bottom. The horizontal axis shows time in minutes. The vertical axis shows the strength of the signal: roughly, a taller peak means more of that molecule. The Bennu row and the blank row use the same scale, so you can compare them directly. The standard has its own scale.
 
 ### Glycine: a clear result
 
-**Look at panel a of Figure 3** in the paper ([open the paper](https://doi.org/10.1038/s41550-024-02472-9)). It shows glycine in the Bennu sample (top row), the blank (middle row) and the standard (bottom row).
+**Let us look at panel a of Figure 3** in the paper ([open the paper](https://doi.org/10.1038/s41550-024-02472-9)). It shows glycine in the Bennu sample (top row), the blank (middle row) and the standard (bottom row).
 
 - **Is it really glycine?** The Bennu peak comes out at about 51 minutes, at the same time as the glycine in the standard. Its mass also matches the expected mass of labelled glycine within 5 ppm. Two independent checks agree, so the peak is identified as glycine [@glavin2025, fig. 3a and Extended Data fig. 2]. The paper's supplement names a third check: the glow of the label, called fluorescence, was also compared with the standard [@glavin2025, Supplementary Information, "LC-FD/HRMS analyses"].
 - **Could it come from the laboratory?** The blank shows a small glycine peak, about one tenth of the height of the Bennu peak. The laboratory adds a little glycine, but it cannot explain the large Bennu peak.
@@ -94,11 +94,11 @@ In Bennu, the amino acids that life does not use for proteins came in equal amou
 
 ### Valine: a puzzle
 
-**Look at panel d of Figure 3** in the paper ([open the paper](https://doi.org/10.1038/s41550-024-02472-9)). It shows valine and other five-carbon amino acids in the Bennu sample (top row), the blank (middle row) and the standard (bottom row).
+**Let us look at panel d of Figure 3** in the paper ([open the paper](https://doi.org/10.1038/s41550-024-02472-9)). It shows valine and other five-carbon amino acids in the Bennu sample (top row), the blank (middle row) and the standard (bottom row).
 
 Valine is one of the amino acids that life uses for proteins. In Bennu, the scientists measured more L-valine than D-valine: an excess of about 34% after the acid treatment. Here, excess means the percentage of L minus the percentage of D [@glavin2025, Results and fig. 6].
 
-Now look at the blank row of panel d. It contains a large L-valine peak, about two-thirds of the height of the Bennu L-valine peak, and almost no D-valine. The blank contains no Bennu material, so this L-valine came from the laboratory. The authors therefore state that laboratory contamination is a possible explanation for the extra L-valine in the Bennu sample [@glavin2025, Results and fig. 3d].
+Now let us look at the blank row of panel d. It contains a large L-valine peak, about two-thirds of the height of the Bennu L-valine peak, and almost no D-valine. The blank contains no Bennu material, so this L-valine came from the laboratory. The authors therefore state that laboratory contamination is a possible explanation for the extra L-valine in the Bennu sample [@glavin2025, Results and fig. 3d].
 
 See [what a procedural blank can show](../../concepts/detection-limits-upper-limits-and-blanks.qmd#blanks) for the difference between checking the source of a signal and identifying a compound.
 
@@ -107,9 +107,9 @@ See [what a procedural blank can show](../../concepts/detection-limits-upper-lim
 ::: {.whatif}
 *Teaching model with made-up numbers. It does not recalculate the paper's result.*
 
-Imagine that the instrument measures **67 units of L-valine** and **33 units of D-valine**. That is an L-excess of 34%, like the Bennu result. In this model, the lab adds only L-valine, as the blank in panel d of Figure 3 suggests.
+Let us imagine that the instrument measures **67 units of L-valine** and **33 units of D-valine**. That is an L-excess of 34%, like the Bennu result. In this model, the lab adds only L-valine, as the blank in panel d of Figure 3 suggests.
 
-Move the slider to choose how much of the measured L-valine came from the lab. The model removes that share and shows what is left from Bennu.
+You can move the slider to choose how much of the measured L-valine came from the lab. The model removes that share and shows what is left from Bennu.
 
 ```{=html}
 <div class="whatif-widget" id="valine-model">

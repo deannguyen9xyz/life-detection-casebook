@@ -23,14 +23,14 @@ The planet's air forms a thin ring around the planet. Some starlight passes thro
 
 The part of the starlight that a planet blocks is called the **transit depth**. It is usually given in **parts per million (ppm)**. A planet with one tenth of the width of its star blocks one hundredth of the star's disk, which is 10,000 ppm (our arithmetic).
 
-The ring of air is much thinner than the planet. So the extra light that the air takes out is only a small part of the transit depth. This is why the measurement needs a large telescope, many minutes of steady observation, and careful work on the data. Try it in the model below.
+The ring of air is much thinner than the planet. So the extra light that the air takes out is only a small part of the transit depth. This is why the measurement needs a large telescope, many minutes of steady observation, and careful work on the data. You can try it in the model below.
 
 ### Try it yourself: how big is the signal?
 
 ::: {.whatif}
 *Teaching model with made-up numbers. The geometry is simplified.*
 
-Choose the size of the planet, the thickness of the layer of air that absorbs, and how strongly one gas absorbs. The model shows the transit depth and the extra depth at the wavelength of the gas. Each point in the spectrum has the same made-up uncertainty of 30 ppm.
+You can choose the size of the planet, the thickness of the layer of air that absorbs, and how strongly one gas absorbs. The model shows the transit depth and the extra depth at the wavelength of the gas. Each point in the spectrum has the same made-up uncertainty of 30 ppm.
 
 ```{=html}
 <div class="whatif-widget" id="transit-model">

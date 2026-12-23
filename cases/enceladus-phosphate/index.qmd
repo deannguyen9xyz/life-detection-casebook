@@ -52,7 +52,7 @@ Cassini encountered the grains while travelling through Saturn’s E ring. The t
 
 Nine grains gave the same three extra peaks, at **125, 165 and 187 u**. The letter *u* stands for a unit used to express the masses of atoms and ions. A mixture of sodium phosphates gave the closest match in the lab [@postberg2023phosphate, Results and Figs. 1–2].
 
-**How to read Figures 1 and 2.** [Figure 1 in the paper](https://doi.org/10.1038/s41586-023-05987-9) combines the records from the nine grains. The horizontal axis shows the ions’ travel time. The labels give the masses assigned to the peaks. Look for the three marked phosphate-related peaks. Figure 2 shows the laboratory mixture. The peak marked **187 u** is higher than the one marked **165 u** in the Cassini spectrum. Yet the mixture that matched the pattern contained more of the salt linked to the **165 u** peak. The comparison shows why the team needed known mixtures to interpret peak heights [@postberg2023phosphate, Figs. 1–2 and Results].
+**How to read Figures 1 and 2.** [Figure 1 in the paper](https://doi.org/10.1038/s41586-023-05987-9) combines the records from the nine grains. The horizontal axis shows the ions’ travel time. The labels give the masses assigned to the peaks. You can look for the three marked phosphate-related peaks. Figure 2 shows the laboratory mixture. The peak marked **187 u** is higher than the one marked **165 u** in the Cassini spectrum. Yet the mixture that matched the pattern contained more of the salt linked to the **165 u** peak. The comparison shows why the team needed known mixtures to interpret peak heights [@postberg2023phosphate, Figs. 1–2 and Results].
 
 ::: {.techlink}
 **Why compare mixtures?** Other substances in a sample can affect the signals used to identify a compound. See [Matrix effects](../../concepts/matrix-effects.qmd#checks).
@@ -167,7 +167,7 @@ The laboratory comparison gave the team an estimate of the phosphate concentrati
   <p class="ep-assumption"><em>Teaching model. All numbers are made up. Each of the 20 grains represents the same volume of water.</em></p>
 
   <div class="ep-control" hidden>
-    <label for="ep-rich-grains">Change the number of phosphate-rich grains <span aria-hidden="true">(<span data-count>4</span> of 20)</span></label>
+    <label for="ep-rich-grains">Number of phosphate-rich grains <span aria-hidden="true">(<span data-count>4</span> of 20)</span></label>
     <div class="ep-controls">
       <input id="ep-rich-grains" type="range" min="0" max="20" value="4" step="1" autocomplete="off">
       <button type="button" data-reset>Reset</button>
@@ -281,8 +281,8 @@ See [how far the evidence reaches](../../concepts/signal-identity-source-biology
 
 ## What this case teaches
 
-- Compare the whole pattern with a known sample. Peak heights can respond differently to how much of each salt is present.
-- When using small samples to estimate something larger, identify which samples enter the average and why they represent the source.
+- It helps to compare the whole pattern with a known sample. Peak heights can respond differently to how much of each salt is present.
+- When small samples are used to estimate something larger, it helps to identify which samples enter the average and why they represent the source.
 - A missing peak can set a bound under the conditions tested.
 
 ## Words used on this page {#words}

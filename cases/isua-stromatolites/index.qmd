@@ -29,7 +29,7 @@ Difficult words are explained in the list [at the end of the page](#words).
 
 The rocks come from the Isua Supracrustal Belt in south-west Greenland. They are carbonate rocks that heat and pressure later changed. Geologists call them metacarbonates. A recent review by Westall gives the age of the Isua rocks as 3.7 to 3.8 billion years [@westall2025, sec. 2(c)]. The rocks are also cut by igneous rocks that are 3.7 billion years old, so the host rock is at least that old [@bell2026, sec. 3.2].
 
-Notice what this age tells us. It is the age of the **rock**. It is not automatically the age of the **shapes** inside it. A shape can form when the sediment is laid down, or much later, when the rock is deformed.
+It is worth noticing what this age tells us. It is the age of the **rock**. It is not automatically the age of the **shapes** inside it. A shape can form when the sediment is laid down, or much later, when the rock is deformed.
 
 ::: {.techlink}
 **How are rocks dated, and why is the age of a rock not the age of a shape inside it?** See [Rock dating](../../techniques/rock-dating.qmd), with drawings and a teaching model of a radioactive clock. The Isua example is explained [here](../../techniques/rock-dating.qmd#isua).
@@ -52,7 +52,7 @@ Nutman and colleagues studied a rock surface that had only recently been exposed
 
 ![](figures/isua_surface_point.svg){fig-alt="Teaching drawing of a flat rock surface with a small pointed shape in the middle. Thin lines above it seem to bend over its tip."}
 
-You see this shape on a rock surface. What would you do next to find out what it really is? Open each choice to see what it can and cannot tell you.
+You see this shape on a rock surface. What would you do next to find out what it really is? You are welcome to open each choice and see what it can and cannot tell you.
 
 <details>
 <summary>Choice 1: Look more closely at the same surface</summary>
@@ -166,7 +166,7 @@ See [how far the evidence reaches](../../concepts/signal-identity-source-biology
 
 ## What this case teaches
 
-- One view of a 3D object can mislead. Look from more than one direction, and check that everyone is looking at the same object.
+- One view of a 3D object can mislead. It helps to look from more than one direction, and to check that everyone is looking at the same object.
 - A shape that looks as if life made it is a starting point, not proof. Other processes can make similar shapes.
 - Rejecting one piece of evidence is not the same as showing that there was no life.
 

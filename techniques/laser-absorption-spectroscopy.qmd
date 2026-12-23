@@ -71,7 +71,7 @@ Every measurement has **noise**: small random ups and downs in the signal. A ver
 ::: {.whatif}
 *Teaching model with made-up numbers.*
 
-The graph shows a measured spectrum with noise. Move the slider to change how much gas is in the light path. Watch when the absorption line rises out of the noise.
+The graph shows a measured spectrum with noise. You can move the slider to change how much gas is in the light path, and watch when the absorption line rises out of the noise.
 
 ```{=html}
 <div class="whatif-widget" id="noise-model">

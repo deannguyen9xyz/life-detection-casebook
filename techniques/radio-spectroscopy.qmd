@@ -91,7 +91,7 @@ For the ALMA data of March 2019, with the shortest antenna spacings left out, Ak
 ::: {.whatif}
 *Teaching model with made-up numbers. The physics is simplified.*
 
-Choose the distance between two dishes and the size of a smooth, round glow in the sky, such as a planet. The model shows how much of the glow's signal this one pair of dishes records.
+You can choose the distance between two dishes and the size of a smooth, round glow in the sky, such as a planet. The model shows how much of the glow's signal this one pair of dishes records.
 
 ```{=html}
 <div class="whatif-widget" id="pair-model">
@@ -172,7 +172,7 @@ Choose the distance between two dishes and the size of a smooth, round glow in t
 </script>
 ```
 
-**What to notice:** a broad glow is seen well only by dishes close together. Move the dishes apart, or make the glow larger, and the recorded share falls towards zero, with only small bumps after that. An interferometer without its closest pairs therefore misses broad, smooth structure, however good its dishes are.
+**What to notice:** a broad glow is seen well only by dishes close together. As you move the dishes apart, or make the glow larger, and the recorded share falls towards zero, with only small bumps after that. An interferometer without its closest pairs therefore misses broad, smooth structure, however good its dishes are.
 :::
 
 ## Calibration: separating the telescope from the sky {#calibration}

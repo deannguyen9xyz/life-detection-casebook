@@ -87,7 +87,7 @@ When a possible sign of life turns out to be a look-alike, that removes one piec
 ::: {.whatif}
 *Teaching model with made-up numbers. It does not use data from any case.*
 
-The grey curve shows test results when **nothing is there**: noise only, centred on zero, with a spread of 1σ. The blue curve shows test results when a **real signal** is there. Its centre sits 2σ, 3σ or 5σ above zero, depending on how strong the signal is. Move the bar, and choose how strong the real signal is.
+The grey curve shows test results when **nothing is there**: noise only, centred on zero, with a spread of 1σ. The blue curve shows test results when a **real signal** is there. Its centre sits 2σ, 3σ or 5σ above zero, depending on how strong the signal is. You can move the bar and choose how strong the real signal is.
 
 ```{=html}
 <div class="whatif-widget" id="bar-model">
@@ -173,7 +173,7 @@ The grey curve shows test results when **nothing is there**: noise only, centred
 
 ## What this teaches
 
-Before trusting a "yes" or a "no", ask:
+Before trusting a "yes" or a "no", it helps to ask:
 
 1. What else could give the same signal: noise, the instrument, the laboratory, another molecule, or chemistry without life?
 2. Was a blank, a standard, a known added signal or a laboratory copy of the signal run?
