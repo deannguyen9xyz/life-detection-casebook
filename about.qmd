@@ -3,19 +3,11 @@ title: "About"
 toc: false
 ---
 
-I'm Vu Bao Chau Nguyen, a postdoctoral researcher in analytical chemistry. My research is on electrochemical and quartz crystal microbalance (QCM) sensors that use molecularly imprinted polymers to detect signalling molecules released by bacteria, measured in complex biological samples. Before moving into research, I worked as an application engineer for clinical blood analysers.
+Vu Nguyen, researcher in analytical chemistry.
 
-## Why an analytical chemist
+The Casebook is a personal project. It is not affiliated with any institution or mission team.
 
-Much of my work comes down to a few questions. Does the signal come from the target molecule, or from something else in the sample? Is the blank clean? What does a result below the detection limit tell us, and what does it not?
-
-The same questions decide how far a life-detection measurement can be taken. A peak in an extract from an asteroid sample, or a methane reading on Mars, is only as convincing as the controls and limits behind it. This site applies that analytical view to published work, one case at a time.
-
-## About this project
-
-The Casebook is a personal project, separate from my research position. It is not affiliated with any institution or mission team, and the views are my own.
-
-If you spot a factual error or a published correction relevant to a case, please send me the case title and, if available, a link to the source.
+If you spot a factual error or a published correction relevant to a case, please send the case title and, if available, a link to the source.
 
 ## Sources and licences {#sources}
 
@@ -31,4 +23,4 @@ This website is made for education and study. It is not run for profit: it is fr
 
 ## Contact
 
-My CV and contact details are on my [academic website](https://deannguyen9xyz.github.io).
+[deannguyen1991@gmail.com](mailto:deannguyen1991@gmail.com)

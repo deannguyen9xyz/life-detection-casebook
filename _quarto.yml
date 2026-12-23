@@ -23,7 +23,7 @@ website:
       - href: about.qmd
         text: About
   page-footer:
-    center: "Life Detection Casebook · Vu Bao Chau Nguyen · For education and study · No advertisements"
+    center: "Life Detection Casebook · Vu Nguyen · For education and study · No advertisements"
 
 format:
   html:
